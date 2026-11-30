@@ -13,7 +13,7 @@ const w = 4, U = /* @__PURE__ */ D({
     align: { default: () => H.START },
     maxHeight: { default: null },
     sideFlip: { type: Boolean, default: !0 },
-    hideWhenDetached: { type: Boolean, default: !1 },
+    hideWhenDetached: { type: Boolean, default: !0 },
     autofocus: { default: () => p.ENABLED }
   }, {
     open: { type: Boolean, default: !1 },

@@ -1,4 +1,4 @@
-import { defineComponent as b, mergeModels as v, useModel as B, computed as A, watch as I, createElementBlock as s, openBlock as l, renderSlot as r, createBlock as f, unref as o, withCtx as a, createVNode as p, normalizeClass as R, createCommentVNode as n, createElementVNode as y, toDisplayString as c, normalizeStyle as M, createTextVNode as k } from "vue";
+import { defineComponent as b, mergeModels as v, useModel as B, computed as A, watch as I, createElementBlock as i, openBlock as l, renderSlot as r, createBlock as f, unref as o, withCtx as a, createVNode as p, normalizeClass as R, createCommentVNode as n, createElementVNode as y, toDisplayString as c, normalizeStyle as M, createTextVNode as k } from "vue";
 import { PopoverRoot as C, PopoverTrigger as N, PopoverPortal as U, PopoverContent as V, PopoverArrow as L } from "reka-ui";
 import _ from "../shared/PopoverTriggerReference.vue.js";
 import { isTouchDevice as w } from "../../utils/device.js";
@@ -11,7 +11,7 @@ const G = ["src"], Z = { class: "ds-popover__content" }, K = {
 }, X = {
   key: 1,
   class: "ds-popover__subtitle"
-}, Y = 24, j = 16, q = 4, J = 12, se = /* @__PURE__ */ b({
+}, Y = 24, j = 16, q = 4, J = 12, ie = /* @__PURE__ */ b({
   __name: "Popover",
   props: /* @__PURE__ */ v({
     collisionBoundary: { default: null },
@@ -29,7 +29,7 @@ const G = ["src"], Z = { class: "ds-popover__content" }, K = {
     size: { default: () => m.SMALL },
     maxHeight: { default: null },
     isPointerVisible: { type: Boolean, default: !0 },
-    hideWhenDetached: { type: Boolean, default: !1 },
+    hideWhenDetached: { type: Boolean, default: !0 },
     autofocus: { default: () => O.ENABLED }
   }, {
     open: { type: Boolean, default: !1 },
@@ -37,9 +37,9 @@ const G = ["src"], Z = { class: "ds-popover__content" }, K = {
   }),
   emits: /* @__PURE__ */ v(["button-click"], ["update:open"]),
   setup(t, { expose: S }) {
-    const i = B(t, "open"), g = A(() => t.maxHeight ? { maxHeight: t.maxHeight } : {});
+    const s = B(t, "open"), g = A(() => t.maxHeight ? { maxHeight: t.maxHeight } : {});
     function D(e) {
-      t.isManual || (i.value = e);
+      t.isManual || (s.value = e);
     }
     function d(e) {
       t.isManual && e.preventDefault();
@@ -48,17 +48,17 @@ const G = ["src"], Z = { class: "ds-popover__content" }, K = {
       (t.isManual || t.autofocus === O.DISABLED_ON_TOUCH_DEVICES && w()) && e.preventDefault();
     }
     function u() {
-      i.value = !1;
+      s.value = !1;
     }
     return I(
       () => t.isDisabled,
       (e) => {
         e && !t.isManual && u();
       }
-    ), S({ close: u }), (e, T) => (l(), s("span", null, [
+    ), S({ close: u }), (e, T) => (l(), i("span", null, [
       e.isDisabled ? r(e.$slots, "reference", { key: 0 }) : (l(), f(o(C), {
         key: 1,
-        open: i.value,
+        open: s.value,
         "onUpdate:open": D
       }, {
         default: a(() => [
@@ -94,15 +94,15 @@ const G = ["src"], Z = { class: "ds-popover__content" }, K = {
                   onInteractOutside: d
                 }, {
                   default: a(() => [
-                    e.headerImageUrl ? (l(), s("img", {
+                    e.headerImageUrl ? (l(), i("img", {
                       key: 0,
                       class: "ds-popover__image",
                       src: e.headerImageUrl,
                       alt: ""
                     }, null, 8, G)) : n("", !0),
                     y("div", Z, [
-                      e.titleText ? (l(), s("div", K, c(e.titleText), 1)) : n("", !0),
-                      e.subtitleText ? (l(), s("div", X, c(e.subtitleText), 1)) : n("", !0),
+                      e.titleText ? (l(), i("div", K, c(e.titleText), 1)) : n("", !0),
+                      e.subtitleText ? (l(), i("div", X, c(e.subtitleText), 1)) : n("", !0),
                       y("div", {
                         class: "ds-popover__contentSlot",
                         style: M(g.value)
@@ -142,6 +142,6 @@ const G = ["src"], Z = { class: "ds-popover__content" }, K = {
   }
 });
 export {
-  se as default
+  ie as default
 };
 //# sourceMappingURL=Popover.vue.js.map

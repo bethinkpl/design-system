@@ -1,4 +1,4 @@
-import{_ as s,D as I,a as k,b as x}from"./Dropdown-B14FGbTx.js";import{S as i}from"./SelectList-DDs0Y1IW.js";import{M as W}from"./Modal-3-iKun9o.js";import{_ as P,d as M}from"./Button-C24VVysr.js";import{I as F,c as G,a as H}from"./IconButton-BP3MsFJS.js";import{B as Z}from"./BasicRichListItem-CVXGdfUB.js";import{r as u}from"./vue.esm-bundler-S9zc6Wpc.js";import{S as c}from"./SelectListItem-BSUo8-oj.js";import{S as Y}from"./SelectListItemDivider-CDg6g1xy.js";import{S as K}from"./SelectListSectionTitle-CU1c_u14.js";import{I as O}from"./Icon-BCNBiMEg.js";import{R as z,a as j}from"./RichListItem-CsjN1MP4.js";import"./PopoverTriggerReference-B8D-PfSb.js";import"./Primitive-DZpX8QWU.js";import"./index-Dm7VD4DC.js";import"./PopperContent-Q46ZxJO6.js";import"./Presence-BVs8m1Yx.js";import"./device-mzBmLsxe.js";import"./_plugin-vue_export-helper-DlAUqK2U.js";import"./FeatureIcon-CCm0-VHM.js";import"./TextGroup-CIbAZRxD.js";import"./Skeleton-Dph7qEcf.js";import"./index-CPvnfNuQ.js";import"./Tooltip-DGxAUyqd.js";import"./Divider-Cfx8bFqy.js";import"./fontawesome-CXWUXLFT.js";import"./Checkbox-BzlLxSA4.js";import"./Collection-VCss6lUH.js";import"./VisuallyHidden-C_eXOqFr.js";import"./VisuallyHiddenInput-r-p-ryZM.js";const De={title:"Components/Dropdown",component:s},Q=e=>({components:{Dropdown:s,SelectList:i,SelectListItem:c},setup(){return e},template:`
+import{_ as o,D as g,a as W,b as H}from"./Dropdown-_LT_VBeo.js";import{S as l}from"./SelectList-DDs0Y1IW.js";import{M as V}from"./Modal-3-iKun9o.js";import{_ as I,d as _}from"./Button-C24VVysr.js";import{I as Y,c as Z,a as K}from"./IconButton-BP3MsFJS.js";import{B as j}from"./BasicRichListItem-CVXGdfUB.js";import{r as h}from"./vue.esm-bundler-S9zc6Wpc.js";import{S as i}from"./SelectListItem-BSUo8-oj.js";import{S as Q}from"./SelectListItemDivider-CDg6g1xy.js";import{S as X}from"./SelectListSectionTitle-CU1c_u14.js";import{I as d}from"./Icon-BCNBiMEg.js";import{R as J,a as $}from"./RichListItem-CsjN1MP4.js";import"./PopoverTriggerReference-B8D-PfSb.js";import"./Primitive-DZpX8QWU.js";import"./index-Dm7VD4DC.js";import"./PopperContent-Q46ZxJO6.js";import"./Presence-BVs8m1Yx.js";import"./device-mzBmLsxe.js";import"./_plugin-vue_export-helper-DlAUqK2U.js";import"./FeatureIcon-CCm0-VHM.js";import"./TextGroup-CIbAZRxD.js";import"./Skeleton-Dph7qEcf.js";import"./index-CPvnfNuQ.js";import"./Tooltip-DGxAUyqd.js";import"./Divider-Cfx8bFqy.js";import"./fontawesome-CXWUXLFT.js";import"./Checkbox-BzlLxSA4.js";import"./Collection-VCss6lUH.js";import"./VisuallyHidden-C_eXOqFr.js";import"./VisuallyHiddenInput-r-p-ryZM.js";const ve={title:"Components/Dropdown",component:o},q=e=>({components:{Dropdown:o,SelectList:l,SelectListItem:i},setup(){return e},template:`
     <div style="position: relative">
       <dropdown :open="open"
                 :append-to-body="appendToBody"
@@ -18,7 +18,7 @@ import{_ as s,D as I,a as k,b as x}from"./Dropdown-B14FGbTx.js";import{S as i}fr
           </select-list>
         </template>
       </dropdown>
-    </div>`}),o=Q.bind({}),V={radius:I.BOTH_EDGES,open:!1,appendToBody:!0,hasSameWidth:!1,maxHeight:"",align:k.START,sideFlip:!0,hideWhenDetached:!1,autofocus:x.ENABLED},X={radius:{control:"select",options:Object.values(I)},align:{control:"select",options:Object.values(k)},maxHeight:{control:"text"},autofocus:{control:"select",options:Object.values(x),description:"Whether focus moves into the panel on open. `disabled-on-touch-devices` keeps an input in the panel from opening the on-screen keyboard."}};o.argTypes=X;o.args=V;o.parameters={design:{type:"figma",url:"https://www.figma.com/file/izQdYyiBR1GQgFkaOIfIJI/LMS---DS---Components?node-id=4010%3A69857"}};const r=e=>({components:{Dropdown:s,Modal:W,SelectList:i,SelectListItem:c},setup(){return e},template:`
+    </div>`}),s=q.bind({}),ee={radius:g.BOTH_EDGES,open:!1,appendToBody:!0,hasSameWidth:!1,maxHeight:"",align:W.START,sideFlip:!0,hideWhenDetached:!0,autofocus:H.ENABLED},z={radius:{control:"select",options:Object.values(g)},align:{control:"select",options:Object.values(W)},maxHeight:{control:"text"},hideWhenDetached:{control:"boolean",description:"On by default: the panel hides while its reference is out of view and shows again when it is back. Off: the panel keeps following the reference, also out of view."},autofocus:{control:"select",options:Object.values(H),description:"Whether focus moves into the panel on open. `disabled-on-touch-devices` keeps an input in the panel from opening the on-screen keyboard."}};s.argTypes=z;s.args=ee;s.parameters={design:{type:"figma",url:"https://www.figma.com/file/izQdYyiBR1GQgFkaOIfIJI/LMS---DS---Components?node-id=4010%3A69857"}};const p=e=>({components:{Dropdown:o,Modal:V,SelectList:l,SelectListItem:i},setup(){return e},template:`
     <modal header-title="Dropdown in a modal">
       <dropdown :append-to-body="appendToBody" has-same-width max-height="240px">
         <template #reference="{ isOpen }"><span>Dropdown entry point {{ isOpen ? 'opened' : 'closed' }}</span></template>
@@ -28,7 +28,7 @@ import{_ as s,D as I,a as k,b as x}from"./Dropdown-B14FGbTx.js";import{S as i}fr
           </select-list>
         </template>
       </dropdown>
-    </modal>`});r.args={appendToBody:!0};const p=()=>({components:{Dropdown:s,DsIconButton:F,SelectList:i,SelectListItem:c,SelectListItemDivider:Y},setup(){const e=u("none");return{ICONS:O,ICON_BUTTON_COLORS:H,ICON_BUTTON_SIZES:G,lastAction:e,run:(a,n)=>{e.value=a,n()}}},template:`
+    </modal>`});p.args={appendToBody:!0};const m=()=>({components:{Dropdown:o,DsIconButton:Y,SelectList:l,SelectListItem:i,SelectListItemDivider:Q},setup(){const e=h("none");return{ICONS:d,ICON_BUTTON_COLORS:K,ICON_BUTTON_SIZES:Z,lastAction:e,run:(a,r)=>{e.value=a,r()}}},template:`
     <div style="display: flex; align-items: center; justify-content: flex-end; gap: 16px; padding: 24px;">
       <span>Last action: {{ lastAction }}</span>
       <dropdown align="end">
@@ -51,7 +51,7 @@ import{_ as s,D as I,a as k,b as x}from"./Dropdown-B14FGbTx.js";import{S as i}fr
           </select-list>
         </template>
       </dropdown>
-    </div>`}),d=()=>({components:{Dropdown:s,DsButton:P,SelectList:i,SelectListItem:c},setup(){const e=["Last 7 days","Last 30 days","Last 12 months","All time"],t=u(e[1]);return{BUTTON_TYPES:M,ICONS:O,options:e,selected:t,select:(n,S)=>{t.value=n,S()}}},template:`
+    </div>`}),u=()=>({components:{Dropdown:o,DsButton:I,SelectList:l,SelectListItem:i},setup(){const e=["Last 7 days","Last 30 days","Last 12 months","All time"],t=h(e[1]);return{BUTTON_TYPES:_,ICONS:d,options:e,selected:t,select:(r,S)=>{t.value=r,S()}}},template:`
     <div style="padding: 24px;">
       <dropdown>
         <template #reference="{ isOpen }">
@@ -71,7 +71,7 @@ import{_ as s,D as I,a as k,b as x}from"./Dropdown-B14FGbTx.js";import{S as i}fr
           </select-list>
         </template>
       </dropdown>
-    </div>`}),l=e=>({components:{Dropdown:s,DsButton:P,SelectList:i,SelectListItem:c,SelectListSectionTitle:K},setup(){const t=[{title:"Internal medicine",items:["Cardiology","Gastroenterology","Nephrology","Pulmonology","Endocrinology"]},{title:"Surgery",items:["General surgery","Orthopaedics","Neurosurgery","Urology"]},{title:"Other",items:["Paediatrics","Psychiatry","Dermatology","Ophthalmology","Radiology"]}],a=u("Cardiology");return{args:e,BUTTON_TYPES:M,ICONS:O,groups:t,selected:a}},template:`
+    </div>`}),n=e=>({components:{Dropdown:o,DsButton:I,SelectList:l,SelectListItem:i,SelectListSectionTitle:X},setup(){const t=[{title:"Internal medicine",items:["Cardiology","Gastroenterology","Nephrology","Pulmonology","Endocrinology"]},{title:"Surgery",items:["General surgery","Orthopaedics","Neurosurgery","Urology"]},{title:"Other",items:["Paediatrics","Psychiatry","Dermatology","Ophthalmology","Radiology"]}],a=h("Cardiology");return{args:e,BUTTON_TYPES:_,ICONS:d,groups:t,selected:a}},template:`
     <div style="padding: 24px;">
       <dropdown :max-height="args.maxHeight">
         <template #reference="{ isOpen }">
@@ -94,7 +94,7 @@ import{_ as s,D as I,a as k,b as x}from"./Dropdown-B14FGbTx.js";import{S as i}fr
           </select-list>
         </template>
       </dropdown>
-    </div>`});l.args={maxHeight:"240px"};l.argTypes={maxHeight:{control:"text"}};const m=()=>({components:{Dropdown:s,DsBasicRichListItem:Z,DsIconButton:F,SelectList:i,SelectListItem:c},setup(){const e=["Medicine course","Dentistry course","A product with a longer name that wraps inside the panel"],t=u(e[0]);return{DROPDOWN_RADIUSES:I,ICONS:O,ICON_BUTTON_COLORS:H,ICON_BUTTON_SIZES:G,RICH_LIST_ITEM_BACKGROUND_COLOR:j,RICH_LIST_ITEM_SIZE:z,products:e,selected:t,select:(n,S)=>{t.value=n,S()}}},template:`
+    </div>`});n.args={maxHeight:"240px"};n.argTypes={maxHeight:{control:"text"}};const O=()=>({components:{Dropdown:o,DsBasicRichListItem:j,DsIconButton:Y,SelectList:l,SelectListItem:i},setup(){const e=["Medicine course","Dentistry course","A product with a longer name that wraps inside the panel"],t=h(e[0]);return{DROPDOWN_RADIUSES:g,ICONS:d,ICON_BUTTON_COLORS:K,ICON_BUTTON_SIZES:Z,RICH_LIST_ITEM_BACKGROUND_COLOR:$,RICH_LIST_ITEM_SIZE:J,products:e,selected:t,select:(r,S)=>{t.value=r,S()}}},template:`
     <div style="padding: 24px; max-width: 400px;">
       <dropdown has-same-width :radius="DROPDOWN_RADIUSES.SINGLE_EDGE">
         <template #reference="{ isOpen, toggle }">
@@ -131,7 +131,24 @@ import{_ as s,D as I,a as k,b as x}from"./Dropdown-B14FGbTx.js";import{S as i}fr
           </select-list>
         </template>
       </dropdown>
-    </div>`});var g,_,N;o.parameters={...o.parameters,docs:{...(g=o.parameters)==null?void 0:g.docs,source:{originalSource:`args => ({
+    </div>`}),c=e=>({components:{Dropdown:o,DsButton:I,SelectList:l,SelectListItem:i},setup(){return{args:e,BUTTON_TYPES:_,ICONS:d}},template:`
+    <div style="height: 300vh; padding: 24px;">
+      <p>Open the dropdown, then scroll the page down and back up.</p>
+      <div style="margin-top: 40vh;">
+        <dropdown :hide-when-detached="args.hideWhenDetached">
+          <template #reference="{ isOpen }">
+            <ds-button :type="BUTTON_TYPES.OUTLINED" :icon-right="isOpen ? ICONS.FA_ANGLE_UP : ICONS.FA_ANGLE_DOWN">
+              Dropdown reference
+            </ds-button>
+          </template>
+          <template #default="{ close }">
+            <select-list>
+              <select-list-item v-for="n in 8" :key="n" :label="'Item ' + n" @click="close" />
+            </select-list>
+          </template>
+        </dropdown>
+      </div>
+    </div>`});c.args={hideWhenDetached:!0};c.argTypes={hideWhenDetached:z.hideWhenDetached};var N,T,f;s.parameters={...s.parameters,docs:{...(N=s.parameters)==null?void 0:N.docs,source:{originalSource:`args => ({
   components: {
     Dropdown,
     SelectList,
@@ -161,7 +178,7 @@ import{_ as s,D as I,a as k,b as x}from"./Dropdown-B14FGbTx.js";import{S as i}fr
         </template>
       </dropdown>
     </div>\`
-})`,...(N=(_=o.parameters)==null?void 0:_.docs)==null?void 0:N.source}}};var h,T,y;r.parameters={...r.parameters,docs:{...(h=r.parameters)==null?void 0:h.docs,source:{originalSource:`args => ({
+})`,...(f=(T=s.parameters)==null?void 0:T.docs)==null?void 0:f.source}}};var y,D,L;p.parameters={...p.parameters,docs:{...(y=p.parameters)==null?void 0:y.docs,source:{originalSource:`args => ({
   components: {
     Dropdown,
     Modal,
@@ -182,7 +199,7 @@ import{_ as s,D as I,a as k,b as x}from"./Dropdown-B14FGbTx.js";import{S as i}fr
         </template>
       </dropdown>
     </modal>\`
-})`,...(y=(T=r.parameters)==null?void 0:T.docs)==null?void 0:y.source}}};var f,L,C;p.parameters={...p.parameters,docs:{...(f=p.parameters)==null?void 0:f.docs,source:{originalSource:`() => ({
+})`,...(L=(D=p.parameters)==null?void 0:D.docs)==null?void 0:L.source}}};var E,A,C;m.parameters={...m.parameters,docs:{...(E=m.parameters)==null?void 0:E.docs,source:{originalSource:`() => ({
   components: {
     Dropdown,
     DsIconButton,
@@ -228,7 +245,7 @@ import{_ as s,D as I,a as k,b as x}from"./Dropdown-B14FGbTx.js";import{S as i}fr
         </template>
       </dropdown>
     </div>\`
-})`,...(C=(L=p.parameters)==null?void 0:L.docs)==null?void 0:C.source}}};var A,D,E;d.parameters={...d.parameters,docs:{...(A=d.parameters)==null?void 0:A.docs,source:{originalSource:`() => ({
+})`,...(C=(A=m.parameters)==null?void 0:A.docs)==null?void 0:C.source}}};var w,b,v;u.parameters={...u.parameters,docs:{...(w=u.parameters)==null?void 0:w.docs,source:{originalSource:`() => ({
   components: {
     Dropdown,
     DsButton,
@@ -271,7 +288,7 @@ import{_ as s,D as I,a as k,b as x}from"./Dropdown-B14FGbTx.js";import{S as i}fr
         </template>
       </dropdown>
     </div>\`
-})`,...(E=(D=d.parameters)==null?void 0:D.docs)==null?void 0:E.source}}};var b,w,v;l.parameters={...l.parameters,docs:{...(b=l.parameters)==null?void 0:b.docs,source:{originalSource:`args => ({
+})`,...(v=(b=u.parameters)==null?void 0:b.docs)==null?void 0:v.source}}};var U,R,B;n.parameters={...n.parameters,docs:{...(U=n.parameters)==null?void 0:U.docs,source:{originalSource:`args => ({
   components: {
     Dropdown,
     DsButton,
@@ -323,7 +340,7 @@ import{_ as s,D as I,a as k,b as x}from"./Dropdown-B14FGbTx.js";import{S as i}fr
         </template>
       </dropdown>
     </div>\`
-})`,...(v=(w=l.parameters)==null?void 0:w.docs)==null?void 0:v.source}}};var R,U,B;m.parameters={...m.parameters,docs:{...(R=m.parameters)==null?void 0:R.docs,source:{originalSource:`() => ({
+})`,...(B=(R=n.parameters)==null?void 0:R.docs)==null?void 0:B.source}}};var k,x,P;O.parameters={...O.parameters,docs:{...(k=O.parameters)==null?void 0:k.docs,source:{originalSource:`() => ({
   components: {
     Dropdown,
     DsBasicRichListItem,
@@ -388,4 +405,36 @@ import{_ as s,D as I,a as k,b as x}from"./Dropdown-B14FGbTx.js";import{S as i}fr
         </template>
       </dropdown>
     </div>\`
-})`,...(B=(U=m.parameters)==null?void 0:U.docs)==null?void 0:B.source}}};const Ee=["Interactive","InModal","ActionMenu","SingleSelect","ScrollableGroupedList","RichListTrigger"];export{p as ActionMenu,r as InModal,o as Interactive,m as RichListTrigger,l as ScrollableGroupedList,d as SingleSelect,Ee as __namedExportsOrder,De as default};
+})`,...(P=(x=O.parameters)==null?void 0:x.docs)==null?void 0:P.source}}};var F,G,M;c.parameters={...c.parameters,docs:{...(F=c.parameters)==null?void 0:F.docs,source:{originalSource:`args => ({
+  components: {
+    Dropdown,
+    DsButton,
+    SelectList,
+    SelectListItem
+  },
+  setup() {
+    return {
+      args,
+      BUTTON_TYPES,
+      ICONS
+    };
+  },
+  template: \`
+    <div style="height: 300vh; padding: 24px;">
+      <p>Open the dropdown, then scroll the page down and back up.</p>
+      <div style="margin-top: 40vh;">
+        <dropdown :hide-when-detached="args.hideWhenDetached">
+          <template #reference="{ isOpen }">
+            <ds-button :type="BUTTON_TYPES.OUTLINED" :icon-right="isOpen ? ICONS.FA_ANGLE_UP : ICONS.FA_ANGLE_DOWN">
+              Dropdown reference
+            </ds-button>
+          </template>
+          <template #default="{ close }">
+            <select-list>
+              <select-list-item v-for="n in 8" :key="n" :label="'Item ' + n" @click="close" />
+            </select-list>
+          </template>
+        </dropdown>
+      </div>
+    </div>\`
+})`,...(M=(G=c.parameters)==null?void 0:G.docs)==null?void 0:M.source}}};const Ue=["Interactive","InModal","ActionMenu","SingleSelect","ScrollableGroupedList","RichListTrigger","ReferenceScrolledOutOfView"];export{m as ActionMenu,p as InModal,s as Interactive,c as ReferenceScrolledOutOfView,O as RichListTrigger,n as ScrollableGroupedList,u as SingleSelect,Ue as __namedExportsOrder,ve as default};
