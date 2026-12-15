@@ -149,6 +149,7 @@ import { faPenCircle } from '@fortawesome/pro-regular-svg-icons/faPenCircle';
 import { faPenField } from '@fortawesome/pro-regular-svg-icons/faPenField';
 import { faPenLine } from '@fortawesome/pro-regular-svg-icons/faPenLine';
 import { faPenToSquare } from '@fortawesome/pro-regular-svg-icons/faPenToSquare';
+import { faPhone } from '@fortawesome/pro-regular-svg-icons/faPhone';
 import { faPlay } from '@fortawesome/pro-regular-svg-icons/faPlay';
 import { faPlus } from '@fortawesome/pro-regular-svg-icons/faPlus';
 import { faPresentationScreen } from '@fortawesome/pro-regular-svg-icons/faPresentationScreen';
@@ -496,6 +497,7 @@ export const FONTAWESOME_ICONS = {
 	FA_PEN_LINE: faPenLine,
 	FA_PEN_TO_SQUARE: faPenToSquare,
 	FA_PENCIL: faPencil,
+	FA_PHONE: faPhone,
 	FA_PLAY: faPlay,
 	FA_PLUS: faPlus,
 	FA_PRESENTATION_SCREEN: faPresentationScreen,
