@@ -15,7 +15,7 @@
 					<div v-if="icon && size === BANNER_SIZES.MEDIUM" class="ds-banner__iconWrapper">
 						<feature-icon
 							:icon="icon"
-							:color="iconColor"
+							:color="featureIconColor"
 							:size="FEATURE_ICON_SIZES.SMALL"
 						/>
 					</div>
@@ -29,7 +29,7 @@
 								>
 									<feature-icon
 										:icon="icon"
-										:color="iconColor"
+										:color="featureIconColor"
 										:size="FEATURE_ICON_SIZES.X_SMALL"
 									/>
 								</div>
@@ -348,6 +348,7 @@ const {
 	isIconHiddenOnMobile = false,
 	size = BANNER_SIZES.MEDIUM,
 	isTitleWeak = false,
+	iconColor = null,
 } = defineProps<{
 	icon?: IconItem | null;
 	buttonText?: string;
@@ -357,6 +358,7 @@ const {
 	isIconHiddenOnMobile?: boolean;
 	size?: BannerSize;
 	isTitleWeak?: boolean;
+	iconColor?: FeatureIconColor | null;
 }>();
 
 defineEmits<{
@@ -367,7 +369,11 @@ defineEmits<{
 const isExpanded = defineModel<boolean>('isExpanded', { default: false });
 
 const { sizeClass, colorClass } = useBannerClasses();
-const iconColor = computed(() => {
+const featureIconColor = computed(() => {
+	if (color === BANNER_COLORS.DEFAULT && iconColor) {
+		return iconColor;
+	}
+
 	const colorMap: Record<BannerColor, FeatureIconColor> = {
 		[BANNER_COLORS.DEFAULT]: FEATURE_ICON_COLOR.NEUTRAL,
 		[BANNER_COLORS.NEUTRAL]: FEATURE_ICON_COLOR.NEUTRAL,

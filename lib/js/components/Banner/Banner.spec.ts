@@ -3,6 +3,7 @@ import { mount } from '@vue/test-utils';
 import Banner from './Banner.vue';
 import { BANNER_COLORS, BANNER_SIZES } from './Banner.consts';
 import { ICONS } from '../Icons/Icon';
+import FeatureIcon, { FEATURE_ICON_COLOR } from '../Icons/FeatureIcon';
 import { h } from 'vue';
 
 describe('Banner', () => {
@@ -91,6 +92,38 @@ describe('Banner', () => {
 
 		expect(wrapper.find('.ds-banner__inner').classes()).toContain(expectedClass);
 	});
+
+	it.each([
+		{
+			color: BANNER_COLORS.DEFAULT,
+			iconColor: FEATURE_ICON_COLOR.PRIMARY,
+			expectedIconColor: FEATURE_ICON_COLOR.PRIMARY,
+		},
+		{
+			color: BANNER_COLORS.DEFAULT,
+			iconColor: null,
+			expectedIconColor: FEATURE_ICON_COLOR.NEUTRAL,
+		},
+		{
+			color: BANNER_COLORS.SUCCESS,
+			iconColor: FEATURE_ICON_COLOR.PRIMARY,
+			expectedIconColor: FEATURE_ICON_COLOR.SUCCESS,
+		},
+	])(
+		'renders $expectedIconColor icon for color $color and iconColor $iconColor',
+		({ color, iconColor, expectedIconColor }) => {
+			const wrapper = mount(Banner, {
+				props: {
+					title: 'Test Banner',
+					icon: ICONS.FA_CIRCLE_CHECK,
+					color,
+					iconColor,
+				},
+			});
+
+			expect(wrapper.findComponent(FeatureIcon).props('color')).toBe(expectedIconColor);
+		},
+	);
 
 	it('renders title with weak weight when isTitleWeak is set', () => {
 		const wrapper = mount(Banner, {

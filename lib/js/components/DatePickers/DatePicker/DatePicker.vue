@@ -105,16 +105,10 @@
 
 		&.-ds-isUppercase {
 			@include label-m-extensive-bold-uppercase;
-
-			color: $color-neutral-text;
 		}
 
 		&.-ds-disabled {
 			color: $color-neutral-text-strong-disabled;
-
-			&.-ds-isUppercase {
-				color: $color-neutral-text-disabled;
-			}
 		}
 	}
 
