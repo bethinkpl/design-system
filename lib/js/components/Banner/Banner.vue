@@ -341,6 +341,28 @@ import FeatureIcon, {
 	FeatureIconColor,
 } from '../Icons/FeatureIcon';
 
+export interface BannerBaseProps {
+	icon?: IconItem | null;
+	buttonText?: string;
+	closable?: boolean;
+	title: string;
+	isIconHiddenOnMobile?: boolean;
+	size?: BannerSize;
+	isTitleWeak?: boolean;
+}
+
+export type BannerColorProps =
+	| {
+			color?: typeof BANNER_COLORS.DEFAULT;
+			iconColor?: FeatureIconColor | null;
+	  }
+	| {
+			color?: Exclude<BannerColor, typeof BANNER_COLORS.DEFAULT>;
+			iconColor?: null;
+	  };
+
+export type BannerProps = BannerBaseProps & BannerColorProps;
+
 const {
 	icon = null,
 	closable = false,
@@ -349,17 +371,7 @@ const {
 	size = BANNER_SIZES.MEDIUM,
 	isTitleWeak = false,
 	iconColor = null,
-} = defineProps<{
-	icon?: IconItem | null;
-	buttonText?: string;
-	closable?: boolean;
-	color?: BannerColor;
-	title: string;
-	isIconHiddenOnMobile?: boolean;
-	size?: BannerSize;
-	isTitleWeak?: boolean;
-	iconColor?: FeatureIconColor | null;
-}>();
+} = defineProps<BannerProps>();
 
 defineEmits<{
 	'button-clicked': [];

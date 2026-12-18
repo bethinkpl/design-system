@@ -118,7 +118,7 @@ describe('Banner', () => {
 					icon: ICONS.FA_CIRCLE_CHECK,
 					color,
 					iconColor,
-				},
+				} as any,
 			});
 
 			expect(wrapper.findComponent(FeatureIcon).props('color')).toBe(expectedIconColor);

@@ -85,6 +85,7 @@ const argTypes = {
 		control: 'select',
 		options: [null, ...Object.values(FEATURE_ICON_COLOR)],
 		description: 'Applied only when color is default',
+		if: { arg: 'color', eq: BANNER_COLORS.DEFAULT },
 	},
 	isIconHiddenOnMobile: {
 		control: 'boolean',
