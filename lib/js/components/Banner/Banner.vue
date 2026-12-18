@@ -15,7 +15,7 @@
 					<div v-if="icon && size === BANNER_SIZES.MEDIUM" class="ds-banner__iconWrapper">
 						<feature-icon
 							:icon="icon"
-							:color="iconColor"
+							:color="featureIconColor"
 							:size="FEATURE_ICON_SIZES.SMALL"
 						/>
 					</div>
@@ -29,7 +29,7 @@
 								>
 									<feature-icon
 										:icon="icon"
-										:color="iconColor"
+										:color="featureIconColor"
 										:size="FEATURE_ICON_SIZES.X_SMALL"
 									/>
 								</div>
@@ -341,6 +341,28 @@ import FeatureIcon, {
 	FeatureIconColor,
 } from '../Icons/FeatureIcon';
 
+export interface BannerBaseProps {
+	icon?: IconItem | null;
+	buttonText?: string;
+	closable?: boolean;
+	title: string;
+	isIconHiddenOnMobile?: boolean;
+	size?: BannerSize;
+	isTitleWeak?: boolean;
+}
+
+export type BannerColorProps =
+	| {
+			color?: typeof BANNER_COLORS.DEFAULT;
+			iconColor?: FeatureIconColor | null;
+	  }
+	| {
+			color?: Exclude<BannerColor, typeof BANNER_COLORS.DEFAULT>;
+			iconColor?: null;
+	  };
+
+export type BannerProps = BannerBaseProps & BannerColorProps;
+
 const {
 	icon = null,
 	closable = false,
@@ -348,16 +370,8 @@ const {
 	isIconHiddenOnMobile = false,
 	size = BANNER_SIZES.MEDIUM,
 	isTitleWeak = false,
-} = defineProps<{
-	icon?: IconItem | null;
-	buttonText?: string;
-	closable?: boolean;
-	color?: BannerColor;
-	title: string;
-	isIconHiddenOnMobile?: boolean;
-	size?: BannerSize;
-	isTitleWeak?: boolean;
-}>();
+	iconColor = null,
+} = defineProps<BannerProps>();
 
 defineEmits<{
 	'button-clicked': [];
@@ -367,7 +381,11 @@ defineEmits<{
 const isExpanded = defineModel<boolean>('isExpanded', { default: false });
 
 const { sizeClass, colorClass } = useBannerClasses();
-const iconColor = computed(() => {
+const featureIconColor = computed(() => {
+	if (color === BANNER_COLORS.DEFAULT && iconColor) {
+		return iconColor;
+	}
+
 	const colorMap: Record<BannerColor, FeatureIconColor> = {
 		[BANNER_COLORS.DEFAULT]: FEATURE_ICON_COLOR.NEUTRAL,
 		[BANNER_COLORS.NEUTRAL]: FEATURE_ICON_COLOR.NEUTRAL,

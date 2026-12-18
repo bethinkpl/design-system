@@ -1,6 +1,7 @@
 import Banner from './Banner.vue';
 import { BANNER_COLORS, BANNER_SIZES } from './Banner.consts';
 import { ICONS } from '../Icons/Icon';
+import { FEATURE_ICON_COLOR } from '../Icons/FeatureIcon';
 
 import { Args, ArgTypes, Meta, StoryFn } from '@storybook/vue3';
 import { useArgs } from '@storybook/preview-api';
@@ -35,6 +36,7 @@ const StoryTemplate: StoryFn<typeof Banner> = (args) => {
 						:closable="closable"
 						:icon="ICONS[icon]"
 						:color="color"
+						:icon-color="iconColor"
 						:title="title"
 						:buttonText="buttonText"
 						:is-expanded="isExpanded"
@@ -60,6 +62,7 @@ const args = {
 	size: BANNER_SIZES.MEDIUM,
 	color: BANNER_COLORS.DEFAULT,
 	icon: null,
+	iconColor: null,
 	isIconHiddenOnMobile: false,
 	title: 'Banner Title',
 	isTitleWeak: false,
@@ -77,6 +80,12 @@ const argTypes = {
 	icon: {
 		control: 'select',
 		options: [null, ...Object.keys(ICONS)],
+	},
+	iconColor: {
+		control: 'select',
+		options: [null, ...Object.values(FEATURE_ICON_COLOR)],
+		description: 'Applied only when color is default',
+		if: { arg: 'color', eq: BANNER_COLORS.DEFAULT },
 	},
 	isIconHiddenOnMobile: {
 		control: 'boolean',
