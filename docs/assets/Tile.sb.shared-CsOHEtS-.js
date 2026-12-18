@@ -1,4 +1,4 @@
-import{T as e,a as s,b as r,c as o}from"./Tile-DEQCenpp.js";import{D as a,B as i}from"./Banner-DeaGLYoe.js";import{I as t}from"./Icon-CIZ16O8d.js";const E=l=>`
+import{T as e,a as s,b as r,c as o}from"./Tile-DEQCenpp.js";import{D as a,B as i}from"./Banner-DD_gmd-l.js";import{I as t}from"./Icon-CIZ16O8d.js";const E=l=>`
 <div style="display: flex; row-gap: 16px; flex-direction: column">
 		<${l}
 			:additional-text="additionalText"

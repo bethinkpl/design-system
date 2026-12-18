@@ -13,7 +13,7 @@ const h = { class: "ds-datePicker__labelWrapper" }, b = {
   ref: "flatpickrInputRef",
   class: "ds-datePicker__hiddenInput"
 };
-function f(e, C, P, _, v, y) {
+function C(e, P, _, f, v, y) {
   const n = a("ds-tile"), p = a("date-box");
   return o(), t("div", {
     ref: "datePickerRef",
@@ -61,7 +61,7 @@ function f(e, C, P, _, v, y) {
     l("input", u, null, 512)
   ], 2);
 }
-const O = /* @__PURE__ */ E(c, [["render", f], ["__scopeId", "data-v-c3d7ca4f"]]);
+const O = /* @__PURE__ */ E(c, [["render", C], ["__scopeId", "data-v-ad320e30"]]);
 export {
   O as default
 };

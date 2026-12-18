@@ -331,8 +331,33 @@ export declare const components: {
             closable: {
                 type: import('vue').PropType<boolean>;
             };
+            title: {
+                type: import('vue').PropType<string>;
+                required: true;
+            };
+            isIconHiddenOnMobile: {
+                type: import('vue').PropType<boolean>;
+            };
+            size: {
+                type: import('vue').PropType<string>;
+            };
+            isTitleWeak: {
+                type: import('vue').PropType<boolean>;
+            };
             color: {
-                type: import('vue').PropType<import('../Banner').BannerColor>;
+                type: import('vue').PropType<"default">;
+            };
+            iconColor: {
+                type: import('vue').PropType<import('../..').FeatureIconColor | null>;
+            };
+        } | {
+            isExpanded: import('vue').PropType<boolean>;
+            icon: import('../Icons/Icon').IconItem | null;
+            buttonText: {
+                type: import('vue').PropType<string>;
+            };
+            closable: {
+                type: import('vue').PropType<boolean>;
             };
             title: {
                 type: import('vue').PropType<string>;
@@ -347,13 +372,19 @@ export declare const components: {
             isTitleWeak: {
                 type: import('vue').PropType<boolean>;
             };
+            color: {
+                type: import('vue').PropType<"primary" | "success" | "danger" | "fail" | "neutral" | "accent" | "info" | "warning">;
+            };
+            iconColor: {
+                type: import('vue').PropType<null>;
+            };
         }>> & Readonly<{
             onClose?: (() => any) | undefined;
             "onButton-clicked"?: (() => any) | undefined;
         }>, {}, {}, {}, {}, import('vue').ComponentOptionsMixin, import('vue').ComponentOptionsMixin, {
             close: () => void;
             "button-clicked": () => void;
-        }, import('vue').PublicProps, {}, true, {}, {}, import('vue').GlobalComponents, import('vue').GlobalDirectives, string, {}, any, import('vue').ComponentProvideOptions, {
+        }, import('vue').PublicProps, {} | {}, true, {}, {}, import('vue').GlobalComponents, import('vue').GlobalDirectives, string, {}, any, import('vue').ComponentProvideOptions, {
             P: {};
             B: {};
             D: {};
@@ -369,8 +400,33 @@ export declare const components: {
             closable: {
                 type: import('vue').PropType<boolean>;
             };
+            title: {
+                type: import('vue').PropType<string>;
+                required: true;
+            };
+            isIconHiddenOnMobile: {
+                type: import('vue').PropType<boolean>;
+            };
+            size: {
+                type: import('vue').PropType<string>;
+            };
+            isTitleWeak: {
+                type: import('vue').PropType<boolean>;
+            };
             color: {
-                type: import('vue').PropType<import('../Banner').BannerColor>;
+                type: import('vue').PropType<"default">;
+            };
+            iconColor: {
+                type: import('vue').PropType<import('../..').FeatureIconColor | null>;
+            };
+        } | {
+            isExpanded: import('vue').PropType<boolean>;
+            icon: import('../Icons/Icon').IconItem | null;
+            buttonText: {
+                type: import('vue').PropType<string>;
+            };
+            closable: {
+                type: import('vue').PropType<boolean>;
             };
             title: {
                 type: import('vue').PropType<string>;
@@ -385,10 +441,16 @@ export declare const components: {
             isTitleWeak: {
                 type: import('vue').PropType<boolean>;
             };
+            color: {
+                type: import('vue').PropType<"primary" | "success" | "danger" | "fail" | "neutral" | "accent" | "info" | "warning">;
+            };
+            iconColor: {
+                type: import('vue').PropType<null>;
+            };
         }>> & Readonly<{
             onClose?: (() => any) | undefined;
             "onButton-clicked"?: (() => any) | undefined;
-        }>, {}, {}, {}, {}, {}>;
+        }>, {}, {}, {}, {}, {} | {}>;
         __isFragment?: never;
         __isTeleport?: never;
         __isSuspense?: never;
@@ -400,9 +462,6 @@ export declare const components: {
         };
         closable: {
             type: import('vue').PropType<boolean>;
-        };
-        color: {
-            type: import('vue').PropType<import('../Banner').BannerColor>;
         };
         title: {
             type: import('vue').PropType<string>;
@@ -417,13 +476,47 @@ export declare const components: {
         isTitleWeak: {
             type: import('vue').PropType<boolean>;
         };
+        color: {
+            type: import('vue').PropType<"default">;
+        };
+        iconColor: {
+            type: import('vue').PropType<import('../..').FeatureIconColor | null>;
+        };
+    } | {
+        isExpanded: import('vue').PropType<boolean>;
+        icon: import('../Icons/Icon').IconItem | null;
+        buttonText: {
+            type: import('vue').PropType<string>;
+        };
+        closable: {
+            type: import('vue').PropType<boolean>;
+        };
+        title: {
+            type: import('vue').PropType<string>;
+            required: true;
+        };
+        isIconHiddenOnMobile: {
+            type: import('vue').PropType<boolean>;
+        };
+        size: {
+            type: import('vue').PropType<string>;
+        };
+        isTitleWeak: {
+            type: import('vue').PropType<boolean>;
+        };
+        color: {
+            type: import('vue').PropType<"primary" | "success" | "danger" | "fail" | "neutral" | "accent" | "info" | "warning">;
+        };
+        iconColor: {
+            type: import('vue').PropType<null>;
+        };
     }>> & Readonly<{
         onClose?: (() => any) | undefined;
         "onButton-clicked"?: (() => any) | undefined;
     }>, {}, {}, {}, {}, import('vue').ComponentOptionsMixin, import('vue').ComponentOptionsMixin, {
         close: () => void;
         "button-clicked": () => void;
-    }, string, {}, {}, string, {}, import('vue').GlobalComponents, import('vue').GlobalDirectives, string, import('vue').ComponentProvideOptions> & import('vue').VNodeProps & import('vue').AllowedComponentProps & import('vue').ComponentCustomProps & (new () => {
+    }, string, {} | {}, {}, string, {}, import('vue').GlobalComponents, import('vue').GlobalDirectives, string, import('vue').ComponentProvideOptions> & import('vue').VNodeProps & import('vue').AllowedComponentProps & import('vue').ComponentCustomProps & (new () => {
         $slots: {
             defaultText?(_: {}): any;
             rightSlot?(_: {}): any;

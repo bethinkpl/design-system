@@ -1,15 +1,15 @@
-import { defineComponent as k, mergeModels as A, useModel as B, computed as E, createElementBlock as n, openBlock as t, createElementVNode as d, normalizeClass as C, unref as s, createCommentVNode as i, createVNode as a, createTextVNode as S, toDisplayString as f, renderSlot as N, withCtx as D } from "vue";
+import { defineComponent as k, mergeModels as C, useModel as D, computed as p, createElementBlock as n, openBlock as t, createElementVNode as a, normalizeClass as A, unref as o, createCommentVNode as i, createVNode as c, createTextVNode as S, toDisplayString as f, renderSlot as N, withCtx as B } from "vue";
 import h from "../Buttons/Button/Button.vue.js";
 import { BUTTON_SIZES as y, BUTTON_TYPES as $, BUTTON_COLORS as F, BUTTON_RADIUSES as L } from "../Buttons/Button/Button.consts.js";
 import W from "../Divider/Divider.vue.js";
 import { DIVIDER_PROMINENCES as g } from "../Divider/Divider.consts.js";
 import R from "../Buttons/IconButton/IconButton.vue.js";
 import { ICON_BUTTON_COLORS as I, ICON_BUTTON_SIZES as O } from "../Buttons/IconButton/IconButton.consts.js";
-import { BANNER_SIZES as c, BANNER_COLORS as o } from "./Banner.consts.js";
+import { BANNER_COLORS as s, BANNER_SIZES as u } from "./Banner.consts.js";
 import b from "../Icons/FeatureIcon/FeatureIcon.vue.js";
 /* empty css                                    */
 import { FEATURE_ICON_COLOR as l, FEATURE_ICON_SIZES as v } from "../Icons/FeatureIcon/FeatureIcon.consts.js";
-import { ICONS as m } from "../Icons/Icon/Icon.consts.js";
+import { ICONS as T } from "../Icons/Icon/Icon.consts.js";
 const P = { class: "ds-banner" }, G = { class: "ds-banner__content" }, V = { class: "ds-banner__header" }, x = {
   key: 0,
   class: "ds-banner__iconWrapper"
@@ -37,83 +37,84 @@ const P = { class: "ds-banner" }, G = { class: "ds-banner__content" }, V = { cla
 }, Q = {
   key: 0,
   class: "ds-banner__expandedContainer"
-}, ee = { class: "ds-banner__expandedText" }, pe = /* @__PURE__ */ k({
+}, ee = { class: "ds-banner__expandedText" }, Ee = /* @__PURE__ */ k({
   __name: "Banner",
-  props: /* @__PURE__ */ A({
+  props: /* @__PURE__ */ C({
     icon: { default: null },
     buttonText: {},
     closable: { type: Boolean, default: !1 },
-    color: { default: () => o.DEFAULT },
     title: {},
     isIconHiddenOnMobile: { type: Boolean, default: !1 },
-    size: { default: () => c.MEDIUM },
-    isTitleWeak: { type: Boolean, default: !1 }
+    size: { default: () => u.MEDIUM },
+    isTitleWeak: { type: Boolean, default: !1 },
+    color: { default: () => s.DEFAULT },
+    iconColor: { default: null }
   }, {
     isExpanded: { type: Boolean, default: !1 },
     isExpandedModifiers: {}
   }),
-  emits: /* @__PURE__ */ A(["button-clicked", "close"], ["update:isExpanded"]),
-  setup(u) {
-    const _ = B(u, "isExpanded"), { sizeClass: M, colorClass: U } = z(), T = E(() => ({
-      [o.DEFAULT]: l.NEUTRAL,
-      [o.NEUTRAL]: l.NEUTRAL,
-      [o.PRIMARY]: l.PRIMARY,
-      [o.INFO]: l.INFO,
-      [o.SUCCESS]: l.SUCCESS,
-      [o.WARNING]: l.WARNING,
-      [o.FAIL]: l.FAIL,
-      [o.DANGER]: l.DANGER,
-      [o.ACCENT]: l.ACCENT
-    })[u.color]);
+  emits: /* @__PURE__ */ C(["button-clicked", "close"], ["update:isExpanded"]),
+  setup(d) {
+    const _ = D(d, "isExpanded"), { sizeClass: M, colorClass: U } = z(), m = p(() => d.color === s.DEFAULT && d.iconColor ? d.iconColor : {
+      [s.DEFAULT]: l.NEUTRAL,
+      [s.NEUTRAL]: l.NEUTRAL,
+      [s.PRIMARY]: l.PRIMARY,
+      [s.INFO]: l.INFO,
+      [s.SUCCESS]: l.SUCCESS,
+      [s.WARNING]: l.WARNING,
+      [s.FAIL]: l.FAIL,
+      [s.DANGER]: l.DANGER,
+      [s.ACCENT]: l.ACCENT
+    }[d.color]);
     function z() {
-      const e = E(() => ({
-        [o.NEUTRAL]: "-ds-neutral",
-        [o.DEFAULT]: "-ds-default",
-        [o.PRIMARY]: "-ds-primary",
-        [o.FAIL]: "-ds-fail",
-        [o.INFO]: "-ds-info",
-        [o.SUCCESS]: "-ds-success",
-        [o.WARNING]: "-ds-warning",
-        [o.DANGER]: "-ds-danger",
-        [o.ACCENT]: "-ds-accent"
-      })[u.color]), r = E(() => ({
-        [c.SMALL]: "-ds-small",
-        [c.MEDIUM]: "-ds-medium"
-      })[u.size]);
+      const e = p(() => ({
+        [s.NEUTRAL]: "-ds-neutral",
+        [s.DEFAULT]: "-ds-default",
+        [s.PRIMARY]: "-ds-primary",
+        [s.FAIL]: "-ds-fail",
+        [s.INFO]: "-ds-info",
+        [s.SUCCESS]: "-ds-success",
+        [s.WARNING]: "-ds-warning",
+        [s.DANGER]: "-ds-danger",
+        [s.ACCENT]: "-ds-accent"
+      })[d.color]), r = p(() => ({
+        [u.SMALL]: "-ds-small",
+        [u.MEDIUM]: "-ds-medium"
+      })[d.size]);
       return {
         colorClass: e,
         sizeClass: r
       };
     }
     return (e, r) => (t(), n("div", P, [
-      d("div", {
-        class: C(["ds-banner__inner", [
-          s(U),
-          s(M),
+      a("div", {
+        class: A(["ds-banner__inner", [
+          o(U),
+          o(M),
           {
             "-ds-iconHiddenOnMobile": e.isIconHiddenOnMobile
           }
         ]])
       }, [
-        d("div", G, [
-          d("div", V, [
-            e.icon && e.size === s(c).MEDIUM ? (t(), n("div", x, [
-              a(s(b), {
+        a("div", G, [
+          a("div", V, [
+            e.icon && e.size === o(u).MEDIUM ? (t(), n("div", x, [
+              c(o(b), {
                 icon: e.icon,
-                color: T.value,
-                size: s(v).SMALL
+                color: m.value,
+                size: o(v).SMALL
               }, null, 8, ["icon", "color", "size"])
             ])) : i("", !0),
-            d("div", H, [
-              d("div", Y, [
-                d("div", {
-                  class: C(["ds-banner__title", { "-ds-titleWeak": e.isTitleWeak }])
+            a("div", H, [
+              a("div", Y, [
+                a("div", {
+                  class: A(["ds-banner__title", { "-ds-titleWeak": e.isTitleWeak }])
                 }, [
-                  e.icon && e.size === s(c).SMALL ? (t(), n("div", Z, [
-                    a(s(b), {
+                  e.icon && e.size === o(u).SMALL ? (t(), n("div", Z, [
+                    c(o(b), {
                       icon: e.icon,
-                      color: T.value,
-                      size: s(v).X_SMALL
+                      color: m.value,
+                      size: o(v).X_SMALL
                     }, null, 8, ["icon", "color", "size"])
                   ])) : i("", !0),
                   S(" " + f(e.title), 1)
@@ -124,14 +125,14 @@ const P = { class: "ds-banner" }, G = { class: "ds-banner__content" }, V = { cla
               ]),
               e.buttonText || e.$slots.rightSlot ? (t(), n("div", X, [
                 e.buttonText ? (t(), n("div", K, [
-                  a(s(h), {
+                  c(o(h), {
                     class: "ds-banner__ctaButton",
-                    color: s(F).NEUTRAL,
-                    type: s($).OUTLINED,
-                    size: s(y).SMALL,
-                    onClick: r[0] || (r[0] = (p) => e.$emit("button-clicked"))
+                    color: o(F).NEUTRAL,
+                    type: o($).OUTLINED,
+                    size: o(y).SMALL,
+                    onClick: r[0] || (r[0] = (E) => e.$emit("button-clicked"))
                   }, {
-                    default: D(() => [
+                    default: B(() => [
                       S(f(e.buttonText), 1)
                     ]),
                     _: 1
@@ -144,29 +145,29 @@ const P = { class: "ds-banner" }, G = { class: "ds-banner__content" }, V = { cla
             ])
           ]),
           e.$slots.expandedText ? (t(), n("div", q, [
-            a(s(R), {
-              size: s(O).SMALL,
-              icon: _.value ? s(m).FA_CHEVRON_UP : s(m).FA_CHEVRON_DOWN,
-              color: s(I).NEUTRAL,
-              radius: s(L).CAPSULE,
-              onClick: r[1] || (r[1] = (p) => _.value = !_.value)
+            c(o(R), {
+              size: o(O).SMALL,
+              icon: _.value ? o(T).FA_CHEVRON_UP : o(T).FA_CHEVRON_DOWN,
+              color: o(I).NEUTRAL,
+              radius: o(L).CAPSULE,
+              onClick: r[1] || (r[1] = (E) => _.value = !_.value)
             }, null, 8, ["size", "icon", "color", "radius"])
           ])) : i("", !0),
           !e.$slots.expandedText && e.closable ? (t(), n("div", J, [
-            a(s(R), {
-              size: s(O).SMALL,
-              icon: s(m).FA_XMARK,
-              color: s(I).NEUTRAL,
-              radius: s(L).CAPSULE,
-              onClick: r[2] || (r[2] = (p) => e.$emit("close"))
+            c(o(R), {
+              size: o(O).SMALL,
+              icon: o(T).FA_XMARK,
+              color: o(I).NEUTRAL,
+              radius: o(L).CAPSULE,
+              onClick: r[2] || (r[2] = (E) => e.$emit("close"))
             }, null, 8, ["size", "icon", "color", "radius"])
           ])) : i("", !0)
         ]),
         e.$slots.expandedText && _.value ? (t(), n("div", Q, [
-          a(s(W), {
-            prominence: s(g).STRONG
+          c(o(W), {
+            prominence: o(g).STRONG
           }, null, 8, ["prominence"]),
-          d("div", ee, [
+          a("div", ee, [
             N(e.$slots, "expandedText", {}, void 0, !0)
           ])
         ])) : i("", !0)
@@ -175,6 +176,6 @@ const P = { class: "ds-banner" }, G = { class: "ds-banner__content" }, V = { cla
   }
 });
 export {
-  pe as default
+  Ee as default
 };
 //# sourceMappingURL=Banner.vue2.js.map
