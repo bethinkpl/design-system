@@ -1,6 +1,11 @@
 <template>
 	<teleport to="body">
-		<div class="ds-modal" v-bind="$attrs" @click.self="$emit('close-modal')">
+		<div
+			class="ds-modal"
+			v-bind="$attrs"
+			@pointerdown.capture="onPointerDown"
+			@click.self="onOverlayClick"
+		>
 			<div
 				class="ds-modal__wrapper"
 				:class="{
@@ -396,7 +401,7 @@ import WnlButton, {
 	ButtonState,
 } from '../../Buttons/Button';
 import WnlIconButton, { ICON_BUTTON_COLORS } from '../../Buttons/IconButton';
-import { defineComponent, toRaw } from 'vue';
+import { defineComponent, ref, toRaw } from 'vue';
 
 export default defineComponent({
 	name: 'Modal',
@@ -527,8 +532,24 @@ export default defineComponent({
 		'secondary-button-click': () => true,
 		'primary-button-click': () => true,
 	},
-	setup() {
+	setup(_, { emit }) {
+		// When a press starts inside the modal and ends on the overlay (e.g. while selecting text),
+		// the browser dispatches `click` on the overlay, so we need to check where the press started.
+		const isPressStartedInside = ref(false);
+
+		const onPointerDown = (event: PointerEvent) => {
+			isPressStartedInside.value = event.target !== event.currentTarget;
+		};
+
+		const onOverlayClick = () => {
+			if (!isPressStartedInside.value) {
+				emit('close-modal');
+			}
+		};
+
 		return {
+			onPointerDown,
+			onOverlayClick,
 			BUTTON_COLORS,
 			BUTTON_ELEVATIONS,
 			BUTTON_RADIUSES,
