@@ -66,4 +66,44 @@ describe('Modal', () => {
 			expect(wrapper.find('.ds-modal__footer').classes('-ds-horizontal')).toBe(isHorizontal);
 		},
 	);
+
+	describe('closing by overlay click', () => {
+		const setup = () =>
+			mount(Modal, {
+				slots: {
+					default: () => h('input', { id: 'test-input' }),
+				},
+				global: {
+					stubs: {
+						teleport: true,
+					},
+				},
+			});
+
+		it('emits close-modal when the press starts on the overlay', async () => {
+			const wrapper = setup();
+			const overlay = wrapper.find('.ds-modal');
+
+			await overlay.trigger('pointerdown');
+			await overlay.trigger('click');
+
+			expect(wrapper.emitted('close-modal')).toHaveLength(1);
+		});
+
+		it('does not emit close-modal when the press starts inside and ends on the overlay', async () => {
+			const wrapper = setup();
+			const overlay = wrapper.find('.ds-modal');
+
+			await wrapper.find('#test-input').trigger('pointerdown');
+			await overlay.trigger('pointerup');
+			await overlay.trigger('click');
+
+			expect(wrapper.emitted('close-modal')).toBeUndefined();
+
+			await overlay.trigger('pointerdown');
+			await overlay.trigger('click');
+
+			expect(wrapper.emitted('close-modal')).toHaveLength(1);
+		});
+	});
 });
