@@ -1,13 +1,13 @@
 import d from "./BasicRichListItem.vue2.js";
-import { resolveComponent as r, createBlock as p, openBlock as m, normalizeClass as u, createSlots as a, withCtx as s, createElementVNode as b, createVNode as g, renderSlot as i } from "vue";
+import { resolveComponent as r, createBlock as p, openBlock as m, normalizeClass as u, createSlots as a, withCtx as s, createElementVNode as b, createVNode as v, renderSlot as i } from "vue";
 /* empty css                       */
-import v from "../../../_virtual/_plugin-vue_export-helper.js";
+import g from "../../../_virtual/_plugin-vue_export-helper.js";
 const c = { class: "ds-basicRichListItem__content" };
-function y(e, o, $, h, f, S) {
+function y(e, o, $, f, h, S) {
   const l = r("ds-text-group"), n = r("rich-list-item");
   return m(), p(n, {
     size: e.size,
-    type: e.type,
+    variant: e.variant,
     layout: e.layout,
     "is-interactive": e.isInteractive,
     "is-draggable": e.isDraggable,
@@ -34,7 +34,7 @@ function y(e, o, $, h, f, S) {
   }, a({
     content: s(() => [
       b("div", c, [
-        g(l, {
+        v(l, {
           "eyebrow-text": e.eyebrow,
           "eyebrow-text-ellipsis": e.eyebrowEllipsis,
           "is-eyebrow-text-uppercase": e.isEyebrowUppercase,
@@ -88,9 +88,9 @@ function y(e, o, $, h, f, S) {
       ]),
       key: "3"
     } : void 0
-  ]), 1032, ["size", "type", "layout", "is-interactive", "is-draggable", "icon", "icon-color", "icon-color-hex", "is-dimmed", "border-color", "border-color-hex", "state", "background-color", "elevation", "has-draggable-handler", "has-actions-slot-divider", "is-selectable", "is-selected", "class"]);
+  ]), 1032, ["size", "variant", "layout", "is-interactive", "is-draggable", "icon", "icon-color", "icon-color-hex", "is-dimmed", "border-color", "border-color-hex", "state", "background-color", "elevation", "has-draggable-handler", "has-actions-slot-divider", "is-selectable", "is-selected", "class"]);
 }
-const w = /* @__PURE__ */ v(d, [["render", y], ["__scopeId", "data-v-b885ca59"]]);
+const w = /* @__PURE__ */ g(d, [["render", y], ["__scopeId", "data-v-1f4689ac"]]);
 export {
   w as default
 };

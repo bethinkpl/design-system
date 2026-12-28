@@ -1,7 +1,7 @@
 import { defineComponent as s, toRaw as d } from "vue";
 import p from "../../TextGroup/TextGroup.vue.js";
 import f from "../RichListItem/RichListItem.vue.js";
-import { RICH_LIST_ITEM_BACKGROUND_COLOR as r, RICH_LIST_ITEM_SIZE as t, RICH_LIST_ITEM_LAYOUT as o, RICH_LIST_ITEM_STATE as l, RICH_LIST_ITEM_TYPE as u, RICH_LIST_ITEM_ELEVATION as T, RICH_LIST_ITEM_BORDER_COLOR as I } from "../RichListItem/RichListItem.consts.js";
+import { RICH_LIST_ITEM_BACKGROUND_COLOR as r, RICH_LIST_ITEM_SIZE as t, RICH_LIST_ITEM_LAYOUT as o, RICH_LIST_ITEM_STATE as l, RICH_LIST_ITEM_VARIANTS as u, RICH_LIST_ITEM_ELEVATION as T, RICH_LIST_ITEM_BORDER_COLOR as I } from "../RichListItem/RichListItem.consts.js";
 import { TEXT_GROUP_MAIN_TEXT_COLORS as i, TEXT_GROUP_STATES as a, TEXT_GROUP_SIZES as n } from "../../TextGroup/TextGroup.consts.js";
 import { ICON_COLORS as S, ICONS as c } from "../../Icons/Icon/Icon.consts.js";
 const v = s({
@@ -11,7 +11,7 @@ const v = s({
     RichListItem: f
   },
   props: {
-    type: {
+    variant: {
       type: String,
       default: u.DEFAULT,
       validator(e) {
@@ -145,6 +145,12 @@ const v = s({
     isTextGroupSelected: {
       type: Boolean,
       default: !1
+    },
+    // Removed props kept as removal markers so existing usages fail type-checking.
+    /** @deprecated renamed to `variant` */
+    type: {
+      type: Object,
+      default: void 0
     }
   },
   emits: {

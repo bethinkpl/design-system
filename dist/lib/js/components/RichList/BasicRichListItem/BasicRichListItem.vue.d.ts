@@ -1,13 +1,14 @@
 import { PropType } from 'vue';
+import { RemovedProp } from '../../../utils/type.utils';
 import { IconColor, IconItem } from '../../Icons/Icon';
 import { TextGroupMainTextColor, TextGroupSize, TextGroupState } from '../../TextGroup';
-import { RichListItemBackgroundColor, RichListItemBorderColor, RichListItemElevation, RichListItemLayout, RichListItemSize, RichListItemState, RichListItemType } from '../RichListItem';
+import { RichListItemBackgroundColor, RichListItemBorderColor, RichListItemElevation, RichListItemLayout, RichListItemSize, RichListItemState, RichListItemVariant } from '../RichListItem';
 
 declare const _default: import('vue').DefineComponent<import('vue').ExtractPropTypes<{
-    type: {
-        type: PropType<RichListItemType>;
+    variant: {
+        type: PropType<RichListItemVariant>;
         default: "default";
-        validator(type: RichListItemType): boolean;
+        validator(variant: RichListItemVariant): boolean;
     };
     state: {
         type: PropType<RichListItemState>;
@@ -120,6 +121,10 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
     isTextGroupSelected: {
         type: BooleanConstructor;
         default: boolean;
+    };
+    type: {
+        type: PropType<RemovedProp<"renamed to variant">>;
+        default: undefined;
     };
 }>, {}, {
     hovered: boolean;
@@ -139,10 +144,10 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
 }, {}, import('vue').ComponentOptionsMixin, import('vue').ComponentOptionsMixin, {
     'update:is-selected': (value: boolean) => true;
 }, string, import('vue').PublicProps, Readonly<import('vue').ExtractPropTypes<{
-    type: {
-        type: PropType<RichListItemType>;
+    variant: {
+        type: PropType<RichListItemVariant>;
         default: "default";
-        validator(type: RichListItemType): boolean;
+        validator(variant: RichListItemVariant): boolean;
     };
     state: {
         type: PropType<RichListItemState>;
@@ -256,15 +261,20 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
         type: BooleanConstructor;
         default: boolean;
     };
+    type: {
+        type: PropType<RemovedProp<"renamed to variant">>;
+        default: undefined;
+    };
 }>> & Readonly<{
     "onUpdate:is-selected"?: ((value: boolean) => any) | undefined;
 }>, {
     icon: any;
     size: RichListItemSize;
-    type: RichListItemType;
+    type: RemovedProp<"renamed to variant">;
     text: string;
     elevation: "small";
     backgroundColor: RichListItemBackgroundColor;
+    variant: RichListItemVariant;
     state: RichListItemState;
     iconColor: string;
     supportingText: string;
@@ -479,10 +489,10 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
         };
     });
     RichListItem: import('vue').DefineComponent<import('vue').ExtractPropTypes<{
-        type: {
-            type: PropType<RichListItemType>;
+        variant: {
+            type: PropType<RichListItemVariant>;
             default: "default";
-            validator(type: RichListItemType): boolean;
+            validator(variant: RichListItemVariant): boolean;
         };
         layout: {
             type: PropType<RichListItemLayout>;
@@ -563,6 +573,10 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
         isSelected: {
             type: BooleanConstructor;
             default: boolean;
+        };
+        type: {
+            type: PropType<RemovedProp<"renamed to variant">>;
+            default: undefined;
         };
     }>, {
         ICONS: {
@@ -871,7 +885,7 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
             X_LARGE: string;
             XX_LARGE: string;
         };
-        RICH_LIST_ITEM_TYPE: {
+        RICH_LIST_ITEM_VARIANTS: {
             readonly DEFAULT: "default";
             readonly FLAT: "flat";
         };
@@ -907,10 +921,10 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
         click: (event: Event) => true;
         'update:is-selected': (isSelected: boolean) => true;
     }, string, import('vue').PublicProps, Readonly<import('vue').ExtractPropTypes<{
-        type: {
-            type: PropType<RichListItemType>;
+        variant: {
+            type: PropType<RichListItemVariant>;
             default: "default";
-            validator(type: RichListItemType): boolean;
+            validator(variant: RichListItemVariant): boolean;
         };
         layout: {
             type: PropType<RichListItemLayout>;
@@ -992,6 +1006,10 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
             type: BooleanConstructor;
             default: boolean;
         };
+        type: {
+            type: PropType<RemovedProp<"renamed to variant">>;
+            default: undefined;
+        };
     }>> & Readonly<{
         onClick?: ((event: Event) => any) | undefined;
         "onUpdate:is-selected"?: ((isSelected: boolean) => any) | undefined;
@@ -999,9 +1017,10 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
     }>, {
         icon: any;
         size: RichListItemSize;
-        type: RichListItemType;
+        type: RemovedProp<"renamed to variant">;
         elevation: "small";
         backgroundColor: RichListItemBackgroundColor;
+        variant: RichListItemVariant;
         state: RichListItemState;
         iconColor: string;
         isInteractive: boolean;

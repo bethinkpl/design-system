@@ -2,7 +2,7 @@ import c from "../../Icons/FeatureIcon/FeatureIcon.vue.js";
 /* empty css                                       */
 import { MODAL_FOOTER_LAYOUTS as n, MODAL_HEADER_TITLE_SIZES as u, MODAL_SIZES as l } from "./Modal.consts.js";
 import d from "../../Buttons/Button/Button.vue.js";
-import { BUTTON_STATES as e, BUTTON_COLORS as r, BUTTON_TYPES as f, BUTTON_RADIUSES as s, BUTTON_ELEVATIONS as T } from "../../Buttons/Button/Button.consts.js";
+import { BUTTON_STATES as e, BUTTON_COLORS as r, BUTTON_VARIANTS as f, BUTTON_RADIUSES as s, BUTTON_ELEVATIONS as T } from "../../Buttons/Button/Button.consts.js";
 import y from "../../Buttons/IconButton/IconButton.vue.js";
 import { ICON_BUTTON_COLORS as S } from "../../Buttons/IconButton/IconButton.consts.js";
 import { defineComponent as p, toRaw as a } from "vue";
@@ -140,7 +140,7 @@ const N = p({
       BUTTON_COLORS: r,
       BUTTON_ELEVATIONS: T,
       BUTTON_RADIUSES: s,
-      BUTTON_TYPES: f,
+      BUTTON_VARIANTS: f,
       ICONS: o,
       ICON_BUTTON_COLORS: S,
       ICON_SIZES: m,

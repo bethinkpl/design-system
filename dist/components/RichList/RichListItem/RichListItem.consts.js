@@ -1,11 +1,11 @@
 const I = {
   DEFAULT: "default",
   FLAT: "flat"
-}, E = {
+}, A = {
   DEFAULT: "default",
   LOADING: "loading",
   DRAG: "drag"
-}, A = {
+}, E = {
   SMALL: "small",
   MEDIUM: "medium"
 }, _ = {
@@ -34,19 +34,19 @@ const I = {
   NEUTRAL_WEAK: "neutral-weak"
 }, a = {
   SMALL: "small"
-}, L = {
+}, R = {
   HORIZONTAL: "horizontal",
   VERTICAL: "vertical"
-}, R = 100, e = 80;
+}, L = 100, e = 80;
 export {
   T as RICH_LIST_ITEM_BACKGROUND_COLOR,
   _ as RICH_LIST_ITEM_BORDER_COLOR,
   a as RICH_LIST_ITEM_ELEVATION,
-  L as RICH_LIST_ITEM_LAYOUT,
+  R as RICH_LIST_ITEM_LAYOUT,
   e as RICH_LIST_ITEM_MEDIA_HORIZONTAL_HEIGHT,
-  R as RICH_LIST_ITEM_MEDIA_HORIZONTAL_WIDTH,
-  A as RICH_LIST_ITEM_SIZE,
-  E as RICH_LIST_ITEM_STATE,
-  I as RICH_LIST_ITEM_TYPE
+  L as RICH_LIST_ITEM_MEDIA_HORIZONTAL_WIDTH,
+  E as RICH_LIST_ITEM_SIZE,
+  A as RICH_LIST_ITEM_STATE,
+  I as RICH_LIST_ITEM_VARIANTS
 };
 //# sourceMappingURL=RichListItem.consts.js.map

@@ -2,10 +2,10 @@ import { defineComponent as s, toRaw as n } from "vue";
 import d from "../../Divider/Divider.vue.js";
 import u from "../../Form/Checkbox/Checkbox.vue.js";
 import c from "../../Icons/Icon/Icon.vue.js";
-import { ICON_SIZES as h, ICONS as l, ICON_COLORS as C } from "../../Icons/Icon/Icon.consts.js";
-import { RICH_LIST_ITEM_BACKGROUND_COLOR as a, RICH_LIST_ITEM_SIZE as i, RICH_LIST_ITEM_STATE as r, RICH_LIST_ITEM_LAYOUT as o, RICH_LIST_ITEM_TYPE as t, RICH_LIST_ITEM_ELEVATION as g, RICH_LIST_ITEM_BORDER_COLOR as p } from "./RichListItem.consts.js";
-import { CHECKBOX_ELEVATIONS as I } from "../../Form/Checkbox/Checkbox.consts.js";
-const y = s({
+import { ICON_SIZES as h, ICONS as a, ICON_COLORS as C } from "../../Icons/Icon/Icon.consts.js";
+import { RICH_LIST_ITEM_BACKGROUND_COLOR as l, RICH_LIST_ITEM_SIZE as i, RICH_LIST_ITEM_STATE as r, RICH_LIST_ITEM_LAYOUT as o, RICH_LIST_ITEM_VARIANTS as e, RICH_LIST_ITEM_ELEVATION as g, RICH_LIST_ITEM_BORDER_COLOR as I } from "./RichListItem.consts.js";
+import { CHECKBOX_ELEVATIONS as f } from "../../Form/Checkbox/Checkbox.consts.js";
+const L = s({
   name: "RichListItem",
   components: {
     DsCheckbox: u,
@@ -13,32 +13,32 @@ const y = s({
     DsIcon: c
   },
   props: {
-    type: {
+    variant: {
       type: String,
-      default: t.DEFAULT,
-      validator(e) {
-        return Object.values(t).includes(e);
+      default: e.DEFAULT,
+      validator(t) {
+        return Object.values(e).includes(t);
       }
     },
     layout: {
       type: String,
       default: o.HORIZONTAL,
-      validator(e) {
-        return Object.values(o).includes(e);
+      validator(t) {
+        return Object.values(o).includes(t);
       }
     },
     state: {
       type: String,
       default: r.DEFAULT,
-      validator(e) {
-        return Object.values(r).includes(e);
+      validator(t) {
+        return Object.values(r).includes(t);
       }
     },
     size: {
       type: String,
       default: i.MEDIUM,
-      validator(e) {
-        return Object.values(i).includes(e);
+      validator(t) {
+        return Object.values(i).includes(t);
       }
     },
     isInteractive: {
@@ -56,15 +56,15 @@ const y = s({
     icon: {
       type: Object,
       default: null,
-      validator(e) {
-        return Object.values(l).includes(n(e));
+      validator(t) {
+        return Object.values(a).includes(n(t));
       }
     },
     iconColor: {
       type: String,
       default: null,
-      validator(e) {
-        return Object.values(C).includes(e);
+      validator(t) {
+        return Object.values(C).includes(t);
       }
     },
     iconColorHex: {
@@ -74,8 +74,8 @@ const y = s({
     borderColor: {
       type: String,
       default: null,
-      validator(e) {
-        return Object.values(p).includes(e);
+      validator(t) {
+        return Object.values(I).includes(t);
       }
     },
     borderColorHex: {
@@ -88,16 +88,16 @@ const y = s({
     },
     backgroundColor: {
       type: String,
-      default: a.NEUTRAL,
-      validator(e) {
-        return Object.values(a).includes(e);
+      default: l.NEUTRAL,
+      validator(t) {
+        return Object.values(l).includes(t);
       }
     },
     elevation: {
       type: String,
       default: null,
-      validator(e) {
-        return Object.values(g).includes(e);
+      validator(t) {
+        return Object.values(g).includes(t);
       }
     },
     hasDraggableHandler: {
@@ -115,28 +115,34 @@ const y = s({
     isSelected: {
       type: Boolean,
       default: !1
+    },
+    // Removed props kept as removal markers so existing usages fail type-checking.
+    /** @deprecated renamed to `variant` */
+    type: {
+      type: Object,
+      default: void 0
     }
   },
   emits: {
     "icon-click": () => !0,
-    click: (e) => !0,
-    "update:is-selected": (e) => !0
+    click: (t) => !0,
+    "update:is-selected": (t) => !0
   },
   setup() {
     return {
-      ICONS: l,
+      ICONS: a,
       ICON_SIZES: h,
-      RICH_LIST_ITEM_TYPE: t,
+      RICH_LIST_ITEM_VARIANTS: e,
       RICH_LIST_ITEM_STATE: r,
       RICH_LIST_ITEM_SIZE: i,
-      CHECKBOX_ELEVATIONS: I
+      CHECKBOX_ELEVATIONS: f
     };
   },
   computed: {
     classList() {
       return {
-        "-ds-default": this.type === t.DEFAULT,
-        "-ds-flat": this.type === t.FLAT,
+        "-ds-default": this.variant === e.DEFAULT,
+        "-ds-flat": this.variant === e.FLAT,
         "-ds-horizontal": this.isHorizontal,
         "-ds-verticalWithMedia": this.isVertical && this.hasMedia,
         "-ds-vertical": this.isVertical,
@@ -144,10 +150,10 @@ const y = s({
         "-ds-dimmed": this.isDimmed,
         "-ds-interactive": this.isInteractive,
         "-ds-small": this.size === i.SMALL,
-        ...this.backgroundColor && this.type !== t.FLAT && {
+        ...this.backgroundColor && this.variant !== e.FLAT && {
           [`-ds-background-${this.backgroundColor}`]: !0
         },
-        ...this.elevation && this.type !== t.FLAT && {
+        ...this.elevation && this.variant !== e.FLAT && {
           [`-ds-elevation-${this.elevation}`]: !0
         },
         "-ds-draggable": this.isDraggable,
@@ -191,6 +197,6 @@ const y = s({
   }
 });
 export {
-  y as default
+  L as default
 };
 //# sourceMappingURL=RichListItem.vue2.js.map

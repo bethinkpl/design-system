@@ -120,7 +120,7 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
         readonly CAPSULE: "capsule";
         readonly ROUNDED: "rounded";
     };
-    BUTTON_TYPES: {
+    BUTTON_VARIANTS: {
         readonly FILLED: "filled";
         readonly OUTLINED: "outlined";
         readonly TEXT: "text";
@@ -635,8 +635,8 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
             size: {
                 type: import('vue').PropType<string>;
             };
-            type: {
-                type: import('vue').PropType<string>;
+            variant: {
+                type: import('vue').PropType<import('../../Buttons/Button').ButtonVariant>;
             };
             color: {
                 type: import('vue').PropType<string | null>;
@@ -654,6 +654,9 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
             };
             as: {
                 type: import('vue').PropType<"a" | "button" | "span" | "router-link" | "nuxt-link">;
+            };
+            type: {
+                type: import('vue').PropType<import('../../../utils/type.utils').RemovedProp<"renamed to variant">>;
             };
         }>> & Readonly<{}>, {}, {}, {}, {}, import('vue').ComponentOptionsMixin, import('vue').ComponentOptionsMixin, {}, import('vue').PublicProps, {}, true, {}, {}, import('vue').GlobalComponents, import('vue').GlobalDirectives, string, {}, any, import('vue').ComponentProvideOptions, {
             P: {};
@@ -666,8 +669,8 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
             size: {
                 type: import('vue').PropType<string>;
             };
-            type: {
-                type: import('vue').PropType<string>;
+            variant: {
+                type: import('vue').PropType<import('../../Buttons/Button').ButtonVariant>;
             };
             color: {
                 type: import('vue').PropType<string | null>;
@@ -686,6 +689,9 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
             as: {
                 type: import('vue').PropType<"a" | "button" | "span" | "router-link" | "nuxt-link">;
             };
+            type: {
+                type: import('vue').PropType<import('../../../utils/type.utils').RemovedProp<"renamed to variant">>;
+            };
         }>> & Readonly<{}>, {}, {}, {}, {}, {}>;
         __isFragment?: never;
         __isTeleport?: never;
@@ -694,8 +700,8 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
         size: {
             type: import('vue').PropType<string>;
         };
-        type: {
-            type: import('vue').PropType<string>;
+        variant: {
+            type: import('vue').PropType<import('../../Buttons/Button').ButtonVariant>;
         };
         color: {
             type: import('vue').PropType<string | null>;
@@ -714,6 +720,9 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
         as: {
             type: import('vue').PropType<"a" | "button" | "span" | "router-link" | "nuxt-link">;
         };
+        type: {
+            type: import('vue').PropType<import('../../../utils/type.utils').RemovedProp<"renamed to variant">>;
+        };
     }>> & Readonly<{}>, {}, {}, {}, {}, import('vue').ComponentOptionsMixin, import('vue').ComponentOptionsMixin, {}, string, {}, {}, string, {}, import('vue').GlobalComponents, import('vue').GlobalDirectives, string, import('vue').ComponentProvideOptions> & import('vue').VNodeProps & import('vue').AllowedComponentProps & import('vue').ComponentCustomProps & (new () => {
         $slots: {
             default?(_: {}): any;
@@ -730,10 +739,10 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
             default: "capsule";
             validator(value: import('../../Buttons/Button').ButtonRadius): boolean;
         };
-        type: {
-            type: StringConstructor;
+        variant: {
+            type: import('vue').PropType<import('../../Buttons/IconButton').IconButtonVariant>;
             default: "icon-only";
-            validator(value: import('../../Buttons/IconButton').IconButtonType): boolean;
+            validator(value: import('../../Buttons/IconButton').IconButtonVariant): boolean;
         };
         icon: {
             type: ObjectConstructor;
@@ -763,6 +772,10 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
             type: StringConstructor;
             default: "default";
             validator(value: import('../../../utils/type.utils').Value<typeof import('../../Buttons/IconButton').ICON_BUTTON_STATES>): boolean;
+        };
+        type: {
+            type: import('vue').PropType<import('../../../utils/type.utils').RemovedProp<"renamed to variant">>;
+            default: undefined;
         };
     }>, {
         ICON_BUTTON_STATE_MAP: Record<import('../../Buttons/IconButton').IconButtonState, ButtonState>;
@@ -1089,7 +1102,7 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
             readonly ALL_IN_COLOR: "all-in-color";
             readonly NEUTRAL_LABEL: "neutral-label";
         }>;
-        ICON_BUTTON_TYPES: Readonly<{
+        ICON_BUTTON_VARIANTS: Readonly<{
             readonly ICON_ONLY: "icon-only";
             readonly OUTLINED: "outlined";
             readonly FILLED: "filled";
@@ -1124,7 +1137,7 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
         }>;
     }, {
         iconSize(): string;
-        buttonType(): string;
+        buttonVariant(): import('../../Buttons/Button').ButtonVariant;
         computedColor(): string | undefined;
         isButtonColor(): boolean;
         colorClassName(): string;
@@ -1139,10 +1152,10 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
             default: "capsule";
             validator(value: import('../../Buttons/Button').ButtonRadius): boolean;
         };
-        type: {
-            type: StringConstructor;
+        variant: {
+            type: import('vue').PropType<import('../../Buttons/IconButton').IconButtonVariant>;
             default: "icon-only";
-            validator(value: import('../../Buttons/IconButton').IconButtonType): boolean;
+            validator(value: import('../../Buttons/IconButton').IconButtonVariant): boolean;
         };
         icon: {
             type: ObjectConstructor;
@@ -1173,12 +1186,17 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
             default: "default";
             validator(value: import('../../../utils/type.utils').Value<typeof import('../../Buttons/IconButton').ICON_BUTTON_STATES>): boolean;
         };
+        type: {
+            type: import('vue').PropType<import('../../../utils/type.utils').RemovedProp<"renamed to variant">>;
+            default: undefined;
+        };
     }>> & Readonly<{}>, {
         size: string;
-        type: string;
+        type: import('../../../utils/type.utils').RemovedProp<"renamed to variant">;
         touchableDeprecated: boolean;
         color: string;
         elevation: string;
+        variant: import('../../Buttons/IconButton').IconButtonVariant;
         radius: string;
         state: string;
         colorScheme: string;
@@ -1263,8 +1281,8 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
                 size: {
                     type: import('vue').PropType<string>;
                 };
-                type: {
-                    type: import('vue').PropType<string>;
+                variant: {
+                    type: import('vue').PropType<import('../../Buttons/Button').ButtonVariant>;
                 };
                 color: {
                     type: import('vue').PropType<string | null>;
@@ -1282,6 +1300,9 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
                 };
                 as: {
                     type: import('vue').PropType<"a" | "button" | "span" | "router-link" | "nuxt-link">;
+                };
+                type: {
+                    type: import('vue').PropType<import('../../../utils/type.utils').RemovedProp<"renamed to variant">>;
                 };
             }>> & Readonly<{}>, {}, {}, {}, {}, import('vue').ComponentOptionsMixin, import('vue').ComponentOptionsMixin, {}, import('vue').PublicProps, {}, true, {}, {}, import('vue').GlobalComponents, import('vue').GlobalDirectives, string, {}, any, import('vue').ComponentProvideOptions, {
                 P: {};
@@ -1294,8 +1315,8 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
                 size: {
                     type: import('vue').PropType<string>;
                 };
-                type: {
-                    type: import('vue').PropType<string>;
+                variant: {
+                    type: import('vue').PropType<import('../../Buttons/Button').ButtonVariant>;
                 };
                 color: {
                     type: import('vue').PropType<string | null>;
@@ -1314,6 +1335,9 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
                 as: {
                     type: import('vue').PropType<"a" | "button" | "span" | "router-link" | "nuxt-link">;
                 };
+                type: {
+                    type: import('vue').PropType<import('../../../utils/type.utils').RemovedProp<"renamed to variant">>;
+                };
             }>> & Readonly<{}>, {}, {}, {}, {}, {}>;
             __isFragment?: never;
             __isTeleport?: never;
@@ -1322,8 +1346,8 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
             size: {
                 type: import('vue').PropType<string>;
             };
-            type: {
-                type: import('vue').PropType<string>;
+            variant: {
+                type: import('vue').PropType<import('../../Buttons/Button').ButtonVariant>;
             };
             color: {
                 type: import('vue').PropType<string | null>;
@@ -1341,6 +1365,9 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
             };
             as: {
                 type: import('vue').PropType<"a" | "button" | "span" | "router-link" | "nuxt-link">;
+            };
+            type: {
+                type: import('vue').PropType<import('../../../utils/type.utils').RemovedProp<"renamed to variant">>;
             };
         }>> & Readonly<{}>, {}, {}, {}, {}, import('vue').ComponentOptionsMixin, import('vue').ComponentOptionsMixin, {}, string, {}, {}, string, {}, import('vue').GlobalComponents, import('vue').GlobalDirectives, string, import('vue').ComponentProvideOptions> & import('vue').VNodeProps & import('vue').AllowedComponentProps & import('vue').ComponentCustomProps & (new () => {
             $slots: {

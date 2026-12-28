@@ -30,10 +30,10 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
         required: true;
         validator(icon: unknown): boolean;
     };
-    type: {
+    controlType: {
         type: PropType<SelectionControlType>;
         required: true;
-        validator(type: SelectionControlType): boolean;
+        validator(controlType: SelectionControlType): boolean;
     };
 }>, {}, {
     isFocused: boolean;
@@ -82,10 +82,10 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
         required: true;
         validator(icon: unknown): boolean;
     };
-    type: {
+    controlType: {
         type: PropType<SelectionControlType>;
         required: true;
-        validator(type: SelectionControlType): boolean;
+        validator(controlType: SelectionControlType): boolean;
     };
 }>> & Readonly<{
     "onUpdate:is-selected"?: ((...args: any[]) => any) | undefined;

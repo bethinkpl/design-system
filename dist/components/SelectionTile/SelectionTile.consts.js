@@ -7,7 +7,7 @@ const E = {
   LOADING: "loading"
 };
 export {
-  T as SELECTION_TILE_STATE,
-  E as SELECTION_TILE_TYPE
+  E as SELECTION_TILE_CONTROL_TYPES,
+  T as SELECTION_TILE_STATE
 };
 //# sourceMappingURL=SelectionTile.consts.js.map

@@ -1,26 +1,26 @@
-import { defineComponent as A, computed as a, createElementBlock as s, openBlock as i, normalizeClass as S, unref as e, createElementVNode as C, createCommentVNode as u, createBlock as I, createVNode as c, renderSlot as O, withCtx as R, createTextVNode as b, toDisplayString as U } from "vue";
+import { defineComponent as p, computed as a, createElementBlock as s, openBlock as i, normalizeClass as S, unref as e, createElementVNode as I, createCommentVNode as u, createBlock as C, createVNode as c, renderSlot as O, withCtx as R, createTextVNode as b, toDisplayString as U } from "vue";
 import _ from "../Icons/FeatureIcon/FeatureIcon.vue.js";
 /* empty css                                    */
 import { FEATURE_ICON_SIZES as T } from "../Icons/FeatureIcon/FeatureIcon.consts.js";
-import y from "../TextGroup/TextGroup.vue.js";
+import N from "../TextGroup/TextGroup.vue.js";
 import { TEXT_GROUP_SIZES as d, TEXT_GROUP_ALIGNS as m } from "../TextGroup/TextGroup.consts.js";
-import N from "../Buttons/Button/Button.vue.js";
-import { BUTTON_STATES as z, BUTTON_RADIUSES as M, BUTTON_SIZES as D, BUTTON_TYPES as g, BUTTON_COLORS as k } from "../Buttons/Button/Button.consts.js";
-import { CALLOUT_MAIN_TEXT_COLORS as v, CALLOUT_ICON_COLORS as B, CALLOUT_SIZES as n, CALLOUT_LAYOUTS as o } from "./Callout.consts.js";
-const G = { class: "ds-callout__content" }, V = {
+import y from "../Buttons/Button/Button.vue.js";
+import { BUTTON_STATES as z, BUTTON_RADIUSES as M, BUTTON_SIZES as v, BUTTON_VARIANTS as D, BUTTON_COLORS as V } from "../Buttons/Button/Button.consts.js";
+import { CALLOUT_MAIN_TEXT_COLORS as g, CALLOUT_ICON_COLORS as k, CALLOUT_SIZES as n, CALLOUT_LAYOUTS as o } from "./Callout.consts.js";
+const B = { class: "ds-callout__content" }, G = {
   key: 0,
   class: "ds-callout__actions"
-}, H = /* @__PURE__ */ A({
+}, H = /* @__PURE__ */ p({
   __name: "Callout",
   props: {
     icon: { default: null },
     layout: { default: () => o.VERTICAL },
     size: { default: () => n.MEDIUM },
-    iconColor: { default: () => B.PRIMARY },
+    iconColor: { default: () => k.PRIMARY },
     eyebrowText: { default: null },
     mainText: { default: null },
     supportingText: { default: null },
-    mainTextColor: { default: () => v.PRIMARY },
+    mainTextColor: { default: () => g.PRIMARY },
     buttonLabel: { default: null },
     buttonIcon: { default: null },
     buttonState: { default: () => z.DEFAULT },
@@ -32,7 +32,7 @@ const G = { class: "ds-callout__content" }, V = {
       () => l.size === n.LARGE ? T.LARGE : T.MEDIUM
     ), L = a(
       () => l.size === n.SMALL ? d.MEDIUM : d.LARGE
-    ), p = a(
+    ), A = a(
       () => l.layout === o.VERTICAL ? m.CENTER : m.LEFT
     );
     return (t, r) => (i(), s("div", {
@@ -42,8 +42,8 @@ const G = { class: "ds-callout__content" }, V = {
         "-ds-actions-vertical": t.isActionVertical
       }])
     }, [
-      C("div", G, [
-        t.icon ? (i(), I(e(_), {
+      I("div", B, [
+        t.icon ? (i(), C(e(_), {
           key: 0,
           class: "ds-callout__icon",
           icon: t.icon,
@@ -51,24 +51,24 @@ const G = { class: "ds-callout__content" }, V = {
           size: f.value,
           "double-background": ""
         }, null, 8, ["icon", "color", "size"])) : u("", !0),
-        c(y, {
+        c(N, {
           class: "ds-callout__text",
           "eyebrow-text": t.eyebrowText,
           "is-eyebrow-text-uppercase": !1,
           "main-text": t.mainText,
           "supporting-text": t.supportingText,
           size: L.value,
-          align: p.value,
+          align: A.value,
           "main-text-color": t.mainTextColor,
           "is-interactive": !1
         }, null, 8, ["eyebrow-text", "main-text", "supporting-text", "size", "align", "main-text-color"])
       ]),
-      t.$slots.actions || t.buttonLabel ? (i(), s("div", V, [
+      t.$slots.actions || t.buttonLabel ? (i(), s("div", G, [
         O(t.$slots, "actions", {}, () => [
-          c(e(N), {
-            color: e(k).PRIMARY,
-            type: e(g).FILLED,
-            size: e(D).SMALL,
+          c(e(y), {
+            color: e(V).PRIMARY,
+            variant: e(D).FILLED,
+            size: e(v).SMALL,
             state: t.buttonState,
             radius: e(M).ROUNDED,
             "icon-left": t.buttonIcon,
@@ -78,7 +78,7 @@ const G = { class: "ds-callout__content" }, V = {
               b(U(t.buttonLabel), 1)
             ]),
             _: 1
-          }, 8, ["color", "type", "size", "state", "radius", "icon-left"])
+          }, 8, ["color", "variant", "size", "state", "radius", "icon-left"])
         ], !0)
       ])) : u("", !0)
     ], 2));

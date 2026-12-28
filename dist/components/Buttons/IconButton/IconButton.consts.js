@@ -1,5 +1,5 @@
-import { BUTTON_TYPES as L } from "../Button/Button.consts.js";
-const N = {
+import { BUTTON_VARIANTS as L } from "../Button/Button.consts.js";
+const E = {
   XX_SMALL: "xx-small",
   X_SMALL: "x-small",
   SMALL: "small",
@@ -9,10 +9,10 @@ const N = {
   ICON_ONLY: "icon-only",
   OUTLINED: L.OUTLINED,
   FILLED: L.FILLED
-}, T = {
+}, A = {
   ALL_IN_COLOR: "all-in-color",
   NEUTRAL_LABEL: "neutral-label"
-}, I = {
+}, T = {
   PRIMARY: "primary",
   NEUTRAL: "neutral",
   NEUTRAL_WEAK: "neutral-weak",
@@ -24,7 +24,7 @@ const N = {
   INFO: "info",
   MAGIC: "magic",
   ACCENT: "accent"
-}, l = {
+}, I = {
   DEFAULT: "default",
   HOVERED: "hovered",
   FOCUSED: "focused",
@@ -32,10 +32,10 @@ const N = {
   LOADING: "loading"
 };
 export {
-  I as ICON_BUTTON_COLORS,
-  T as ICON_BUTTON_COLOR_SCHEMES,
-  N as ICON_BUTTON_SIZES,
-  l as ICON_BUTTON_STATES,
-  O as ICON_BUTTON_TYPES
+  T as ICON_BUTTON_COLORS,
+  A as ICON_BUTTON_COLOR_SCHEMES,
+  E as ICON_BUTTON_SIZES,
+  I as ICON_BUTTON_STATES,
+  O as ICON_BUTTON_VARIANTS
 };
 //# sourceMappingURL=IconButton.consts.js.map

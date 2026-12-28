@@ -8,12 +8,12 @@ export declare const ICON_BUTTON_SIZES: {
     readonly LARGE: "large";
 };
 export type IconButtonSize = Value<typeof ICON_BUTTON_SIZES>;
-export declare const ICON_BUTTON_TYPES: {
+export declare const ICON_BUTTON_VARIANTS: {
     readonly ICON_ONLY: "icon-only";
     readonly OUTLINED: "outlined";
     readonly FILLED: "filled";
 };
-export type IconButtonType = Value<typeof ICON_BUTTON_TYPES>;
+export type IconButtonVariant = Value<typeof ICON_BUTTON_VARIANTS>;
 export declare const ICON_BUTTON_COLOR_SCHEMES: {
     readonly ALL_IN_COLOR: "all-in-color";
     readonly NEUTRAL_LABEL: "neutral-label";

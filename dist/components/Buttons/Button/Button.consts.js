@@ -16,23 +16,23 @@ const E = {
 }, S = {
   CAPSULE: "capsule",
   ROUNDED: "rounded"
-}, L = {
+}, A = {
   DEFAULT: "default",
   HOVERED: "hovered",
   FOCUSED: "focused",
   DISABLED: "disabled",
   LOADING: "loading"
-}, l = {
+}, L = {
   NONE: "none",
   X_SMALL: "x-small",
   SMALL: "small"
 };
 export {
   e as BUTTON_COLORS,
-  l as BUTTON_ELEVATIONS,
+  L as BUTTON_ELEVATIONS,
   S as BUTTON_RADIUSES,
   E as BUTTON_SIZES,
-  L as BUTTON_STATES,
-  T as BUTTON_TYPES
+  A as BUTTON_STATES,
+  T as BUTTON_VARIANTS
 };
 //# sourceMappingURL=Button.consts.js.map

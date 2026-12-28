@@ -6,12 +6,12 @@ export declare const BUTTON_SIZES: {
     readonly LARGE: "large";
 };
 export type ButtonSize = Value<typeof BUTTON_SIZES>;
-export declare const BUTTON_TYPES: {
+export declare const BUTTON_VARIANTS: {
     readonly FILLED: "filled";
     readonly OUTLINED: "outlined";
     readonly TEXT: "text";
 };
-export type ButtonType = Value<typeof BUTTON_TYPES>;
+export type ButtonVariant = Value<typeof BUTTON_VARIANTS>;
 export declare const BUTTON_COLORS: {
     readonly PRIMARY: "primary";
     readonly NEUTRAL: "neutral";

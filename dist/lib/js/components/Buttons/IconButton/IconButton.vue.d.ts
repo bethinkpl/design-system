@@ -1,6 +1,7 @@
-import { ButtonElevation, ButtonRadius, ButtonState } from '../Button';
-import { ICON_BUTTON_STATES, IconButtonColor, IconButtonColorScheme, IconButtonSize, IconButtonState, IconButtonType } from './IconButton.consts';
-import { Value } from '../../../utils/type.utils';
+import { ButtonElevation, ButtonRadius, ButtonState, ButtonVariant } from '../Button';
+import { ICON_BUTTON_STATES, IconButtonColor, IconButtonColorScheme, IconButtonSize, IconButtonState, IconButtonVariant } from './IconButton.consts';
+import { RemovedProp, Value } from '../../../utils/type.utils';
+import { PropType } from 'vue';
 
 declare const _default: import('vue').DefineComponent<import('vue').ExtractPropTypes<{
     size: {
@@ -13,10 +14,10 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
         default: "capsule";
         validator(value: ButtonRadius): boolean;
     };
-    type: {
-        type: StringConstructor;
+    variant: {
+        type: PropType<IconButtonVariant>;
         default: "icon-only";
-        validator(value: IconButtonType): boolean;
+        validator(value: IconButtonVariant): boolean;
     };
     icon: {
         type: ObjectConstructor;
@@ -46,6 +47,10 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
         type: StringConstructor;
         default: "default";
         validator(value: Value<typeof ICON_BUTTON_STATES>): boolean;
+    };
+    type: {
+        type: PropType<RemovedProp<"renamed to variant">>;
+        default: undefined;
     };
 }>, {
     ICON_BUTTON_STATE_MAP: Record<IconButtonState, ButtonState>;
@@ -372,7 +377,7 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
         readonly ALL_IN_COLOR: "all-in-color";
         readonly NEUTRAL_LABEL: "neutral-label";
     }>;
-    ICON_BUTTON_TYPES: Readonly<{
+    ICON_BUTTON_VARIANTS: Readonly<{
         readonly ICON_ONLY: "icon-only";
         readonly OUTLINED: "outlined";
         readonly FILLED: "filled";
@@ -407,7 +412,7 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
     }>;
 }, {
     iconSize(): string;
-    buttonType(): string;
+    buttonVariant(): ButtonVariant;
     computedColor(): string | undefined;
     isButtonColor(): boolean;
     colorClassName(): string;
@@ -422,10 +427,10 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
         default: "capsule";
         validator(value: ButtonRadius): boolean;
     };
-    type: {
-        type: StringConstructor;
+    variant: {
+        type: PropType<IconButtonVariant>;
         default: "icon-only";
-        validator(value: IconButtonType): boolean;
+        validator(value: IconButtonVariant): boolean;
     };
     icon: {
         type: ObjectConstructor;
@@ -456,12 +461,17 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
         default: "default";
         validator(value: Value<typeof ICON_BUTTON_STATES>): boolean;
     };
+    type: {
+        type: PropType<RemovedProp<"renamed to variant">>;
+        default: undefined;
+    };
 }>> & Readonly<{}>, {
     size: string;
-    type: string;
+    type: RemovedProp<"renamed to variant">;
     touchableDeprecated: boolean;
     color: string;
     elevation: string;
+    variant: IconButtonVariant;
     radius: string;
     state: string;
     colorScheme: string;
@@ -544,27 +554,30 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
     WnlButton: {
         new (...args: any[]): import('vue').CreateComponentPublicInstanceWithMixins<Readonly<import('vue').ExtractPropTypes<{
             size: {
-                type: import('vue').PropType<string>;
+                type: PropType<string>;
             };
-            type: {
-                type: import('vue').PropType<string>;
+            variant: {
+                type: PropType<ButtonVariant>;
             };
             color: {
-                type: import('vue').PropType<string | null>;
+                type: PropType<string | null>;
             };
             radius: {
-                type: import('vue').PropType<string>;
+                type: PropType<string>;
             };
             state: {
-                type: import('vue').PropType<string>;
+                type: PropType<string>;
             };
             iconLeft: import('../../Icons/Icon').IconItem | null;
             iconRight: import('../../Icons/Icon').IconItem | null;
             elevation: {
-                type: import('vue').PropType<string>;
+                type: PropType<string>;
             };
             as: {
-                type: import('vue').PropType<"a" | "button" | "span" | "router-link" | "nuxt-link">;
+                type: PropType<"a" | "button" | "span" | "router-link" | "nuxt-link">;
+            };
+            type: {
+                type: PropType<RemovedProp<"renamed to variant">>;
             };
         }>> & Readonly<{}>, {}, {}, {}, {}, import('vue').ComponentOptionsMixin, import('vue').ComponentOptionsMixin, {}, import('vue').PublicProps, {}, true, {}, {}, import('vue').GlobalComponents, import('vue').GlobalDirectives, string, {}, any, import('vue').ComponentProvideOptions, {
             P: {};
@@ -575,27 +588,30 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
             Defaults: {};
         }, Readonly<import('vue').ExtractPropTypes<{
             size: {
-                type: import('vue').PropType<string>;
+                type: PropType<string>;
             };
-            type: {
-                type: import('vue').PropType<string>;
+            variant: {
+                type: PropType<ButtonVariant>;
             };
             color: {
-                type: import('vue').PropType<string | null>;
+                type: PropType<string | null>;
             };
             radius: {
-                type: import('vue').PropType<string>;
+                type: PropType<string>;
             };
             state: {
-                type: import('vue').PropType<string>;
+                type: PropType<string>;
             };
             iconLeft: import('../../Icons/Icon').IconItem | null;
             iconRight: import('../../Icons/Icon').IconItem | null;
             elevation: {
-                type: import('vue').PropType<string>;
+                type: PropType<string>;
             };
             as: {
-                type: import('vue').PropType<"a" | "button" | "span" | "router-link" | "nuxt-link">;
+                type: PropType<"a" | "button" | "span" | "router-link" | "nuxt-link">;
+            };
+            type: {
+                type: PropType<RemovedProp<"renamed to variant">>;
             };
         }>> & Readonly<{}>, {}, {}, {}, {}, {}>;
         __isFragment?: never;
@@ -603,27 +619,30 @@ declare const _default: import('vue').DefineComponent<import('vue').ExtractPropT
         __isSuspense?: never;
     } & import('vue').ComponentOptionsBase<Readonly<import('vue').ExtractPropTypes<{
         size: {
-            type: import('vue').PropType<string>;
+            type: PropType<string>;
         };
-        type: {
-            type: import('vue').PropType<string>;
+        variant: {
+            type: PropType<ButtonVariant>;
         };
         color: {
-            type: import('vue').PropType<string | null>;
+            type: PropType<string | null>;
         };
         radius: {
-            type: import('vue').PropType<string>;
+            type: PropType<string>;
         };
         state: {
-            type: import('vue').PropType<string>;
+            type: PropType<string>;
         };
         iconLeft: import('../../Icons/Icon').IconItem | null;
         iconRight: import('../../Icons/Icon').IconItem | null;
         elevation: {
-            type: import('vue').PropType<string>;
+            type: PropType<string>;
         };
         as: {
-            type: import('vue').PropType<"a" | "button" | "span" | "router-link" | "nuxt-link">;
+            type: PropType<"a" | "button" | "span" | "router-link" | "nuxt-link">;
+        };
+        type: {
+            type: PropType<RemovedProp<"renamed to variant">>;
         };
     }>> & Readonly<{}>, {}, {}, {}, {}, import('vue').ComponentOptionsMixin, import('vue').ComponentOptionsMixin, {}, string, {}, {}, string, {}, import('vue').GlobalComponents, import('vue').GlobalDirectives, string, import('vue').ComponentProvideOptions> & import('vue').VNodeProps & import('vue').AllowedComponentProps & import('vue').ComponentCustomProps & (new () => {
         $slots: {

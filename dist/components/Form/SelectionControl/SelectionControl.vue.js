@@ -1,15 +1,15 @@
 import r from "./SelectionControl.vue2.js";
-import { resolveComponent as d, createElementBlock as l, openBlock as t, normalizeClass as a, createElementVNode as n, createCommentVNode as p, createVNode as c, toDisplayString as C } from "vue";
+import { resolveComponent as a, createElementBlock as l, openBlock as t, normalizeClass as d, createElementVNode as n, createCommentVNode as p, createVNode as c, toDisplayString as C } from "vue";
 /* empty css                      */
 import u from "../../../_virtual/_plugin-vue_export-helper.js";
 const T = { class: "ds-selectionControl__iconWrapper" }, E = {
   key: 0,
   class: "ds-selectionControl__labelWrapper"
 }, m = { class: "ds-selectionControl__label" }, O = ["type", "value"];
-function S(o, e, N, f, L, _) {
-  const i = d("icon");
+function S(o, e, N, L, f, _) {
+  const i = a("icon");
   return t(), l("label", {
-    class: a(["ds-selectionControl", [
+    class: d(["ds-selectionControl", [
       `-ds-${o.size}`,
       {
         "-ds-selected": o.isSelected,
@@ -31,7 +31,7 @@ function S(o, e, N, f, L, _) {
       n("span", m, C(o.label), 1)
     ])) : p("", !0),
     n("input", {
-      type: o.type === o.SELECTION_CONTROL_TYPE.CHECKBOX ? "checkbox" : "radio",
+      type: o.controlType === o.SELECTION_CONTROL_TYPE.CHECKBOX ? "checkbox" : "radio",
       class: "ds-selectionControl__checkbox",
       value: o.isSelected,
       onChange: e[0] || (e[0] = (...s) => o.onToggle && o.onToggle(...s)),
@@ -40,7 +40,7 @@ function S(o, e, N, f, L, _) {
     }, null, 40, O)
   ], 2);
 }
-const A = /* @__PURE__ */ u(r, [["render", S], ["__scopeId", "data-v-f5cd8746"]]);
+const A = /* @__PURE__ */ u(r, [["render", S], ["__scopeId", "data-v-4b83a62c"]]);
 export {
   A as default
 };

@@ -1,8 +1,8 @@
-import { defineComponent as k, createElementBlock as i, openBlock as o, normalizeClass as d, unref as l, createElementVNode as a, createBlock as r, createCommentVNode as s, renderSlot as p, withCtx as C, createTextVNode as b, toDisplayString as u } from "vue";
-import v from "../../Buttons/Button/Button.vue.js";
-import { BUTTON_TYPES as T } from "../../Buttons/Button/Button.consts.js";
-import w from "../../Divider/Divider.vue.js";
-import { DIVIDER_PROMINENCES as I, DIVIDER_SIZES as _ } from "../../Divider/Divider.consts.js";
+import { defineComponent as k, createElementBlock as i, openBlock as o, normalizeClass as d, unref as l, createElementVNode as a, createBlock as r, createCommentVNode as s, renderSlot as p, withCtx as C, createTextVNode as v, toDisplayString as u } from "vue";
+import b from "../../Buttons/Button/Button.vue.js";
+import { BUTTON_VARIANTS as T } from "../../Buttons/Button/Button.consts.js";
+import I from "../../Divider/Divider.vue.js";
+import { DIVIDER_PROMINENCES as w, DIVIDER_SIZES as _ } from "../../Divider/Divider.consts.js";
 import c from "../../Buttons/IconButton/IconButton.vue.js";
 import { ICON_BUTTON_SIZES as m } from "../../Buttons/IconButton/IconButton.consts.js";
 import D from "../../Chip/Chip.vue.js";
@@ -10,10 +10,10 @@ import L from "../../Icons/Icon/Icon.vue.js";
 import { ICONS as f, ICON_SIZES as B, ICON_COLORS as N } from "../../Icons/Icon/Icon.consts.js";
 import { DRAWER_HEADER_BACKGROUND_COLORS as E, DRAWER_HEADER_TITLE_COLORS as R } from "./DrawerHeader.consts.js";
 import { useLegacyI18n as S } from "../../../composables/useLegacyI18n.js";
-const O = { class: "ds-drawerHeader__headerWrapper" }, H = { class: "ds-drawerHeader__titleWrapper" }, $ = { class: "ds-drawerHeader__textWrapper" }, A = { class: "ds-drawerHeader__title" }, U = ["title"], h = { key: 3 }, g = {
+const O = { class: "ds-drawerHeader__headerWrapper" }, A = { class: "ds-drawerHeader__titleWrapper" }, H = { class: "ds-drawerHeader__textWrapper" }, $ = { class: "ds-drawerHeader__title" }, U = ["title"], h = { key: 3 }, g = {
   key: 1,
   class: "ds-drawerHeader__actions"
-}, J = /* @__PURE__ */ k({
+}, Q = /* @__PURE__ */ k({
   __name: "DrawerHeader",
   props: {
     eyebrowText: { default: null },
@@ -41,19 +41,19 @@ const O = { class: "ds-drawerHeader__headerWrapper" }, H = { class: "ds-drawerHe
       }])
     }, [
       a("div", O, [
-        a("div", H, [
-          e.isSecondLevel ? (o(), r(l(v), {
+        a("div", A, [
+          e.isSecondLevel ? (o(), r(l(b), {
             key: 0,
             "icon-left": l(f).FA_CHEVRON_LEFT,
-            type: l(T).TEXT,
+            variant: l(T).TEXT,
             class: "ds-drawerHeader__secondLevel",
             onClick: t[0] || (t[0] = (n) => e.$emit("backClicked"))
           }, {
             default: C(() => [
-              b(u(l(y)("ds.globals.back")), 1)
+              v(u(l(y)("ds.globals.back")), 1)
             ]),
             _: 1
-          }, 8, ["icon-left", "type"])) : s("", !0),
+          }, 8, ["icon-left", "variant"])) : s("", !0),
           a("div", {
             class: d([{ "-ds-hidden": e.isSecondLevel }, "ds-drawerHeader__firstLevel"])
           }, [
@@ -63,7 +63,7 @@ const O = { class: "ds-drawerHeader__headerWrapper" }, H = { class: "ds-drawerHe
               icon: l(f).FA_CHEVRON_LEFT,
               onClick: t[1] || (t[1] = (n) => e.$emit("backClicked"))
             }, null, 8, ["size", "icon"])) : s("", !0),
-            a("div", $, [
+            a("div", H, [
               e.eyebrowText ? (o(), i("span", {
                 key: 0,
                 class: d([{
@@ -73,7 +73,7 @@ const O = { class: "ds-drawerHeader__headerWrapper" }, H = { class: "ds-drawerHe
                 }, "ds-drawerHeader__eyebrow"]),
                 onClick: t[2] || (t[2] = (n) => e.isInteractiveEyebrow && e.$emit("eyebrowClicked"))
               }, u(e.eyebrowText), 3)) : s("", !0),
-              a("div", A, [
+              a("div", $, [
                 e.leftIcon ? (o(), r(l(L), {
                   key: 0,
                   icon: e.leftIcon,
@@ -112,15 +112,15 @@ const O = { class: "ds-drawerHeader__headerWrapper" }, H = { class: "ds-drawerHe
         ]),
         p(e.$slots, "supporting", {}, void 0, !0)
       ]),
-      e.hasDivider ? (o(), r(l(w), {
+      e.hasDivider ? (o(), r(l(I), {
         key: 0,
         size: l(_).L,
-        prominence: l(I).WEAK
+        prominence: l(w).WEAK
       }, null, 8, ["size", "prominence"])) : s("", !0)
     ], 2));
   }
 });
 export {
-  J as default
+  Q as default
 };
 //# sourceMappingURL=DrawerHeader.vue2.js.map

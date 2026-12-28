@@ -1,16 +1,16 @@
-import E from "vue-popperjs";
+import S from "vue-popperjs";
 /* empty css                                                  */
-import { POP_OVER_LEGACY_SIZES as s, POP_OVER_LEGACY_COLORS as l, POP_OVER_LEGACY_PLACEMENTS as c, POP_OVER_LEGACY_TRIGGER_ACTIONS as i } from "./PopOverLegacy.consts.js";
-import S from "../Buttons/Button/Button.vue.js";
-import { BUTTON_SIZES as g, BUTTON_TYPES as T } from "../Buttons/Button/Button.consts.js";
-import { defineComponent as b, resolveComponent as O, createElementBlock as o, openBlock as t, renderSlot as n, createBlock as f, withCtx as a, createElementVNode as d, normalizeClass as m, createCommentVNode as r, toDisplayString as p, createTextVNode as L } from "vue";
+import { POP_OVER_LEGACY_SIZES as s, POP_OVER_LEGACY_COLORS as i, POP_OVER_LEGACY_PLACEMENTS as c, POP_OVER_LEGACY_TRIGGER_ACTIONS as l } from "./PopOverLegacy.consts.js";
+import E from "../Buttons/Button/Button.vue.js";
+import { BUTTON_SIZES as g, BUTTON_VARIANTS as T } from "../Buttons/Button/Button.consts.js";
+import { defineComponent as b, resolveComponent as O, createElementBlock as o, openBlock as t, renderSlot as n, createBlock as f, withCtx as a, createElementVNode as d, normalizeClass as m, createCommentVNode as r, toDisplayString as p, createTextVNode as v } from "vue";
 /* empty css                   */
-import P from "../../_virtual/_plugin-vue_export-helper.js";
-const v = b({
+import L from "../../_virtual/_plugin-vue_export-helper.js";
+const A = b({
   name: "PopOverLegacy",
   components: {
-    VuePopper: E,
-    DsButton: S
+    VuePopper: S,
+    DsButton: E
   },
   props: {
     boundariesSelector: {
@@ -19,9 +19,9 @@ const v = b({
     },
     triggerAction: {
       type: String,
-      default: i.CLICK,
+      default: l.CLICK,
       validator(e) {
-        return Object.values(i).includes(e);
+        return Object.values(l).includes(e);
       }
     },
     placement: {
@@ -37,9 +37,9 @@ const v = b({
     },
     color: {
       type: String,
-      default: l.DEFAULT,
+      default: i.DEFAULT,
       validator(e) {
-        return Object.values(l).includes(e);
+        return Object.values(i).includes(e);
       }
     },
     titleText: {
@@ -91,10 +91,10 @@ const v = b({
   emits: ["button-click"],
   data() {
     return {
-      POP_OVER_LEGACY_COLORS: Object.freeze(l),
+      POP_OVER_LEGACY_COLORS: Object.freeze(i),
       POP_OVER_LEGACY_SIZES: Object.freeze(s),
-      POP_OVER_LEGACY_TRIGGER_ACTIONS: Object.freeze(i),
-      BUTTON_TYPES: Object.freeze(T),
+      POP_OVER_LEGACY_TRIGGER_ACTIONS: Object.freeze(l),
+      BUTTON_VARIANTS: Object.freeze(T),
       BUTTON_SIZES: Object.freeze(g),
       key: 1
     };
@@ -118,17 +118,17 @@ const v = b({
       this.key++;
     }
   }
-}), C = ["src"], A = { class: "ds-popOverLegacy__content" }, R = {
+}), C = ["src"], P = { class: "ds-popOverLegacy__content" }, R = {
   key: 0,
   class: "ds-popOverLegacy__title"
-}, h = {
+}, I = {
   key: 1,
   class: "ds-popOverLegacy__subtitle"
 };
-function I(e, u, G, V, B, N) {
-  const y = O("ds-button"), _ = O("vue-popper");
+function h(e, u, V, N, G, B) {
+  const _ = O("ds-button"), y = O("vue-popper");
   return t(), o("span", null, [
-    e.triggerAction === e.POP_OVER_LEGACY_TRIGGER_ACTIONS.NONE ? n(e.$slots, "reference", { key: 0 }, void 0, !0) : (t(), f(_, {
+    e.triggerAction === e.POP_OVER_LEGACY_TRIGGER_ACTIONS.NONE ? n(e.$slots, "reference", { key: 0 }, void 0, !0) : (t(), f(y, {
       ref: "popper",
       key: e.key,
       "boundaries-selector": e.boundariesSelector,
@@ -159,34 +159,34 @@ function I(e, u, G, V, B, N) {
             src: e.headerImageUrl,
             alt: ""
           }, null, 8, C)) : r("", !0),
-          d("div", A, [
+          d("div", P, [
             e.titleText ? (t(), o("div", R, p(e.titleText), 1)) : r("", !0),
-            e.subtitleText ? (t(), o("div", h, p(e.subtitleText), 1)) : r("", !0),
+            e.subtitleText ? (t(), o("div", I, p(e.subtitleText), 1)) : r("", !0),
             d("div", {
               class: m(["ds-popOverLegacy__contentSlot", { "-ds-maxHeight": e.maxHeight }])
             }, [
               n(e.$slots, "default", { close: e.close }, void 0, !0)
             ], 2)
           ]),
-          e.buttonText ? (t(), f(y, {
+          e.buttonText ? (t(), f(_, {
             key: 1,
             class: "ds-popOverLegacy__button",
-            type: e.BUTTON_TYPES.TEXT,
+            variant: e.BUTTON_VARIANTS.TEXT,
             size: e.BUTTON_SIZES.LARGE,
             onClick: u[0] || (u[0] = (k) => e.$emit("button-click"))
           }, {
             default: a(() => [
-              L(p(e.buttonText), 1)
+              v(p(e.buttonText), 1)
             ]),
             _: 1
-          }, 8, ["type", "size"])) : r("", !0)
+          }, 8, ["variant", "size"])) : r("", !0)
         ], 2)
       ]),
       _: 3
     }, 8, ["boundaries-selector", "force-show", "options", "trigger", "append-to-body", "visible-arrow", "root-class"]))
   ]);
 }
-const K = /* @__PURE__ */ P(v, [["render", I], ["__scopeId", "data-v-b3dc8e81"]]);
+const K = /* @__PURE__ */ L(A, [["render", h], ["__scopeId", "data-v-55585dc5"]]);
 export {
   K as default
 };

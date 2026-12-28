@@ -1,8 +1,8 @@
-export declare const SELECTION_TILE_TYPE: {
+export declare const SELECTION_TILE_CONTROL_TYPES: {
     readonly RADIO_BUTTON: "radioButton";
     readonly CHECKBOX: "checkbox";
 };
-export type SelectionTileType = (typeof SELECTION_TILE_TYPE)[keyof typeof SELECTION_TILE_TYPE];
+export type SelectionTileControlType = (typeof SELECTION_TILE_CONTROL_TYPES)[keyof typeof SELECTION_TILE_CONTROL_TYPES];
 export declare const SELECTION_TILE_STATE: {
     readonly DEFAULT: "default";
     readonly DISABLED: "disabled";

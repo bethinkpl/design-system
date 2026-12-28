@@ -1,8 +1,8 @@
-import { defineComponent as o, toRaw as r } from "vue";
-import { SELECTION_CONTROL_STATE as t, SELECTION_CONTROL_SIZE as i, SELECTION_CONTROL_TYPE as u } from "./SelectionControl.consts.js";
+import { defineComponent as u, toRaw as s } from "vue";
+import { SELECTION_CONTROL_STATE as t, SELECTION_CONTROL_SIZE as i, SELECTION_CONTROL_TYPE as n } from "./SelectionControl.consts.js";
 import l from "../../Icons/Icon/Icon.vue.js";
-import { ICON_SIZES as s, ICONS as n } from "../../Icons/Icon/Icon.consts.js";
-const O = o({
+import { ICON_SIZES as r, ICONS as o } from "../../Icons/Icon/Icon.consts.js";
+const O = u({
   name: "SelectionControl",
   components: { Icon: l },
   props: {
@@ -32,21 +32,21 @@ const O = o({
       type: Object,
       required: !0,
       validator(e) {
-        return Object.values(n).includes(r(e));
+        return Object.values(o).includes(s(e));
       }
     },
     notSelectedIcon: {
       type: Object,
       required: !0,
       validator(e) {
-        return Object.values(n).includes(r(e));
+        return Object.values(o).includes(s(e));
       }
     },
-    type: {
+    controlType: {
       type: String,
       required: !0,
       validator(e) {
-        return Object.values(u).includes(e);
+        return Object.values(n).includes(e);
       }
     }
   },
@@ -57,7 +57,7 @@ const O = o({
     return {
       isFocused: !1,
       SELECTION_CONTROL_STATE: Object.freeze(t),
-      SELECTION_CONTROL_TYPE: Object.freeze(u)
+      SELECTION_CONTROL_TYPE: Object.freeze(n)
     };
   },
   computed: {
@@ -65,7 +65,7 @@ const O = o({
       return this.isSelected ? this.selectedIcon : this.notSelectedIcon;
     },
     iconSize() {
-      return this.size === i.X_SMALL ? s.XX_SMALL : this.size === i.SMALL ? s.X_SMALL : s.SMALL;
+      return this.size === i.X_SMALL ? r.XX_SMALL : this.size === i.SMALL ? r.X_SMALL : r.SMALL;
     }
   },
   methods: {

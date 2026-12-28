@@ -1,9 +1,9 @@
-import s from "../../Icons/Icon/Icon.vue.js";
-import { ICON_SIZES as r, ICONS as S } from "../../Icons/Icon/Icon.consts.js";
-import c from "../Button/Button.vue.js";
-import { BUTTON_ELEVATIONS as _, BUTTON_RADIUSES as l, BUTTON_TYPES as a, BUTTON_COLORS as N, BUTTON_STATES as i } from "../Button/Button.consts.js";
-import { ICON_BUTTON_STATES as O, ICON_BUTTON_COLOR_SCHEMES as u, ICON_BUTTON_COLORS as n, ICON_BUTTON_TYPES as o, ICON_BUTTON_SIZES as t } from "./IconButton.consts.js";
-import { defineComponent as T, toRaw as L } from "vue";
+import _ from "../../Icons/Icon/Icon.vue.js";
+import { ICON_SIZES as r, ICONS as u } from "../../Icons/Icon/Icon.consts.js";
+import s from "../Button/Button.vue.js";
+import { BUTTON_ELEVATIONS as S, BUTTON_RADIUSES as l, BUTTON_VARIANTS as N, BUTTON_COLORS as c, BUTTON_STATES as i } from "../Button/Button.consts.js";
+import { ICON_BUTTON_STATES as O, ICON_BUTTON_COLOR_SCHEMES as a, ICON_BUTTON_COLORS as n, ICON_BUTTON_VARIANTS as o, ICON_BUTTON_SIZES as t } from "./IconButton.consts.js";
+import { defineComponent as L, toRaw as T } from "vue";
 import { useHoverState as I } from "../../../composables/hover-state.js";
 const C = {
   [t.XX_SMALL]: r.XXX_SMALL,
@@ -11,17 +11,17 @@ const C = {
   [t.SMALL]: r.X_SMALL,
   [t.MEDIUM]: r.SMALL,
   [t.LARGE]: r.MEDIUM
-}, E = {
+}, d = {
   [O.DEFAULT]: i.DEFAULT,
   [O.HOVERED]: i.HOVERED,
   [O.FOCUSED]: i.FOCUSED,
   [O.LOADING]: i.LOADING,
   [O.DISABLED]: i.DISABLED
-}, M = T({
+}, m = L({
   name: "IconButton",
   components: {
-    WnlIcon: s,
-    WnlButton: c
+    WnlIcon: _,
+    WnlButton: s
   },
   props: {
     size: {
@@ -38,7 +38,7 @@ const C = {
         return Object.values(l).includes(e);
       }
     },
-    type: {
+    variant: {
       type: String,
       default: o.ICON_ONLY,
       validator(e) {
@@ -49,7 +49,7 @@ const C = {
       type: Object,
       required: !0,
       validator(e) {
-        return Object.values(S).includes(L(e));
+        return Object.values(u).includes(T(e));
       }
     },
     color: {
@@ -61,16 +61,16 @@ const C = {
     },
     colorScheme: {
       type: String,
-      default: u.ALL_IN_COLOR,
+      default: a.ALL_IN_COLOR,
       validator(e) {
-        return Object.values(u).includes(e);
+        return Object.values(a).includes(e);
       }
     },
     elevation: {
       type: String,
-      default: _.NONE,
+      default: S.NONE,
       validator(e) {
-        return Object.values(_).includes(e);
+        return Object.values(S).includes(e);
       }
     },
     /**
@@ -89,38 +89,44 @@ const C = {
       validator(e) {
         return Object.values(O).includes(e);
       }
+    },
+    // Removed props kept as removal markers so existing usages fail type-checking.
+    /** @deprecated renamed to `variant` */
+    type: {
+      type: Object,
+      default: void 0
     }
   },
   setup() {
     return {
       ...I(),
-      ICON_BUTTON_STATE_MAP: E
+      ICON_BUTTON_STATE_MAP: d
     };
   },
   data() {
     return {
-      ICONS: Object.freeze(S),
+      ICONS: Object.freeze(u),
       ICON_SIZES: Object.freeze(r),
       ICON_BUTTON_SIZES: Object.freeze(t),
-      ICON_BUTTON_COLOR_SCHEMES: Object.freeze(u),
-      ICON_BUTTON_TYPES: Object.freeze(o),
+      ICON_BUTTON_COLOR_SCHEMES: Object.freeze(a),
+      ICON_BUTTON_VARIANTS: Object.freeze(o),
       ICON_BUTTON_STATES: Object.freeze(O),
       ICON_BUTTON_COLORS: Object.freeze(n),
-      BUTTON_COLORS: Object.freeze(N)
+      BUTTON_COLORS: Object.freeze(c)
     };
   },
   computed: {
     iconSize() {
-      return this.type === o.ICON_ONLY ? C[this.size] : this.size === t.XX_SMALL ? r.XXX_SMALL : this.size === t.X_SMALL ? r.XX_SMALL : r.X_SMALL;
+      return this.variant === o.ICON_ONLY ? C[this.size] : this.size === t.XX_SMALL ? r.XXX_SMALL : this.size === t.X_SMALL ? r.XX_SMALL : r.X_SMALL;
     },
-    buttonType() {
-      return this.type === o.ICON_ONLY ? a.OUTLINED : this.type;
+    buttonVariant() {
+      return this.variant === o.ICON_ONLY ? N.OUTLINED : this.variant;
     },
     computedColor() {
       if (!this.isButtonColor) {
-        if (this.type === o.ICON_ONLY)
+        if (this.variant === o.ICON_ONLY)
           return this.color;
-        throw new Error(`Color: ${this.color} is supported only in type: "icon-only"`);
+        throw new Error(`Color: ${this.color} is supported only in variant: "icon-only"`);
       }
     },
     isButtonColor() {
@@ -132,6 +138,6 @@ const C = {
   }
 });
 export {
-  M as default
+  m as default
 };
 //# sourceMappingURL=IconButton.vue2.js.map

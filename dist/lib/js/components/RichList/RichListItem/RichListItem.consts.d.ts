@@ -1,8 +1,8 @@
-export declare const RICH_LIST_ITEM_TYPE: {
+export declare const RICH_LIST_ITEM_VARIANTS: {
     readonly DEFAULT: "default";
     readonly FLAT: "flat";
 };
-export type RichListItemType = (typeof RICH_LIST_ITEM_TYPE)[keyof typeof RICH_LIST_ITEM_TYPE];
+export type RichListItemVariant = (typeof RICH_LIST_ITEM_VARIANTS)[keyof typeof RICH_LIST_ITEM_VARIANTS];
 export declare const RICH_LIST_ITEM_STATE: {
     readonly DEFAULT: "default";
     readonly LOADING: "loading";
