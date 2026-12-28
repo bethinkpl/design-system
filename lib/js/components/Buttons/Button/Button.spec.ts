@@ -7,7 +7,7 @@ import {
 	BUTTON_RADIUSES,
 	BUTTON_SIZES,
 	BUTTON_STATES,
-	BUTTON_TYPES,
+	BUTTON_VARIANTS,
 } from './Button.consts';
 import { GRADIENT_MAGIC_ICON_DISABLED_ID, GRADIENT_MAGIC_ICON_ID } from './useMagicGradient';
 import Icon, { ICONS } from '../../Icons/Icon';
@@ -29,8 +29,8 @@ describe('Button', () => {
 	});
 
 	test.each([
-		[{ props: { type: BUTTON_TYPES.OUTLINED }, expectedClass: '-ds-outlined' }],
-		[{ props: { type: BUTTON_TYPES.TEXT }, expectedClass: '-ds-text' }],
+		[{ props: { variant: BUTTON_VARIANTS.OUTLINED }, expectedClass: '-ds-outlined' }],
+		[{ props: { variant: BUTTON_VARIANTS.TEXT }, expectedClass: '-ds-text' }],
 		[{ props: { size: BUTTON_SIZES.SMALL }, expectedClass: '-ds-small' }],
 		[{ props: { size: BUTTON_SIZES.LARGE }, expectedClass: '-ds-large' }],
 		[{ props: { color: BUTTON_COLORS.PRIMARY }, expectedClass: '-ds-color-primary' }],
@@ -38,7 +38,7 @@ describe('Button', () => {
 		[{ props: { color: BUTTON_COLORS.SUCCESS }, expectedClass: '-ds-color-success' }],
 		[
 			{
-				props: { color: BUTTON_COLORS.MAGIC, type: BUTTON_TYPES.OUTLINED },
+				props: { color: BUTTON_COLORS.MAGIC, variant: BUTTON_VARIANTS.OUTLINED },
 				expectedClass: '-ds-color-magic',
 			},
 		],

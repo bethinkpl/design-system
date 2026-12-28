@@ -32,7 +32,7 @@
 			<slot name="actions">
 				<ds-button
 					:color="BUTTON_COLORS.PRIMARY"
-					:type="BUTTON_TYPES.FILLED"
+					:variant="BUTTON_VARIANTS.FILLED"
 					:size="BUTTON_SIZES.SMALL"
 					:state="buttonState"
 					:radius="BUTTON_RADIUSES.ROUNDED"
@@ -103,7 +103,7 @@ import { FEATURE_ICON_SIZES } from '../Icons/FeatureIcon/FeatureIcon.consts';
 import DsTextGroup from '../TextGroup/TextGroup.vue';
 import { TEXT_GROUP_ALIGNS, TEXT_GROUP_SIZES } from '../TextGroup/TextGroup.consts';
 import DsButton, { BUTTON_RADIUSES, BUTTON_STATES, ButtonState } from '../Buttons/Button';
-import { BUTTON_COLORS, BUTTON_SIZES, BUTTON_TYPES } from '../Buttons/Button/Button.consts';
+import { BUTTON_COLORS, BUTTON_SIZES, BUTTON_VARIANTS } from '../Buttons/Button/Button.consts';
 import { IconItem } from '../Icons/Icon';
 import {
 	CALLOUT_ICON_COLORS,

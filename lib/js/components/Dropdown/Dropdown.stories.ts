@@ -2,7 +2,7 @@ import Dropdown from './Dropdown.vue';
 import { DROPDOWN_ALIGNS, DROPDOWN_AUTOFOCUS, DROPDOWN_RADIUSES } from './Dropdown.consts';
 import SelectList from '../SelectList/SelectList.vue';
 import Modal from '../Modals/Modal/Modal.vue';
-import DsButton, { BUTTON_TYPES } from '../Buttons/Button';
+import DsButton, { BUTTON_VARIANTS } from '../Buttons/Button';
 import DsIconButton, { ICON_BUTTON_COLORS, ICON_BUTTON_SIZES } from '../Buttons/IconButton';
 import DsBasicRichListItem from '../RichList/BasicRichListItem';
 import { RICH_LIST_ITEM_BACKGROUND_COLOR, RICH_LIST_ITEM_SIZE } from '../RichList/RichListItem';
@@ -168,13 +168,13 @@ export const SingleSelect: StoryFn<typeof Dropdown> = () => ({
 			close();
 		};
 
-		return { BUTTON_TYPES, ICONS, options, selected, select };
+		return { BUTTON_VARIANTS, ICONS, options, selected, select };
 	},
 	template: `
     <div style="padding: 24px;">
       <dropdown>
         <template #reference="{ isOpen }">
-          <ds-button :type="BUTTON_TYPES.OUTLINED" :icon-right="isOpen ? ICONS.FA_ANGLE_UP : ICONS.FA_ANGLE_DOWN">
+          <ds-button :variant="BUTTON_VARIANTS.OUTLINED" :icon-right="isOpen ? ICONS.FA_ANGLE_UP : ICONS.FA_ANGLE_DOWN">
             {{ selected }}
           </ds-button>
         </template>
@@ -220,13 +220,13 @@ export const ScrollableGroupedList: StoryFn<typeof Dropdown> = (args) => ({
 		];
 		const selected = ref('Cardiology');
 
-		return { args, BUTTON_TYPES, ICONS, groups, selected };
+		return { args, BUTTON_VARIANTS, ICONS, groups, selected };
 	},
 	template: `
     <div style="padding: 24px;">
       <dropdown :max-height="args.maxHeight">
         <template #reference="{ isOpen }">
-          <ds-button :type="BUTTON_TYPES.OUTLINED" :icon-right="isOpen ? ICONS.FA_ANGLE_UP : ICONS.FA_ANGLE_DOWN">
+          <ds-button :variant="BUTTON_VARIANTS.OUTLINED" :icon-right="isOpen ? ICONS.FA_ANGLE_UP : ICONS.FA_ANGLE_DOWN">
             {{ selected }}
           </ds-button>
         </template>
@@ -328,7 +328,7 @@ export const RichListTrigger: StoryFn<typeof Dropdown> = () => ({
 export const ReferenceScrolledOutOfView: StoryFn<typeof Dropdown> = (args) => ({
 	components: { Dropdown, DsButton, SelectList, SelectListItem },
 	setup() {
-		return { args, BUTTON_TYPES, ICONS };
+		return { args, BUTTON_VARIANTS, ICONS };
 	},
 	template: `
     <div style="height: 300vh; padding: 24px;">
@@ -336,7 +336,7 @@ export const ReferenceScrolledOutOfView: StoryFn<typeof Dropdown> = (args) => ({
       <div style="margin-top: 40vh;">
         <dropdown :hide-when-detached="args.hideWhenDetached">
           <template #reference="{ isOpen }">
-            <ds-button :type="BUTTON_TYPES.OUTLINED" :icon-right="isOpen ? ICONS.FA_ANGLE_UP : ICONS.FA_ANGLE_DOWN">
+            <ds-button :variant="BUTTON_VARIANTS.OUTLINED" :icon-right="isOpen ? ICONS.FA_ANGLE_UP : ICONS.FA_ANGLE_DOWN">
               Dropdown reference
             </ds-button>
           </template>

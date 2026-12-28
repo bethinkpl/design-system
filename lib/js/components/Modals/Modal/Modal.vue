@@ -84,7 +84,7 @@
 									</div>
 									<wnl-button
 										v-if="footerTertiaryButtonText"
-										:type="BUTTON_TYPES.TEXT"
+										:variant="BUTTON_VARIANTS.TEXT"
 										:color="BUTTON_COLORS.NEUTRAL"
 										:radius="BUTTON_RADIUSES.ROUNDED"
 										:icon-left="footerTertiaryButtonIcon"
@@ -101,7 +101,7 @@
 								>
 									<wnl-button
 										v-if="footerSecondaryButtonText"
-										:type="BUTTON_TYPES.OUTLINED"
+										:variant="BUTTON_VARIANTS.OUTLINED"
 										:color="calcFooterSecondaryButtonColor"
 										:radius="BUTTON_RADIUSES.ROUNDED"
 										:icon-right="footerSecondaryButtonIcon"
@@ -392,7 +392,7 @@ import WnlButton, {
 	BUTTON_ELEVATIONS,
 	BUTTON_RADIUSES,
 	BUTTON_STATES,
-	BUTTON_TYPES,
+	BUTTON_VARIANTS,
 	ButtonState,
 } from '../../Buttons/Button';
 import WnlIconButton, { ICON_BUTTON_COLORS } from '../../Buttons/IconButton';
@@ -532,7 +532,7 @@ export default defineComponent({
 			BUTTON_COLORS,
 			BUTTON_ELEVATIONS,
 			BUTTON_RADIUSES,
-			BUTTON_TYPES,
+			BUTTON_VARIANTS,
 			ICONS,
 			ICON_BUTTON_COLORS,
 			ICON_SIZES,

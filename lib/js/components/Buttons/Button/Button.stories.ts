@@ -5,7 +5,7 @@ import {
 	BUTTON_RADIUSES,
 	BUTTON_SIZES,
 	BUTTON_STATES,
-	BUTTON_TYPES,
+	BUTTON_VARIANTS,
 } from './Button.consts';
 import { ICONS } from '../../Icons/Icon';
 
@@ -27,7 +27,7 @@ const StoryTemplate: StoryFn<typeof Button> = (args) => ({
 			<div :class="{ contrastBackground: isInverted }">
 			<Button
 					:size="size"
-					:type="type"
+					:variant="variant"
 					:state="state"
 					:radius="radius"
 					:color="color"
@@ -56,7 +56,7 @@ export const Interactive = StoryTemplate.bind({});
 const args = {
 	slotText: 'Hello',
 	size: BUTTON_SIZES.MEDIUM,
-	type: BUTTON_TYPES.FILLED,
+	variant: BUTTON_VARIANTS.FILLED,
 	color: BUTTON_COLORS.PRIMARY,
 	radius: BUTTON_RADIUSES.CAPSULE,
 	state: BUTTON_STATES.DEFAULT,
@@ -71,9 +71,9 @@ const argTypes = {
 		control: 'select',
 		options: Object.values(BUTTON_SIZES),
 	},
-	type: {
+	variant: {
 		control: 'select',
-		options: Object.values(BUTTON_TYPES),
+		options: Object.values(BUTTON_VARIANTS),
 	},
 	color: {
 		control: 'select',

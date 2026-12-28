@@ -45,7 +45,7 @@
 					<ds-button
 						v-if="buttonText"
 						class="ds-popover__button"
-						:type="BUTTON_TYPES.TEXT"
+						:variant="BUTTON_VARIANTS.TEXT"
 						:size="BUTTON_SIZES.LARGE"
 						@click="$emit('button-click')"
 					>
@@ -171,7 +171,7 @@ import {
 	PopoverSide,
 	PopoverSize,
 } from './Popover.consts';
-import DsButton, { BUTTON_SIZES, BUTTON_TYPES } from '../Buttons/Button';
+import DsButton, { BUTTON_SIZES, BUTTON_VARIANTS } from '../Buttons/Button';
 
 // $space-6 * 2 by $space-8: the arrow's base and height.
 const ARROW_WIDTH = 24;

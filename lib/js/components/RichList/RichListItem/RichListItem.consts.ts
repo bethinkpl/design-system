@@ -1,8 +1,9 @@
-export const RICH_LIST_ITEM_TYPE = {
+export const RICH_LIST_ITEM_VARIANTS = {
 	DEFAULT: 'default',
 	FLAT: 'flat',
 } as const;
-export type RichListItemType = (typeof RICH_LIST_ITEM_TYPE)[keyof typeof RICH_LIST_ITEM_TYPE];
+export type RichListItemVariant =
+	(typeof RICH_LIST_ITEM_VARIANTS)[keyof typeof RICH_LIST_ITEM_VARIANTS];
 
 export const RICH_LIST_ITEM_STATE = {
 	DEFAULT: 'default',

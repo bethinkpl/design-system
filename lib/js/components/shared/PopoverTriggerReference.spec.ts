@@ -1,10 +1,10 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { defineComponent, h, ref } from 'vue';
+import { Component, defineComponent, h, ref } from 'vue';
 import { flushPromises, mount } from '@vue/test-utils';
 import Dropdown from '../Dropdown/Dropdown.vue';
 import Popover from '../Popover/Popover.vue';
-import DsButton, { BUTTON_TYPES } from '../Buttons/Button';
-import DsIconButton, { ICON_BUTTON_TYPES } from '../Buttons/IconButton';
+import DsButton, { BUTTON_VARIANTS } from '../Buttons/Button';
+import DsIconButton, { ICON_BUTTON_VARIANTS } from '../Buttons/IconButton';
 import { ICONS } from '../Icons/Icon';
 
 afterEach(() => {
@@ -18,19 +18,19 @@ describe.each([
 	it.each([
 		{
 			name: 'DsButton',
-			reference: DsButton,
-			props: { type: BUTTON_TYPES.TEXT, as: 'button' as const },
-			buttonType: BUTTON_TYPES.TEXT,
+			reference: DsButton as Component,
+			props: { variant: BUTTON_VARIANTS.TEXT, as: 'button' as const },
+			buttonVariant: BUTTON_VARIANTS.TEXT,
 		},
 		{
 			name: 'DsIconButton',
-			reference: DsIconButton,
-			props: { type: ICON_BUTTON_TYPES.OUTLINED, icon: ICONS.FAD_SPINNER_THIRD },
-			buttonType: BUTTON_TYPES.OUTLINED,
+			reference: DsIconButton as Component,
+			props: { variant: ICON_BUTTON_VARIANTS.OUTLINED, icon: ICONS.FAD_SPINNER_THIRD },
+			buttonVariant: BUTTON_VARIANTS.OUTLINED,
 		},
 	])(
 		'preserves direct and wrapped $name props and trigger interaction',
-		async ({ reference, props, buttonType }) => {
+		async ({ reference, props, buttonVariant }) => {
 			for (const wrapped of [false, true]) {
 				const referenceRef = ref();
 				const onClick = vi.fn();
@@ -57,7 +57,7 @@ describe.each([
 				const trigger = wrapper.find('[aria-haspopup="dialog"]');
 				expect(trigger.element).toBe(wrapper.element.firstElementChild);
 				expect(referenceRef.value.$el).toBe(trigger.element);
-				expect(wrapper.findComponent(DsButton).props('type')).toBe(buttonType);
+				expect(wrapper.findComponent(DsButton).props('variant')).toBe(buttonVariant);
 				if (wrapped) {
 					expect(
 						Object.prototype.hasOwnProperty.call(
@@ -73,7 +73,7 @@ describe.each([
 				expect(wrapper.find(panel).exists()).toBe(true);
 				expect(trigger.attributes('aria-expanded')).toBe('true');
 				expect(trigger.attributes()).toHaveProperty('aria-controls');
-				expect(wrapper.findComponent(DsButton).props('type')).toBe(buttonType);
+				expect(wrapper.findComponent(DsButton).props('variant')).toBe(buttonVariant);
 				await trigger.trigger('click');
 				await flushPromises();
 				expect(wrapper.find(panel).exists()).toBe(false);

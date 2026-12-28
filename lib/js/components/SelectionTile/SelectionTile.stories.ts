@@ -1,7 +1,7 @@
 import SelectionTile from './SelectionTile.vue';
 
 import { Args, ArgTypes, Meta, StoryFn } from '@storybook/vue3';
-import { SELECTION_TILE_STATE, SELECTION_TILE_TYPE } from './SelectionTile.consts';
+import { SELECTION_TILE_STATE, SELECTION_TILE_CONTROL_TYPES } from './SelectionTile.consts';
 import { ICONS } from '../Icons/Icon';
 import { useArgs } from '@storybook/preview-api';
 import { withActions } from '@storybook/addon-actions/decorator';
@@ -45,7 +45,7 @@ const StoryTemplate: StoryFn<typeof SelectionTile> = (args) => {
 			<SelectionTile
 				:title="title"
 				:supporting-text="supportingText"
-				:type="type"
+				:control-type="controlType"
 				:icon="ICONS[icon]"
 				:is-selected="isSelected"
 				:state="state"
@@ -58,9 +58,9 @@ const StoryTemplate: StoryFn<typeof SelectionTile> = (args) => {
 export const Interactive = StoryTemplate.bind({});
 
 Interactive.argTypes = {
-	type: {
+	controlType: {
 		control: 'select',
-		options: Object.values(SELECTION_TILE_TYPE),
+		options: Object.values(SELECTION_TILE_CONTROL_TYPES),
 	},
 	title: { control: 'text' },
 	supportingText: { control: 'text' },
@@ -76,7 +76,7 @@ Interactive.argTypes = {
 } as ArgTypes;
 
 Interactive.args = {
-	type: SELECTION_TILE_TYPE.RADIO_BUTTON,
+	controlType: SELECTION_TILE_CONTROL_TYPES.RADIO_BUTTON,
 	title: 'Example title',
 	supportingText: '',
 	icon: null,

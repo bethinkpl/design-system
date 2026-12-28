@@ -13,7 +13,7 @@
 	>
 		<div class="ds-selectionTile__wrapper">
 			<radio-button
-				v-if="type === SELECTION_TILE_TYPE.RADIO_BUTTON"
+				v-if="controlType === SELECTION_TILE_CONTROL_TYPES.RADIO_BUTTON"
 				:size="SELECTION_CONTROL_SIZE.X_SMALL"
 				:is-selected="isSelected"
 				:state="SELECTION_CONTROL_STATE_MAP[state]"
@@ -160,11 +160,12 @@ $selection-tile-min-height: 48px;
 
 <script setup lang="ts">
 import { computed } from 'vue';
+import { RemovedProp } from '../../utils/type.utils';
 import {
 	SELECTION_TILE_STATE,
-	SELECTION_TILE_TYPE,
+	SELECTION_TILE_CONTROL_TYPES,
 	SelectionTileState,
-	SelectionTileType,
+	SelectionTileControlType,
 } from './SelectionTile.consts';
 import { ICON_SIZES, IconItem, ICONS } from '../Icons/Icon';
 import Icon from '../Icons/Icon/Icon.vue';
@@ -191,18 +192,21 @@ const CHECKBOX_STATE_MAP: Record<SelectionTileState, CheckboxState> = {
 
 // Props
 const {
-	type = SELECTION_TILE_TYPE.RADIO_BUTTON,
+	controlType = SELECTION_TILE_CONTROL_TYPES.RADIO_BUTTON,
 	supportingText = null,
 	icon = null,
 	isSelected = false,
 	state = SELECTION_TILE_STATE.DEFAULT,
 } = defineProps<{
-	type?: SelectionTileType;
+	controlType?: SelectionTileControlType;
 	title: string;
 	supportingText?: string | null;
 	icon?: IconItem | null;
 	isSelected?: boolean;
 	state?: SelectionTileState;
+	// Removed props kept as removal markers so existing usages fail type-checking.
+	/** @deprecated renamed to `controlType` */
+	type?: RemovedProp<'renamed to controlType'>;
 }>();
 
 const emit = defineEmits<{

@@ -3,7 +3,7 @@ import RichListItem, {
 	RICH_LIST_ITEM_ELEVATION,
 	RICH_LIST_ITEM_SIZE,
 	RICH_LIST_ITEM_STATE,
-	RICH_LIST_ITEM_TYPE,
+	RICH_LIST_ITEM_VARIANTS,
 } from '../RichListItem';
 import Divider from '../../Divider';
 import { useArgs } from '@storybook/preview-api';
@@ -149,7 +149,7 @@ const OneChildStoryTemplate: StoryFn<typeof GroupRichListItem> = (args) => {
 		},
 		data() {
 			return {
-				RICH_LIST_ITEM_TYPE: Object.freeze(RICH_LIST_ITEM_TYPE),
+				RICH_LIST_ITEM_VARIANTS: Object.freeze(RICH_LIST_ITEM_VARIANTS),
 				RICH_LIST_ITEM_STATE: Object.freeze(RICH_LIST_ITEM_STATE),
 				ICONS: Object.freeze(ICONS),
 			};
@@ -178,7 +178,7 @@ const OneChildStoryTemplate: StoryFn<typeof GroupRichListItem> = (args) => {
           <rich-list-item
             :state="parent_state"
             :is-dimmed="parent_isDimmed"
-            :type="RICH_LIST_ITEM_TYPE.FLAT"
+            :variant="RICH_LIST_ITEM_VARIANTS.FLAT"
             :is-selectable="parent_isSelectable"
             :is-selected="parent_isSelected"
             :size="parent_size"
@@ -199,7 +199,7 @@ const OneChildStoryTemplate: StoryFn<typeof GroupRichListItem> = (args) => {
           <rich-list-item
             :state="child_state"
             :is-dimmed="child_isDimmed"
-            :type="RICH_LIST_ITEM_TYPE.FLAT"
+            :variant="RICH_LIST_ITEM_VARIANTS.FLAT"
             :is-selectable="child_isSelectable"
             :is-selected="child_isSelected"
             :size="child_size"
@@ -232,7 +232,7 @@ const MultipleChildStoryTemplate: StoryFn<typeof GroupRichListItem> = (args) => 
 		},
 		data() {
 			return {
-				RICH_LIST_ITEM_TYPE: Object.freeze(RICH_LIST_ITEM_TYPE),
+				RICH_LIST_ITEM_VARIANTS: Object.freeze(RICH_LIST_ITEM_VARIANTS),
 				RICH_LIST_ITEM_STATE: Object.freeze(RICH_LIST_ITEM_STATE),
 				ICONS: Object.freeze(ICONS),
 			};
@@ -261,7 +261,7 @@ const MultipleChildStoryTemplate: StoryFn<typeof GroupRichListItem> = (args) => 
           <rich-list-item
             :state="parent_state"
             :is-dimmed="parent_isDimmed"
-            :type="RICH_LIST_ITEM_TYPE.FLAT"
+            :variant="RICH_LIST_ITEM_VARIANTS.FLAT"
             :is-selectable="parent_isSelectable"
             :is-selected="parent_isSelected"
             :size="parent_size"
@@ -282,7 +282,7 @@ const MultipleChildStoryTemplate: StoryFn<typeof GroupRichListItem> = (args) => 
           <rich-list-item
             :state="child_state"
             :is-dimmed="child_isDimmed"
-            :type="RICH_LIST_ITEM_TYPE.FLAT"
+            :variant="RICH_LIST_ITEM_VARIANTS.FLAT"
             :is-selectable="child_isSelectable"
             :is-selected="child_isSelected"
             :size="child_size"
@@ -301,7 +301,7 @@ const MultipleChildStoryTemplate: StoryFn<typeof GroupRichListItem> = (args) => 
           <rich-list-item
             :state="child_state"
             :is-dimmed="child_isDimmed"
-            :type="RICH_LIST_ITEM_TYPE.FLAT"
+            :variant="RICH_LIST_ITEM_VARIANTS.FLAT"
             :is-selectable="child_isSelectable"
             :is-selected="child_isSelected"
             :size="child_size"
@@ -320,7 +320,7 @@ const MultipleChildStoryTemplate: StoryFn<typeof GroupRichListItem> = (args) => 
           <rich-list-item
             :state="child_state"
             :is-dimmed="child_isDimmed"
-            :type="RICH_LIST_ITEM_TYPE.FLAT"
+            :variant="RICH_LIST_ITEM_VARIANTS.FLAT"
             :is-selectable="child_isSelectable"
             :is-selected="child_isSelected"
             :size="child_size"

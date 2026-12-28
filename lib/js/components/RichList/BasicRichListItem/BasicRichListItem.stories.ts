@@ -15,7 +15,7 @@ import {
 	RICH_LIST_ITEM_LAYOUT,
 	RICH_LIST_ITEM_SIZE,
 	RICH_LIST_ITEM_STATE,
-	RICH_LIST_ITEM_TYPE,
+	RICH_LIST_ITEM_VARIANTS,
 } from '../RichListItem';
 import { toRefs } from 'vue';
 
@@ -33,8 +33,8 @@ export default {
 
 const expandStory = (story: StoryFn<typeof BasicRichListItem>, args = {}) => {
 	story.argTypes = {
-		type: {
-			options: Object.values(RICH_LIST_ITEM_TYPE),
+		variant: {
+			options: Object.values(RICH_LIST_ITEM_VARIANTS),
 			control: 'select',
 		},
 		size: {
@@ -118,7 +118,7 @@ const expandStory = (story: StoryFn<typeof BasicRichListItem>, args = {}) => {
 
 	story.args = {
 		size: RICH_LIST_ITEM_SIZE.MEDIUM,
-		type: RICH_LIST_ITEM_TYPE.DEFAULT,
+		variant: RICH_LIST_ITEM_VARIANTS.DEFAULT,
 		layout: RICH_LIST_ITEM_LAYOUT.HORIZONTAL,
 		backgroundColor: RICH_LIST_ITEM_BACKGROUND_COLOR.NEUTRAL,
 		elevation: null,
@@ -188,7 +188,7 @@ const InteractiveStoryTemplate: StoryFn<typeof BasicRichListItem> = (args) => {
 		template: `
 		<basic-rich-list-item
 			:size="size"
-			:type="type"
+			:variant="variant"
 			:layout="layout"
 			:is-interactive="isInteractive"
 			:is-draggable="isDraggable"
@@ -254,7 +254,7 @@ const PlaceholderSlotsStoryTemplate: StoryFn<typeof BasicRichListItem> = (args) 
 		template: `
 			<basic-rich-list-item
 				:size="size"
-				:type="type"
+				:variant="variant"
 				:layout="layout"
 				:is-interactive="isInteractive"
 				:is-draggable="isDraggable"
@@ -327,7 +327,7 @@ const WithMediaStoryTemplate: StoryFn<typeof BasicRichListItem> = (args) => {
 		template: `
 			<basic-rich-list-item
 				:size="size"
-				:type="type"
+				:variant="variant"
 				:layout="layout"
 				:is-interactive="isInteractive"
 				:is-draggable="isDraggable"

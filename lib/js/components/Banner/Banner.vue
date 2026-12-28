@@ -44,7 +44,7 @@
 								<ds-button
 									class="ds-banner__ctaButton"
 									:color="BUTTON_COLORS.NEUTRAL"
-									:type="BUTTON_TYPES.OUTLINED"
+									:variant="BUTTON_VARIANTS.OUTLINED"
 									:size="BUTTON_SIZES.SMALL"
 									@click="$emit('button-clicked')"
 									>{{ buttonText }}
@@ -328,7 +328,7 @@ import DsButton, {
 	BUTTON_COLORS,
 	BUTTON_RADIUSES,
 	BUTTON_SIZES,
-	BUTTON_TYPES,
+	BUTTON_VARIANTS,
 } from '../Buttons/Button';
 import DsDivider, { DIVIDER_PROMINENCES } from '../Divider';
 import { IconItem, ICONS } from '../Icons/Icon';
