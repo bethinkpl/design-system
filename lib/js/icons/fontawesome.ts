@@ -186,6 +186,7 @@ import { faThumbsUp } from '@fortawesome/pro-regular-svg-icons/faThumbsUp';
 import { faTrashCan } from '@fortawesome/pro-regular-svg-icons/faTrashCan';
 import { faTreePalm } from '@fortawesome/pro-regular-svg-icons/faTreePalm';
 import { faTriangleExclamation } from '@fortawesome/pro-regular-svg-icons/faTriangleExclamation';
+import { faTrophy } from '@fortawesome/pro-regular-svg-icons/faTrophy';
 import { faTrophyStar } from '@fortawesome/pro-regular-svg-icons/faTrophyStar';
 import { faUnlockKeyhole } from '@fortawesome/pro-regular-svg-icons/faUnlockKeyhole';
 import { faUpload } from '@fortawesome/pro-regular-svg-icons/faUpload';
@@ -549,6 +550,7 @@ export const FONTAWESOME_ICONS = {
 	FA_TREE_PALM: faTreePalm,
 	FA_TRIANGLE_EXCLAMATION_SOLID: fasTriangleExclamation,
 	FA_TRIANGLE_EXCLAMATION: faTriangleExclamation,
+	FA_TROPHY: faTrophy,
 	FA_TROPHY_STAR: faTrophyStar,
 	FA_UNLOCK_KEYHOLE: faUnlockKeyhole,
 	FA_UPLOAD: faUpload,
