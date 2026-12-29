@@ -286,6 +286,7 @@ import { faBolt } from '@fortawesome/pro-regular-svg-icons/faBolt';
 import { faBrain } from '@fortawesome/pro-regular-svg-icons/faBrain';
 import { faUsersSlash } from '@fortawesome/pro-regular-svg-icons/faUsersSlash';
 import { faBullseyePointer } from '@fortawesome/pro-regular-svg-icons/faBullseyePointer';
+import { faPills } from '@fortawesome/pro-regular-svg-icons/faPills';
 
 export const FONTAWESOME_ICONS = {
 	FA_ADDRESS_CARD: faAddressCard,
@@ -499,6 +500,7 @@ export const FONTAWESOME_ICONS = {
 	FA_PEN_TO_SQUARE: faPenToSquare,
 	FA_PENCIL: faPencil,
 	FA_PHONE: faPhone,
+	FA_PILLS: faPills,
 	FA_PLAY: faPlay,
 	FA_PLUS: faPlus,
 	FA_PRESENTATION_SCREEN: faPresentationScreen,
