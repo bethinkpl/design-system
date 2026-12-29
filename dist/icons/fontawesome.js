@@ -4,8 +4,8 @@ import { f as t } from "../_virtual/faAngleDown.js";
 import { f as s } from "../_virtual/faAngleLeft.js";
 import { f as m } from "../_virtual/faAngleRight.js";
 import { f as p } from "../_virtual/faAngleUp.js";
-import { f as E } from "../_virtual/faArrowDownLeftAndArrowUpRightToCenter.js";
-import { f as i } from "../_virtual/faArrowDownToLine.js";
+import { f as i } from "../_virtual/faArrowDownLeftAndArrowUpRightToCenter.js";
+import { f as E } from "../_virtual/faArrowDownToLine.js";
 import { f as A } from "../_virtual/faArrowPointer.js";
 import { f as _ } from "../_virtual/faArrowRightFromBracket.js";
 import { f as e } from "../_virtual/faArrowRightFromDottedLine.js";
@@ -58,8 +58,8 @@ import { f as tr } from "../_virtual/faCircleCheck.js";
 import { f as sr } from "../_virtual/faCircleEllipsis.js";
 import { f as mr } from "../_virtual/faCircleExclamation.js";
 import { f as pr } from "../_virtual/faCircleInfo.js";
-import { f as Er } from "../_virtual/faCircleNotch.js";
-import { f as ir } from "../_virtual/faCircleQuestion.js";
+import { f as ir } from "../_virtual/faCircleNotch.js";
+import { f as Er } from "../_virtual/faCircleQuestion.js";
 import { f as Ar } from "../_virtual/faCircleXmark.js";
 import { f as _r } from "../_virtual/faCircleXmark2.js";
 import { f as er } from "../_virtual/faClipboardMedical.js";
@@ -112,8 +112,8 @@ import { f as to } from "../_virtual/faHourglass.js";
 import { f as so } from "../_virtual/faHourglassEnd.js";
 import { f as mo } from "../_virtual/faHourglassStart.js";
 import { f as po } from "../_virtual/faHouse.js";
-import { f as Eo } from "../_virtual/faImage.js";
-import { f as io } from "../_virtual/faImageCircleXmark.js";
+import { f as io } from "../_virtual/faImage.js";
+import { f as Eo } from "../_virtual/faImageCircleXmark.js";
 import { f as Ao } from "../_virtual/faImage2.js";
 import { f as _o } from "../_virtual/faImages.js";
 import { f as eo } from "../_virtual/faImages2.js";
@@ -165,8 +165,8 @@ import { f as ta } from "../_virtual/faShareNodes.js";
 import { f as sa } from "../_virtual/faShieldHalved.js";
 import { f as ma } from "../_virtual/faSidebarFlip.js";
 import { f as pa } from "../_virtual/faSignal.js";
-import { f as Ea } from "../_virtual/faSitemap.js";
-import { f as ia } from "../_virtual/faSignPost.js";
+import { f as ia } from "../_virtual/faSitemap.js";
+import { f as Ea } from "../_virtual/faSignPost.js";
 import { f as Aa } from "../_virtual/faSliders.js";
 import { f as _a } from "../_virtual/faSpellCheck.js";
 import { f as ea } from "../_virtual/faSquare.js";
@@ -272,8 +272,8 @@ import { f as tt } from "../_virtual/faYoutube.js";
 import { f as st } from "../_virtual/faInstagram.js";
 import { f as mt } from "../_virtual/faTiktok.js";
 import { f as pt } from "../_virtual/faUserGear.js";
-import { f as Et } from "../_virtual/faCardsBlank.js";
-import { f as it } from "../_virtual/faArrowDownBigSmall.js";
+import { f as it } from "../_virtual/faCardsBlank.js";
+import { f as Et } from "../_virtual/faArrowDownBigSmall.js";
 import { f as At } from "../_virtual/faArrowUpBigSmall.js";
 import { f as _t } from "../_virtual/faBullseyeArrow.js";
 import { f as et } from "../_virtual/faForward.js";
@@ -281,16 +281,17 @@ import { f as Ft } from "../_virtual/faBolt.js";
 import { f as St } from "../_virtual/faBrain.js";
 import { f as Ct } from "../_virtual/faUsersSlash.js";
 import { f as Lt } from "../_virtual/faBullseyePointer.js";
-const lt = {
+import { f as lt } from "../_virtual/faPills.js";
+const xt = {
   FA_ADDRESS_CARD: f.faAddressCard,
   FA_ANGLE_DOWN: t.faAngleDown,
   FA_ANGLE_LEFT: s.faAngleLeft,
   FA_ANGLE_RIGHT: m.faAngleRight,
   FA_ANGLE_UP: p.faAngleUp,
-  FA_ARROW_DOWN_BIG_SMALL: it.faArrowDownBigSmall,
-  FA_ARROW_DOWN_LEFT_AND_ARROW_UP_RIGHT_TO_CENTER: E.faArrowDownLeftAndArrowUpRightToCenter,
+  FA_ARROW_DOWN_BIG_SMALL: Et.faArrowDownBigSmall,
+  FA_ARROW_DOWN_LEFT_AND_ARROW_UP_RIGHT_TO_CENTER: i.faArrowDownLeftAndArrowUpRightToCenter,
   FA_ARROW_DOWN_SOLID: Xa.faArrowDown,
-  FA_ARROW_DOWN_TO_LINE: i.faArrowDownToLine,
+  FA_ARROW_DOWN_TO_LINE: E.faArrowDownToLine,
   FA_ARROW_LEFT_SOLID: qa.faArrowLeft,
   FA_ARROW_LEFT_TO_DOTTED_LINE: I.faArrowLeftToDottedLine,
   FA_ARROW_POINTER: A.faArrowPointer,
@@ -343,7 +344,7 @@ const lt = {
   FA_CALENDAR_XMARK: Q.faCalendarXmark,
   FA_CALENDAR: w.faCalendar,
   FA_CAMERA_SOLID: rf.faCamera,
-  FA_CARDS_BLANK: Et.faCardsBlank,
+  FA_CARDS_BLANK: it.faCardsBlank,
   FA_CARET_SQUARE_RIGHT_SOLID: of.faCaretSquareRight,
   FA_CART_SHOPPING: X.faCartShopping,
   FA_CHART_COLUMN: v.faChartColumn,
@@ -364,9 +365,9 @@ const lt = {
   FA_CIRCLE_ELLIPSIS: sr.faCircleEllipsis,
   FA_CIRCLE_EXCLAMATION: mr.faCircleExclamation,
   FA_CIRCLE_INFO: pr.faCircleInfo,
-  FA_CIRCLE_NOTCH: Er.faCircleNotch,
+  FA_CIRCLE_NOTCH: ir.faCircleNotch,
   FA_CIRCLE_PLAY_SOLID: tf.faCirclePlay,
-  FA_CIRCLE_QUESTION: ir.faCircleQuestion,
+  FA_CIRCLE_QUESTION: Er.faCircleQuestion,
   FA_CIRCLE_SOLID: or.faCircle,
   FA_CIRCLE_XMARK: Ar.faCircleXmark,
   FA_CIRCLE_XMARK_SOLID: _r.faCircleXmark,
@@ -445,8 +446,8 @@ const lt = {
   FA_HOURGLASS_START: mo.faHourglassStart,
   FA_HOURGLASS: to.faHourglass,
   FA_HOUSE: po.faHouse,
-  FA_IMAGE: Eo.faImage,
-  FA_IMAGE_CIRCLE_XMARK: io.faImageCircleXmark,
+  FA_IMAGE: io.faImage,
+  FA_IMAGE_CIRCLE_XMARK: Eo.faImageCircleXmark,
   FA_IMAGE_SOLID: Ao.faImage,
   FA_IMAGES_SOLID: eo.faImages,
   FA_IMAGES: _o.faImages,
@@ -493,6 +494,7 @@ const lt = {
   FA_PEN_TO_SQUARE: Qo.faPenToSquare,
   FA_PENCIL: Wo.faPencil,
   FA_PHONE: Xo.faPhone,
+  FA_PILLS: lt.faPills,
   FA_PLAY: qo.faPlay,
   FA_PLUS: Yo.faPlus,
   FA_PRESENTATION_SCREEN: vo.faPresentationScreen,
@@ -510,9 +512,9 @@ const lt = {
   FA_SHIELD_HALVED: sa.faShieldHalved,
   FA_SIDEBAR_FLIP: ma.faSidebarFlip,
   FA_SIGNAL: pa.faSignal,
-  FA_SIGN_POST: ia.faSignPost,
+  FA_SIGN_POST: Ea.faSignPost,
   FA_SITEMAP_SOLID: Mf.faSitemap,
-  FA_SITEMAP: Ea.faSitemap,
+  FA_SITEMAP: ia.faSitemap,
   FA_SLIDERS: Aa.faSliders,
   FA_SPELL_CHECK: _a.faSpellCheck,
   FA_SQUARE_CARET_RIGHT: Fa.faSquareCaretRight,
@@ -565,15 +567,15 @@ const lt = {
   FAD_SQUARE: rt.faSquare,
   FAD_SQUARE_CHECK: ot.faSquareCheck
 };
-function xt() {
-  r.add(...Object.values(lt));
+function Rt() {
+  r.add(...Object.values(xt));
 }
-function di() {
-  xt(), o.autoReplaceSvg = "nest", a.watch();
+function BE() {
+  Rt(), o.autoReplaceSvg = "nest", a.watch();
 }
 export {
-  lt as FONTAWESOME_ICONS,
-  xt as initialize,
-  di as initializeWithDomWatcher
+  xt as FONTAWESOME_ICONS,
+  Rt as initialize,
+  BE as initializeWithDomWatcher
 };
 //# sourceMappingURL=fontawesome.js.map
