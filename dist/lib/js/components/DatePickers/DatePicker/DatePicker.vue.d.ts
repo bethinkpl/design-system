@@ -1091,6 +1091,7 @@ declare const _default: import('vue').DefineComponent<{
             readonly FA_TREE_PALM: import('@fortawesome/fontawesome-common-types').IconDefinition;
             readonly FA_TRIANGLE_EXCLAMATION_SOLID: import('@fortawesome/fontawesome-common-types').IconDefinition;
             readonly FA_TRIANGLE_EXCLAMATION: import('@fortawesome/fontawesome-common-types').IconDefinition;
+            readonly FA_TROPHY: import('@fortawesome/fontawesome-common-types').IconDefinition;
             readonly FA_TROPHY_STAR: import('@fortawesome/fontawesome-common-types').IconDefinition;
             readonly FA_UNLOCK_KEYHOLE: import('@fortawesome/fontawesome-common-types').IconDefinition;
             readonly FA_UPLOAD: import('@fortawesome/fontawesome-common-types').IconDefinition;

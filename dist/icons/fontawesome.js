@@ -185,126 +185,127 @@ import { f as Da } from "../_virtual/faThumbsUp.js";
 import { f as ca } from "../_virtual/faTrashCan.js";
 import { f as ha } from "../_virtual/faTreePalm.js";
 import { f as Ma } from "../_virtual/faTriangleExclamation.js";
-import { f as Na } from "../_virtual/faTrophyStar.js";
-import { f as Pa } from "../_virtual/faUnlockKeyhole.js";
-import { f as ga } from "../_virtual/faUpload.js";
-import { f as Ha } from "../_virtual/faUser.js";
-import { f as da } from "../_virtual/faPaste.js";
-import { f as ka } from "../_virtual/faWandMagicSparkles.js";
-import { f as Ba } from "../_virtual/faSparkles.js";
-import { f as ua } from "../_virtual/faWindowMaximize.js";
-import { f as Ga } from "../_virtual/faQuestion.js";
-import { f as Ua } from "../_virtual/faXmark.js";
-import { f as wa } from "../_virtual/faCommentsQuestion.js";
-import { f as Ka } from "../_virtual/faCommentsQuestionCheck.js";
-import { f as Wa } from "../_virtual/faCalendarClock.js";
-import { f as ya } from "../_virtual/faFile.js";
-import { f as ba } from "../_virtual/faFileCheck.js";
-import { f as $a } from "../_virtual/faFileArrowDown.js";
-import { f as Qa } from "../_virtual/faArrowDown.js";
-import { f as Xa } from "../_virtual/faArrowLeft.js";
-import { f as qa } from "../_virtual/faArrowLeftArrowRight.js";
-import { f as Ya } from "../_virtual/faArrowRight.js";
-import { f as va } from "../_virtual/faArrowsLeftRight.js";
-import { f as Va } from "../_virtual/faArrowUp.js";
-import { f as za } from "../_virtual/faBookmark.js";
-import { f as Za } from "../_virtual/faBookMedical.js";
-import { f as ja } from "../_virtual/faBookSparkles.js";
-import { f as Ja } from "../_virtual/faCamera.js";
-import { f as rf } from "../_virtual/faCaretSquareRight.js";
-import { f as of } from "../_virtual/faCheck.js";
-import { f as af } from "../_virtual/faCircleCheck2.js";
-import { f as ff } from "../_virtual/faCirclePlay.js";
-import { f as tf } from "../_virtual/faComment2.js";
-import { f as sf } from "../_virtual/faComments2.js";
-import { f as mf } from "../_virtual/faCompass.js";
-import { f as pf } from "../_virtual/faExclamation.js";
-import { f as Ef } from "../_virtual/faFileLines2.js";
-import { f as Af } from "../_virtual/faFilePen.js";
-import { f as _f } from "../_virtual/faFlask.js";
-import { f as ef } from "../_virtual/faFolder.js";
-import { f as Ff } from "../_virtual/faGear2.js";
-import { f as Sf } from "../_virtual/faGears.js";
-import { f as Cf } from "../_virtual/faHands.js";
-import { f as Lf } from "../_virtual/faHandSpock.js";
-import { f as lf } from "../_virtual/faHeart.js";
-import { f as xf } from "../_virtual/faInfo.js";
-import { f as Rf } from "../_virtual/faLightbulb2.js";
-import { f as nf } from "../_virtual/faMemoCircleInfo2.js";
-import { f as Of } from "../_virtual/faMessages.js";
-import { f as If } from "../_virtual/faMessageQuestion.js";
-import { f as Tf } from "../_virtual/faMessageQuestion2.js";
-import { f as Df } from "../_virtual/faMessageXmark.js";
-import { f as cf } from "../_virtual/faMessage.js";
-import { f as hf } from "../_virtual/faSitemap2.js";
-import { f as Mf } from "../_virtual/faMemo2.js";
-import { f as Nf } from "../_virtual/faSquareCheck2.js";
-import { f as Pf } from "../_virtual/faSquareList2.js";
-import { f as gf } from "../_virtual/faSparkles2.js";
-import { f as Hf } from "../_virtual/faStar2.js";
-import { f as df } from "../_virtual/faStethoscope.js";
-import { f as kf } from "../_virtual/faStopwatch.js";
-import { f as Bf } from "../_virtual/faStopwatch2.js";
-import { f as uf } from "../_virtual/faThumbsDown2.js";
-import { f as Gf } from "../_virtual/faThumbsUp2.js";
-import { f as Uf } from "../_virtual/faThumbtack.js";
-import { f as wf } from "../_virtual/faThumbtack2.js";
-import { f as Kf } from "../_virtual/faTriangleExclamation2.js";
-import { f as Wf } from "../_virtual/faUserDoctor.js";
-import { f as yf } from "../_virtual/faVideo.js";
-import { f as bf } from "../_virtual/faVolumeHigh.js";
-import { f as $f } from "../_virtual/faCircleDot.js";
-import { f as Qf } from "../_virtual/faDot.js";
-import { f as Xf } from "../_virtual/faFlagCheckered.js";
-import { f as qf } from "../_virtual/faSquare2.js";
-import { f as Yf } from "../_virtual/faBellSlash2.js";
-import { f as vf } from "../_virtual/faBellOn.js";
-import { f as Vf } from "../_virtual/faChevronLeft2.js";
-import { f as zf } from "../_virtual/faChevronRight2.js";
-import { f as Zf } from "../_virtual/faSpinnerThird.js";
-import { f as jf } from "../_virtual/faSquareMinus2.js";
-import { f as Jf } from "../_virtual/faSquare3.js";
-import { f as rt } from "../_virtual/faSquareCheck3.js";
-import { f as ot } from "../_virtual/faFacebook.js";
-import { f as at } from "../_virtual/faFacebookSquare.js";
-import { f as ft } from "../_virtual/faYoutube.js";
-import { f as tt } from "../_virtual/faInstagram.js";
-import { f as st } from "../_virtual/faTiktok.js";
-import { f as mt } from "../_virtual/faUserGear.js";
-import { f as pt } from "../_virtual/faCardsBlank.js";
-import { f as Et } from "../_virtual/faArrowDownBigSmall.js";
-import { f as it } from "../_virtual/faArrowUpBigSmall.js";
-import { f as At } from "../_virtual/faBullseyeArrow.js";
-import { f as _t } from "../_virtual/faForward.js";
-import { f as et } from "../_virtual/faBolt.js";
-import { f as Ft } from "../_virtual/faBrain.js";
-import { f as St } from "../_virtual/faUsersSlash.js";
-import { f as Ct } from "../_virtual/faBullseyePointer.js";
-const Lt = {
+import { f as Na } from "../_virtual/faTrophy.js";
+import { f as Pa } from "../_virtual/faTrophyStar.js";
+import { f as ga } from "../_virtual/faUnlockKeyhole.js";
+import { f as Ha } from "../_virtual/faUpload.js";
+import { f as da } from "../_virtual/faUser.js";
+import { f as ka } from "../_virtual/faPaste.js";
+import { f as Ba } from "../_virtual/faWandMagicSparkles.js";
+import { f as ua } from "../_virtual/faSparkles.js";
+import { f as Ga } from "../_virtual/faWindowMaximize.js";
+import { f as Ua } from "../_virtual/faQuestion.js";
+import { f as wa } from "../_virtual/faXmark.js";
+import { f as Ka } from "../_virtual/faCommentsQuestion.js";
+import { f as Wa } from "../_virtual/faCommentsQuestionCheck.js";
+import { f as ya } from "../_virtual/faCalendarClock.js";
+import { f as ba } from "../_virtual/faFile.js";
+import { f as $a } from "../_virtual/faFileCheck.js";
+import { f as Qa } from "../_virtual/faFileArrowDown.js";
+import { f as Xa } from "../_virtual/faArrowDown.js";
+import { f as qa } from "../_virtual/faArrowLeft.js";
+import { f as Ya } from "../_virtual/faArrowLeftArrowRight.js";
+import { f as va } from "../_virtual/faArrowRight.js";
+import { f as Va } from "../_virtual/faArrowsLeftRight.js";
+import { f as za } from "../_virtual/faArrowUp.js";
+import { f as Za } from "../_virtual/faBookmark.js";
+import { f as ja } from "../_virtual/faBookMedical.js";
+import { f as Ja } from "../_virtual/faBookSparkles.js";
+import { f as rf } from "../_virtual/faCamera.js";
+import { f as of } from "../_virtual/faCaretSquareRight.js";
+import { f as af } from "../_virtual/faCheck.js";
+import { f as ff } from "../_virtual/faCircleCheck2.js";
+import { f as tf } from "../_virtual/faCirclePlay.js";
+import { f as sf } from "../_virtual/faComment2.js";
+import { f as mf } from "../_virtual/faComments2.js";
+import { f as pf } from "../_virtual/faCompass.js";
+import { f as Ef } from "../_virtual/faExclamation.js";
+import { f as Af } from "../_virtual/faFileLines2.js";
+import { f as _f } from "../_virtual/faFilePen.js";
+import { f as ef } from "../_virtual/faFlask.js";
+import { f as Ff } from "../_virtual/faFolder.js";
+import { f as Sf } from "../_virtual/faGear2.js";
+import { f as Cf } from "../_virtual/faGears.js";
+import { f as Lf } from "../_virtual/faHands.js";
+import { f as lf } from "../_virtual/faHandSpock.js";
+import { f as xf } from "../_virtual/faHeart.js";
+import { f as Rf } from "../_virtual/faInfo.js";
+import { f as nf } from "../_virtual/faLightbulb2.js";
+import { f as Of } from "../_virtual/faMemoCircleInfo2.js";
+import { f as If } from "../_virtual/faMessages.js";
+import { f as Tf } from "../_virtual/faMessageQuestion.js";
+import { f as Df } from "../_virtual/faMessageQuestion2.js";
+import { f as cf } from "../_virtual/faMessageXmark.js";
+import { f as hf } from "../_virtual/faMessage.js";
+import { f as Mf } from "../_virtual/faSitemap2.js";
+import { f as Nf } from "../_virtual/faMemo2.js";
+import { f as Pf } from "../_virtual/faSquareCheck2.js";
+import { f as gf } from "../_virtual/faSquareList2.js";
+import { f as Hf } from "../_virtual/faSparkles2.js";
+import { f as df } from "../_virtual/faStar2.js";
+import { f as kf } from "../_virtual/faStethoscope.js";
+import { f as Bf } from "../_virtual/faStopwatch.js";
+import { f as uf } from "../_virtual/faStopwatch2.js";
+import { f as Gf } from "../_virtual/faThumbsDown2.js";
+import { f as Uf } from "../_virtual/faThumbsUp2.js";
+import { f as wf } from "../_virtual/faThumbtack.js";
+import { f as Kf } from "../_virtual/faThumbtack2.js";
+import { f as Wf } from "../_virtual/faTriangleExclamation2.js";
+import { f as yf } from "../_virtual/faUserDoctor.js";
+import { f as bf } from "../_virtual/faVideo.js";
+import { f as $f } from "../_virtual/faVolumeHigh.js";
+import { f as Qf } from "../_virtual/faCircleDot.js";
+import { f as Xf } from "../_virtual/faDot.js";
+import { f as qf } from "../_virtual/faFlagCheckered.js";
+import { f as Yf } from "../_virtual/faSquare2.js";
+import { f as vf } from "../_virtual/faBellSlash2.js";
+import { f as Vf } from "../_virtual/faBellOn.js";
+import { f as zf } from "../_virtual/faChevronLeft2.js";
+import { f as Zf } from "../_virtual/faChevronRight2.js";
+import { f as jf } from "../_virtual/faSpinnerThird.js";
+import { f as Jf } from "../_virtual/faSquareMinus2.js";
+import { f as rt } from "../_virtual/faSquare3.js";
+import { f as ot } from "../_virtual/faSquareCheck3.js";
+import { f as at } from "../_virtual/faFacebook.js";
+import { f as ft } from "../_virtual/faFacebookSquare.js";
+import { f as tt } from "../_virtual/faYoutube.js";
+import { f as st } from "../_virtual/faInstagram.js";
+import { f as mt } from "../_virtual/faTiktok.js";
+import { f as pt } from "../_virtual/faUserGear.js";
+import { f as Et } from "../_virtual/faCardsBlank.js";
+import { f as it } from "../_virtual/faArrowDownBigSmall.js";
+import { f as At } from "../_virtual/faArrowUpBigSmall.js";
+import { f as _t } from "../_virtual/faBullseyeArrow.js";
+import { f as et } from "../_virtual/faForward.js";
+import { f as Ft } from "../_virtual/faBolt.js";
+import { f as St } from "../_virtual/faBrain.js";
+import { f as Ct } from "../_virtual/faUsersSlash.js";
+import { f as Lt } from "../_virtual/faBullseyePointer.js";
+const lt = {
   FA_ADDRESS_CARD: f.faAddressCard,
   FA_ANGLE_DOWN: t.faAngleDown,
   FA_ANGLE_LEFT: s.faAngleLeft,
   FA_ANGLE_RIGHT: m.faAngleRight,
   FA_ANGLE_UP: p.faAngleUp,
-  FA_ARROW_DOWN_BIG_SMALL: Et.faArrowDownBigSmall,
+  FA_ARROW_DOWN_BIG_SMALL: it.faArrowDownBigSmall,
   FA_ARROW_DOWN_LEFT_AND_ARROW_UP_RIGHT_TO_CENTER: E.faArrowDownLeftAndArrowUpRightToCenter,
-  FA_ARROW_DOWN_SOLID: Qa.faArrowDown,
+  FA_ARROW_DOWN_SOLID: Xa.faArrowDown,
   FA_ARROW_DOWN_TO_LINE: i.faArrowDownToLine,
-  FA_ARROW_LEFT_SOLID: Xa.faArrowLeft,
+  FA_ARROW_LEFT_SOLID: qa.faArrowLeft,
   FA_ARROW_LEFT_TO_DOTTED_LINE: I.faArrowLeftToDottedLine,
   FA_ARROW_POINTER: A.faArrowPointer,
   FA_ARROW_RIGHT_FROM_BRACKET: _.faArrowRightFromBracket,
   FA_ARROW_RIGHT_FROM_DOTTED_LINE: e.faArrowRightFromDottedLine,
-  FA_ARROW_RIGHT_SOLID: Ya.faArrowRight,
+  FA_ARROW_RIGHT_SOLID: va.faArrowRight,
   FA_ARROW_RIGHT_TO_DOTTED_LINE: F.faArrowRightToDottedLine,
   FA_ARROW_ROTATE_LEFT: S.faArrowRotateLeft,
   FA_ARROW_ROTATE_RIGHT: C.faArrowRotateRight,
-  FA_ARROW_UP_BIG_SMALL: it.faArrowUpBigSmall,
+  FA_ARROW_UP_BIG_SMALL: At.faArrowUpBigSmall,
   FA_ARROW_UP_RIGHT_AND_ARROW_DOWN_LEFT_FROM_CENTER: n.faArrowUpRightAndArrowDownLeftFromCenter,
   FA_ARROW_UP_RIGHT_FROM_SQUARE: O.faArrowUpRightFromSquare,
-  FA_ARROW_UP_SOLID: Va.faArrowUp,
-  FA_ARROWS_LEFT_RIGHT_SOLID: va.faArrowsLeftRight,
-  FA_ARROW_LEFT_ARROW_RIGHT: qa.faArrowLeftArrowRight,
+  FA_ARROW_UP_SOLID: za.faArrowUp,
+  FA_ARROWS_LEFT_RIGHT_SOLID: Va.faArrowsLeftRight,
+  FA_ARROW_LEFT_ARROW_RIGHT: Ya.faArrowLeftArrowRight,
   FA_ARROWS_FROM_DOTTED_LINE: L.faArrowsFromDottedLine,
   FA_ARROWS_MAXIMIZE: l.faArrowsMaximize,
   FA_ARROWS_ROTATE: x.faArrowsRotate,
@@ -313,58 +314,58 @@ const Lt = {
   FA_BADGE_PERCENT: D.faBadgePercent,
   FA_BAN: c.faBan,
   FA_BARS: h.faBars,
-  FA_BELL_SLASH_SOLID: Yf.faBellSlash,
-  FA_BELL_ON_SOLID: vf.faBellOn,
+  FA_BELL_SLASH_SOLID: vf.faBellSlash,
+  FA_BELL_ON_SOLID: Vf.faBellOn,
   FA_BELL_SLASH: N.faBellSlash,
   FA_BELL: M.faBell,
-  FA_BOLT: et.faBolt,
+  FA_BOLT: Ft.faBolt,
   FA_BOOK_BLANK: H.faBookBlank,
   FA_BOOK_COPY: d.faBookCopy,
   FA_BOOK_OPEN_SOLID: k.faBookOpen,
   FA_BOOK_SKULL_SOLID: B.faBookSkull,
-  FA_BOOK_MEDICAL_SOLID: Za.faBookMedical,
-  FA_BOOK_SPARKLES_SOLID: ja.faBookSparkles,
+  FA_BOOK_MEDICAL_SOLID: ja.faBookMedical,
+  FA_BOOK_SPARKLES_SOLID: Ja.faBookSparkles,
   FA_BOOK: g.faBook,
-  FA_BOOKMARK_SOLID: za.faBookmark,
+  FA_BOOKMARK_SOLID: Za.faBookmark,
   FA_BOOKS: P.faBooks,
   FA_BOX_ARCHIVE: G.faBoxArchive,
   FA_BOX: u.faBox,
-  FA_BULLSEYE_ARROW: At.faBullseyeArrow,
-  FA_BULLSEYE_POINTER: Ct.faBullseyePointer,
-  FA_BRAIN: Ft.faBrain,
+  FA_BULLSEYE_ARROW: _t.faBullseyeArrow,
+  FA_BULLSEYE_POINTER: Lt.faBullseyePointer,
+  FA_BRAIN: St.faBrain,
   FA_CALCULATOR_SIMPLE_SOLID: U.faCalculatorSimple,
   FA_CALENDAR_CHECK: $.faCalendarCheck,
   FA_CALENDAR_CIRCLE_EXCLAMATION: b.faCalendarCircleExclamation,
-  FA_CALENDAR_CLOCK: Wa.faCalendarClock,
+  FA_CALENDAR_CLOCK: ya.faCalendarClock,
   FA_CALENDAR_DAY: W.faCalendarDay,
   FA_CALENDAR_DAYS: K.faCalendarDays,
   FA_CALENDAR_RANGE: y.faCalendarRange,
   FA_CALENDAR_XMARK: Q.faCalendarXmark,
   FA_CALENDAR: w.faCalendar,
-  FA_CAMERA_SOLID: Ja.faCamera,
-  FA_CARDS_BLANK: pt.faCardsBlank,
-  FA_CARET_SQUARE_RIGHT_SOLID: rf.faCaretSquareRight,
+  FA_CAMERA_SOLID: rf.faCamera,
+  FA_CARDS_BLANK: Et.faCardsBlank,
+  FA_CARET_SQUARE_RIGHT_SOLID: of.faCaretSquareRight,
   FA_CART_SHOPPING: X.faCartShopping,
   FA_CHART_COLUMN: v.faChartColumn,
   FA_CHART_LINE_UP: V.faChartLineUp,
-  FA_CHECK_SOLID: of.faCheck,
+  FA_CHECK_SOLID: af.faCheck,
   FA_CHECK_TO_SLOT_SOLID: Y.faCheckToSlot,
   FA_CHECK_TO_SLOT: q.faCheckToSlot,
   FA_CHEVRON_DOWN: z.faChevronDown,
-  FA_CHEVRON_LEFT_LIGHT: Vf.faChevronLeft,
+  FA_CHEVRON_LEFT_LIGHT: zf.faChevronLeft,
   FA_CHEVRON_LEFT: Z.faChevronLeft,
-  FA_CHEVRON_RIGHT_LIGHT: zf.faChevronRight,
+  FA_CHEVRON_RIGHT_LIGHT: Zf.faChevronRight,
   FA_CHEVRON_RIGHT: j.faChevronRight,
   FA_CHEVRON_UP: J.faChevronUp,
   FA_CIRCLE_ARROW_LEFT: ar.faCircleArrowLeft,
   FA_CIRCLE_ARROW_RIGHT: fr.faCircleArrowRight,
-  FA_CIRCLE_CHECK_SOLID: af.faCircleCheck,
+  FA_CIRCLE_CHECK_SOLID: ff.faCircleCheck,
   FA_CIRCLE_CHECK: tr.faCircleCheck,
   FA_CIRCLE_ELLIPSIS: sr.faCircleEllipsis,
   FA_CIRCLE_EXCLAMATION: mr.faCircleExclamation,
   FA_CIRCLE_INFO: pr.faCircleInfo,
   FA_CIRCLE_NOTCH: Er.faCircleNotch,
-  FA_CIRCLE_PLAY_SOLID: ff.faCirclePlay,
+  FA_CIRCLE_PLAY_SOLID: tf.faCirclePlay,
   FA_CIRCLE_QUESTION: ir.faCircleQuestion,
   FA_CIRCLE_SOLID: or.faCircle,
   FA_CIRCLE_XMARK: Ar.faCircleXmark,
@@ -378,54 +379,54 @@ const Lt = {
   FA_CODE: Lr.faCode,
   FA_COMMENT_DOTS: Rr.faCommentDots,
   FA_COMMENT_PLUS: Or.faCommentPlus,
-  FA_COMMENT_SOLID: tf.faComment,
+  FA_COMMENT_SOLID: sf.faComment,
   FA_COMMENT_SLASH: nr.faCommentSlash,
   FA_COMMENT: xr.faComment,
-  FA_COMMENTS_QUESTION_CHECK: Ka.faCommentsQuestionCheck,
-  FA_COMMENTS_QUESTION: wa.faCommentsQuestion,
-  FA_COMMENTS_SOLID: sf.faComments,
+  FA_COMMENTS_QUESTION_CHECK: Wa.faCommentsQuestionCheck,
+  FA_COMMENTS_QUESTION: Ka.faCommentsQuestion,
+  FA_COMMENTS_SOLID: mf.faComments,
   FA_COMMENTS: Ir.faComments,
-  FA_COMPASS_SOLID: mf.faCompass,
+  FA_COMPASS_SOLID: pf.faCompass,
   FA_COMPRESS: Tr.faCompress,
   FA_COPY: Dr.faCopy,
   FA_CREDIT_CARD: cr.faCreditCard,
   FA_DNA_SOLID: hr.faDna,
-  FA_DOT_CIRCLE_SOLID: $f.faCircleDot,
-  FA_DOT_SOLID: Qf.faDot,
+  FA_DOT_CIRCLE_SOLID: Qf.faCircleDot,
+  FA_DOT_SOLID: Xf.faDot,
   FA_EARTH_AMERICAS: Mr.faEarthAmericas,
   FA_ELLIPSIS_VERTICAL: Pr.faEllipsisVertical,
   FA_ELLIPSIS: Nr.faEllipsis,
   FA_ENVELOPE: gr.faEnvelope,
-  FA_EXCLAMATION_SOLID: pf.faExclamation,
+  FA_EXCLAMATION_SOLID: Ef.faExclamation,
   FA_EYE_SLASH: dr.faEyeSlash,
   FA_EYE: Hr.faEye,
   FA_FACE_FROWN: kr.faFaceFrown,
   FA_FACE_GRIMACE: Br.faFaceGrimace,
   FA_FACE_MEH: ur.faFaceMeh,
   FA_FACE_SMILE: Gr.faFaceSmile,
-  FA_FACEBOOK: ot.faFacebook,
-  FA_FACEBOOK_SQUARE: at.faFacebookSquare,
-  FA_FILE: ya.faFile,
-  FA_FILE_ARROW_DOWN: $a.faFileArrowDown,
+  FA_FACEBOOK: at.faFacebook,
+  FA_FACEBOOK_SQUARE: ft.faFacebookSquare,
+  FA_FILE: ba.faFile,
+  FA_FILE_ARROW_DOWN: Qa.faFileArrowDown,
   FA_FILE_EXPORT: Ur.faFileExport,
-  FA_FILE_CHECK: ba.faFileCheck,
+  FA_FILE_CHECK: $a.faFileCheck,
   FA_FILE_INVOICE_DOLLAR: wr.faFileInvoiceDollar,
-  FA_FILE_LINES_SOLID: Ef.faFileLines,
+  FA_FILE_LINES_SOLID: Af.faFileLines,
   FA_FILE_LINES: Kr.faFileLines,
   FA_FILE_MAGNIFYING_GLASS: Wr.faFileMagnifyingGlass,
-  FA_FILE_PEN_SOLID: Af.faFilePen,
+  FA_FILE_PEN_SOLID: _f.faFilePen,
   FA_FILM: yr.faFilm,
   FA_FILTER: br.faFilter,
-  FA_FLAG_CHECKERED_SOLID: Xf.faFlagCheckered,
+  FA_FLAG_CHECKERED_SOLID: qf.faFlagCheckered,
   FA_FLAG: $r.faFlag,
-  FA_FLASK_SOLID: _f.faFlask,
+  FA_FLASK_SOLID: ef.faFlask,
   FA_FLOPPY_DISK: Qr.faFloppyDisk,
-  FA_FOLDER_SOLID: ef.faFolder,
-  FA_FORWARD: _t.faForward,
+  FA_FOLDER_SOLID: Ff.faFolder,
+  FA_FORWARD: et.faForward,
   FA_GAUGE_HIGH: Xr.faGaugeHigh,
-  FA_GEAR_SOLID: Ff.faGear,
+  FA_GEAR_SOLID: Sf.faGear,
   FA_GEAR: qr.faGear,
-  FA_GEARS_SOLID: Sf.faGears,
+  FA_GEARS_SOLID: Cf.faGears,
   FA_GEM: Yr.faGem,
   FA_GIFT_CARD: Vr.faGiftCard,
   FA_GIFT: vr.faGift,
@@ -434,12 +435,12 @@ const Lt = {
   FA_GRID: jr.faGrid,
   FA_HAND_POINT_LEFT: Jr.faHandPointLeft,
   FA_HAND_POINT_RIGHT: ro.faHandPointRight,
-  FA_HAND_SPOCK_SOLID: Lf.faHandSpock,
-  FA_HANDS_SOLID: Cf.faHands,
+  FA_HAND_SPOCK_SOLID: lf.faHandSpock,
+  FA_HANDS_SOLID: Lf.faHands,
   FA_HASHTAG: oo.faHashtag,
   FA_HEAD_SIDE_BRAIN: ao.faHeadSideBrain,
   FA_HEART_PULSE: fo.faHeartPulse,
-  FA_HEART_SOLID: lf.faHeart,
+  FA_HEART_SOLID: xf.faHeart,
   FA_HOURGLASS_END: so.faHourglassEnd,
   FA_HOURGLASS_START: mo.faHourglassStart,
   FA_HOURGLASS: to.faHourglass,
@@ -450,11 +451,11 @@ const Lt = {
   FA_IMAGES_SOLID: eo.faImages,
   FA_IMAGES: _o.faImages,
   FA_INBOX_IN: Fo.faInboxIn,
-  FA_INFO_SOLID: xf.faInfo,
-  FA_INSTAGRAM: tt.faInstagram,
+  FA_INFO_SOLID: Rf.faInfo,
+  FA_INSTAGRAM: st.faInstagram,
   FA_KEY: So.faKey,
   FA_KEYBOARD: Co.faKeyboard,
-  FA_LIGHTBULB_SOLID: Rf.faLightbulb,
+  FA_LIGHTBULB_SOLID: nf.faLightbulb,
   FA_LIGHTBULB: Lo.faLightbulb,
   FA_LINK_SLASH: xo.faLinkSlash,
   FA_LINK: lo.faLink,
@@ -467,15 +468,15 @@ const Lt = {
   FA_MARKER: ho.faMarker,
   FA_MAGNIFYING_GLASS: co.faMagnifyingGlass,
   FA_MEDAL: Mo.faMedal,
-  FA_MEMO_SOLID: Mf.faMemo,
+  FA_MEMO_SOLID: Nf.faMemo,
   FA_MEMO: No.faMemo,
-  FA_MEMO_CIRCLE_INFO_SOLID: nf.faMemoCircleInfo,
+  FA_MEMO_CIRCLE_INFO_SOLID: Of.faMemoCircleInfo,
   FA_MEMO_CIRCLE_INFO: Po.faMemoCircleInfo,
-  FA_MESSAGE_QUESTION_SOLID: If.faMessageQuestion,
-  FA_MESSAGE_QUESTION: Tf.faMessageQuestion,
-  FA_MESSAGE_XMARK: Df.faMessageXmark,
-  FA_MESSAGE: cf.faMessage,
-  FA_MESSAGES: Of.faMessages,
+  FA_MESSAGE_QUESTION_SOLID: Tf.faMessageQuestion,
+  FA_MESSAGE_QUESTION: Df.faMessageQuestion,
+  FA_MESSAGE_XMARK: cf.faMessageXmark,
+  FA_MESSAGE: hf.faMessage,
+  FA_MESSAGES: If.faMessages,
   FA_MINUS: go.faMinus,
   FA_MOBILE_ROTATE: Ho.faMobileRotate,
   FA_MONEY_BILL1: ko.faMoneyBill1,
@@ -485,7 +486,7 @@ const Lt = {
   FA_PAPER_PLANE: wo.faPaperPlane,
   FA_PAPERCLIP: Uo.faPaperclip,
   FA_PARTY_HORN: Ko.faPartyHorn,
-  FA_PASTE: da.faPaste,
+  FA_PASTE: ka.faPaste,
   FA_PEN_CIRCLE: yo.faPenCircle,
   FA_PEN_FIELD: bo.faPenField,
   FA_PEN_LINE: $o.faPenLine,
@@ -497,7 +498,7 @@ const Lt = {
   FA_PRESENTATION_SCREEN: vo.faPresentationScreen,
   FA_PRINT: Vo.faPrint,
   FA_PUZZLE_PIECE: zo.faPuzzlePiece,
-  FA_QUESTION: Ga.faQuestion,
+  FA_QUESTION: Ua.faQuestion,
   FA_RECTANGLE: Zo.faRectangle,
   FA_RECTANGLE_CODE: jo.faRectangleCode,
   FA_RECTANGLE_HISTORY: ra.faRectangleHistory,
@@ -510,68 +511,69 @@ const Lt = {
   FA_SIDEBAR_FLIP: ma.faSidebarFlip,
   FA_SIGNAL: pa.faSignal,
   FA_SIGN_POST: ia.faSignPost,
-  FA_SITEMAP_SOLID: hf.faSitemap,
+  FA_SITEMAP_SOLID: Mf.faSitemap,
   FA_SITEMAP: Ea.faSitemap,
   FA_SLIDERS: Aa.faSliders,
   FA_SPELL_CHECK: _a.faSpellCheck,
   FA_SQUARE_CARET_RIGHT: Fa.faSquareCaretRight,
-  FA_SQUARE_CHECK_SOLID: Nf.faSquareCheck,
+  FA_SQUARE_CHECK_SOLID: Pf.faSquareCheck,
   FA_SQUARE_CHECK: Sa.faSquareCheck,
-  FA_SQUARE_LIST_SOLID: Pf.faSquareList,
+  FA_SQUARE_LIST_SOLID: gf.faSquareList,
   FA_SQUARE_LIST: Ca.faSquareList,
   FA_SQUARE_MINUS: La.faSquareMinus,
   FA_SQUARE: ea.faSquare,
-  FA_SQUARE_SOLID: qf.faSquare,
-  FA_STAR_SOLID: Hf.faStar,
+  FA_SQUARE_SOLID: Yf.faSquare,
+  FA_STAR_SOLID: df.faStar,
   FA_STAR: la.faStar,
   FA_SUN_BRIGHT: xa.faSunBright,
-  FA_STETHOSCOPE: df.faStethoscope,
-  FA_STOPWATCH: Bf.faStopwatch,
-  FA_STOPWATCH_SOLID: kf.faStopwatch,
+  FA_STETHOSCOPE: kf.faStethoscope,
+  FA_STOPWATCH: uf.faStopwatch,
+  FA_STOPWATCH_SOLID: Bf.faStopwatch,
   FA_TAG: Ra.faTag,
   FA_TAGS: na.faTags,
   FA_TEXT_SLASH: Ia.faTextSlash,
   FA_TEXT: Oa.faText,
-  FA_THUMBS_DOWN_SOLID: uf.faThumbsDown,
+  FA_THUMBS_DOWN_SOLID: Gf.faThumbsDown,
   FA_THUMBS_DOWN: Ta.faThumbsDown,
-  FA_THUMBS_UP_SOLID: Gf.faThumbsUp,
+  FA_THUMBS_UP_SOLID: Uf.faThumbsUp,
   FA_THUMBS_UP: Da.faThumbsUp,
-  FA_THUMBTACK_SOLID: Uf.faThumbtack,
-  FA_THUMBTACK: wf.faThumbtack,
-  FA_TIKTOK: st.faTiktok,
+  FA_THUMBTACK_SOLID: wf.faThumbtack,
+  FA_THUMBTACK: Kf.faThumbtack,
+  FA_TIKTOK: mt.faTiktok,
   FA_TRASH_CAN: ca.faTrashCan,
   FA_TREE_PALM: ha.faTreePalm,
-  FA_TRIANGLE_EXCLAMATION_SOLID: Kf.faTriangleExclamation,
+  FA_TRIANGLE_EXCLAMATION_SOLID: Wf.faTriangleExclamation,
   FA_TRIANGLE_EXCLAMATION: Ma.faTriangleExclamation,
-  FA_TROPHY_STAR: Na.faTrophyStar,
-  FA_UNLOCK_KEYHOLE: Pa.faUnlockKeyhole,
-  FA_UPLOAD: ga.faUpload,
-  FA_USER_DOCTOR_SOLID: Wf.faUserDoctor,
-  FA_USER_GEAR: mt.faUserGear,
-  FA_USER: Ha.faUser,
-  FA_USERS_SLASH: St.faUsersSlash,
-  FA_VIDEO_SOLID: yf.faVideo,
-  FA_VOLUME_HIGH_SOLID: bf.faVolumeHigh,
-  FA_SPARKLES: Ba.faSparkles,
-  FA_SPARKLES_SOLID: gf.faSparkles,
-  FA_WAND_MAGIC_SPARKLES: ka.faWandMagicSparkles,
-  FA_WINDOW_MAXIMIZE: ua.faWindowMaximize,
-  FA_XMARK: Ua.faXmark,
-  FA_YOUTUBE: ft.faYoutube,
-  FAD_SPINNER_THIRD: Zf.faSpinnerThird,
-  FAD_SQUARE_MINUS: jf.faSquareMinus,
-  FAD_SQUARE: Jf.faSquare,
-  FAD_SQUARE_CHECK: rt.faSquareCheck
+  FA_TROPHY: Na.faTrophy,
+  FA_TROPHY_STAR: Pa.faTrophyStar,
+  FA_UNLOCK_KEYHOLE: ga.faUnlockKeyhole,
+  FA_UPLOAD: Ha.faUpload,
+  FA_USER_DOCTOR_SOLID: yf.faUserDoctor,
+  FA_USER_GEAR: pt.faUserGear,
+  FA_USER: da.faUser,
+  FA_USERS_SLASH: Ct.faUsersSlash,
+  FA_VIDEO_SOLID: bf.faVideo,
+  FA_VOLUME_HIGH_SOLID: $f.faVolumeHigh,
+  FA_SPARKLES: ua.faSparkles,
+  FA_SPARKLES_SOLID: Hf.faSparkles,
+  FA_WAND_MAGIC_SPARKLES: Ba.faWandMagicSparkles,
+  FA_WINDOW_MAXIMIZE: Ga.faWindowMaximize,
+  FA_XMARK: wa.faXmark,
+  FA_YOUTUBE: tt.faYoutube,
+  FAD_SPINNER_THIRD: jf.faSpinnerThird,
+  FAD_SQUARE_MINUS: Jf.faSquareMinus,
+  FAD_SQUARE: rt.faSquare,
+  FAD_SQUARE_CHECK: ot.faSquareCheck
 };
-function lt() {
-  r.add(...Object.values(Lt));
+function xt() {
+  r.add(...Object.values(lt));
 }
-function gi() {
-  lt(), o.autoReplaceSvg = "nest", a.watch();
+function di() {
+  xt(), o.autoReplaceSvg = "nest", a.watch();
 }
 export {
-  Lt as FONTAWESOME_ICONS,
-  lt as initialize,
-  gi as initializeWithDomWatcher
+  lt as FONTAWESOME_ICONS,
+  xt as initialize,
+  di as initializeWithDomWatcher
 };
 //# sourceMappingURL=fontawesome.js.map
