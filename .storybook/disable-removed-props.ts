@@ -10,8 +10,9 @@ import type { StoryContext } from '@storybook/vue3';
  */
 const isRemovedProp = (prop: any): boolean => {
 	// vue-docgen-api keeps the type alias, so a RemovedProp shows up verbatim as
-	// `type.name === 'RemovedProp'`.
-	return prop?.type?.name === 'RemovedProp';
+	// `type.name === 'RemovedProp'`. For Options API props (`PropType<RemovedProp<'…'>>`)
+	// the name also includes the type argument: `RemovedProp<'…'>`.
+	return /^RemovedProp(<|$)/.test(prop?.type?.name ?? '');
 };
 
 /**

@@ -6,7 +6,7 @@
 		:selected-icon="ICONS.FA_DOT_CIRCLE_SOLID"
 		:not-selected-icon="ICONS.FA_CIRCLE"
 		:state="state"
-		:type="SELECTION_CONTROL_TYPE.RADIO_BUTTON"
+		:control-type="SELECTION_CONTROL_TYPE.RADIO_BUTTON"
 		@update:is-selected="$emit('update:is-selected', $event)"
 		@input:focus="$emit('input:focus')"
 		@input:blur="$emit('input:blur')"

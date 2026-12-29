@@ -486,6 +486,7 @@ $rich-list-item-media-horizontal-height: 80px;
 
 <script lang="ts">
 import { defineComponent, PropType, toRaw } from 'vue';
+import { RemovedProp } from '../../../utils/type.utils';
 import DsDivider from '../../../components/Divider';
 import DsCheckbox from '../../../components/Form/Checkbox/Checkbox.vue';
 import DsIcon, {
@@ -502,14 +503,14 @@ import {
 	RICH_LIST_ITEM_LAYOUT,
 	RICH_LIST_ITEM_SIZE,
 	RICH_LIST_ITEM_STATE,
-	RICH_LIST_ITEM_TYPE,
+	RICH_LIST_ITEM_VARIANTS,
 	RichListItemBackgroundColor,
 	RichListItemBorderColor,
 	RichListItemElevation,
 	RichListItemLayout,
 	RichListItemSize,
 	RichListItemState,
-	RichListItemType,
+	RichListItemVariant,
 } from './RichListItem.consts';
 import { CHECKBOX_ELEVATIONS } from '../../Form/Checkbox';
 
@@ -521,11 +522,11 @@ export default defineComponent({
 		DsIcon,
 	},
 	props: {
-		type: {
-			type: String as PropType<RichListItemType>,
-			default: RICH_LIST_ITEM_TYPE.DEFAULT,
-			validator(type: RichListItemType) {
-				return Object.values(RICH_LIST_ITEM_TYPE).includes(type);
+		variant: {
+			type: String as PropType<RichListItemVariant>,
+			default: RICH_LIST_ITEM_VARIANTS.DEFAULT,
+			validator(variant: RichListItemVariant) {
+				return Object.values(RICH_LIST_ITEM_VARIANTS).includes(variant);
 			},
 		},
 		layout: {
@@ -624,6 +625,12 @@ export default defineComponent({
 			type: Boolean,
 			default: false,
 		},
+		// Removed props kept as removal markers so existing usages fail type-checking.
+		/** @deprecated renamed to `variant` */
+		type: {
+			type: Object as PropType<RemovedProp<'renamed to variant'>>,
+			default: undefined,
+		},
 	},
 	emits: {
 		'icon-click': () => true,
@@ -634,7 +641,7 @@ export default defineComponent({
 		return {
 			ICONS,
 			ICON_SIZES,
-			RICH_LIST_ITEM_TYPE,
+			RICH_LIST_ITEM_VARIANTS,
 			RICH_LIST_ITEM_STATE,
 			RICH_LIST_ITEM_SIZE,
 			CHECKBOX_ELEVATIONS,
@@ -643,8 +650,8 @@ export default defineComponent({
 	computed: {
 		classList() {
 			return {
-				'-ds-default': this.type === RICH_LIST_ITEM_TYPE.DEFAULT,
-				'-ds-flat': this.type === RICH_LIST_ITEM_TYPE.FLAT,
+				'-ds-default': this.variant === RICH_LIST_ITEM_VARIANTS.DEFAULT,
+				'-ds-flat': this.variant === RICH_LIST_ITEM_VARIANTS.FLAT,
 				'-ds-horizontal': this.isHorizontal,
 				'-ds-verticalWithMedia': this.isVertical && this.hasMedia,
 				'-ds-vertical': this.isVertical,
@@ -653,11 +660,11 @@ export default defineComponent({
 				'-ds-interactive': this.isInteractive,
 				'-ds-small': this.size === RICH_LIST_ITEM_SIZE.SMALL,
 				...(this.backgroundColor &&
-					this.type !== RICH_LIST_ITEM_TYPE.FLAT && {
+					this.variant !== RICH_LIST_ITEM_VARIANTS.FLAT && {
 						[`-ds-background-${this.backgroundColor}`]: true,
 					}),
 				...(this.elevation &&
-					this.type !== RICH_LIST_ITEM_TYPE.FLAT && {
+					this.variant !== RICH_LIST_ITEM_VARIANTS.FLAT && {
 						[`-ds-elevation-${this.elevation}`]: true,
 					}),
 				'-ds-draggable': this.isDraggable,

@@ -4,7 +4,7 @@ import {
 	ICON_BUTTON_COLORS,
 	ICON_BUTTON_SIZES,
 	ICON_BUTTON_STATES,
-	ICON_BUTTON_TYPES,
+	ICON_BUTTON_VARIANTS,
 } from './IconButton.consts';
 import { BUTTON_ELEVATIONS, BUTTON_RADIUSES } from '../Button';
 import { ICONS } from '../../Icons/Icon';
@@ -38,7 +38,7 @@ const StoryTemplate: StoryFn<typeof IconButton> = (args) => ({
 	<icon-button
 		:icon="ICONS[icon]"
 		:size="size"
-		:type="type"
+		:variant="variant"
 		:radius="radius"
 		:color-scheme="colorScheme"
 		:touchable-deprecated="touchableDeprecated"
@@ -57,7 +57,7 @@ export const Interactive = StoryTemplate.bind({});
 
 const args = {
 	size: ICON_BUTTON_SIZES.LARGE,
-	type: ICON_BUTTON_TYPES.ICON_ONLY,
+	variant: ICON_BUTTON_VARIANTS.ICON_ONLY,
 	radius: BUTTON_RADIUSES.CAPSULE,
 	label: 'Zamknij',
 	colorScheme: ICON_BUTTON_COLOR_SCHEMES.ALL_IN_COLOR,
@@ -73,9 +73,9 @@ const argTypes = {
 		control: 'select',
 		options: Object.values(ICON_BUTTON_SIZES),
 	},
-	type: {
+	variant: {
 		control: 'select',
-		options: Object.values(ICON_BUTTON_TYPES),
+		options: Object.values(ICON_BUTTON_VARIANTS),
 	},
 	radius: {
 		control: 'select',
@@ -120,7 +120,7 @@ const argTypesDisabled = {
 	size: {
 		disable: true,
 	},
-	type: {
+	variant: {
 		disable: true,
 	},
 	radius: {
@@ -155,11 +155,11 @@ const StoryFilledWithLabelTemplate: StoryFn<typeof IconButton> = (args) => ({
 		return args;
 	},
 	template:
-		'<icon-button :icon="ICONS.FA_XMARK" :type="ICON_BUTTON_TYPES.FILLED" >Zamknij</icon-button>',
+		'<icon-button :icon="ICONS.FA_XMARK" :variant="ICON_BUTTON_VARIANTS.FILLED" >Zamknij</icon-button>',
 	data() {
 		return {
 			ICONS: Object.freeze(ICONS),
-			ICON_BUTTON_TYPES: Object.freeze(ICON_BUTTON_TYPES),
+			ICON_BUTTON_VARIANTS: Object.freeze(ICON_BUTTON_VARIANTS),
 		};
 	},
 });
@@ -173,11 +173,11 @@ const StoryOutlinedRoundedTemplate: StoryFn<typeof IconButton> = (args) => ({
 		return args;
 	},
 	template:
-		'<icon-button :icon="ICONS.FA_CHEVRON_RIGHT" :type="ICON_BUTTON_TYPES.OUTLINED" :radius="BUTTON_RADIUSES.ROUNDED" />',
+		'<icon-button :icon="ICONS.FA_CHEVRON_RIGHT" :variant="ICON_BUTTON_VARIANTS.OUTLINED" :radius="BUTTON_RADIUSES.ROUNDED" />',
 	data() {
 		return {
 			ICONS: Object.freeze(ICONS),
-			ICON_BUTTON_TYPES: Object.freeze(ICON_BUTTON_TYPES),
+			ICON_BUTTON_VARIANTS: Object.freeze(ICON_BUTTON_VARIANTS),
 			BUTTON_RADIUSES: Object.freeze(BUTTON_RADIUSES),
 		};
 	},
@@ -192,11 +192,11 @@ const StoryFilledPrimaryTemplate: StoryFn<typeof IconButton> = (args) => ({
 		return args;
 	},
 	template:
-		'<icon-button :icon="ICONS.FA_XMARK" :type="ICON_BUTTON_TYPES.FILLED" :color="ICON_BUTTON_COLORS.PRIMARY" :size="ICON_BUTTON_SIZES.X_SMALL" />',
+		'<icon-button :icon="ICONS.FA_XMARK" :variant="ICON_BUTTON_VARIANTS.FILLED" :color="ICON_BUTTON_COLORS.PRIMARY" :size="ICON_BUTTON_SIZES.X_SMALL" />',
 	data() {
 		return {
 			ICONS: Object.freeze(ICONS),
-			ICON_BUTTON_TYPES: Object.freeze(ICON_BUTTON_TYPES),
+			ICON_BUTTON_VARIANTS: Object.freeze(ICON_BUTTON_VARIANTS),
 			ICON_BUTTON_COLORS: Object.freeze(ICON_BUTTON_COLORS),
 			ICON_BUTTON_SIZES: Object.freeze(ICON_BUTTON_SIZES),
 		};

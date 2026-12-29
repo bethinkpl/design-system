@@ -6,9 +6,9 @@ import {
 	ICON_BUTTON_COLORS,
 	ICON_BUTTON_SIZES,
 	ICON_BUTTON_STATES,
-	ICON_BUTTON_TYPES,
+	ICON_BUTTON_VARIANTS,
 } from './IconButton.consts';
-import Button, { BUTTON_TYPES } from '../Button';
+import Button, { BUTTON_VARIANTS } from '../Button';
 import Icon, { ICONS } from '../../Icons/Icon';
 import { GRADIENT_MAGIC_ICON_ID } from '../Button/useMagicGradient';
 
@@ -61,18 +61,28 @@ describe('IconButton', () => {
 	});
 
 	test.each([
-		[{ type: ICON_BUTTON_TYPES.ICON_ONLY, expectedButtonType: BUTTON_TYPES.OUTLINED }],
-		[{ type: ICON_BUTTON_TYPES.OUTLINED, expectedButtonType: BUTTON_TYPES.OUTLINED }],
-		[{ type: ICON_BUTTON_TYPES.FILLED, expectedButtonType: BUTTON_TYPES.FILLED }],
-	])('maps type to inner button type', ({ type, expectedButtonType }) => {
-		const component = createComponent({ type });
+		[
+			{
+				variant: ICON_BUTTON_VARIANTS.ICON_ONLY,
+				expectedButtonVariant: BUTTON_VARIANTS.OUTLINED,
+			},
+		],
+		[
+			{
+				variant: ICON_BUTTON_VARIANTS.OUTLINED,
+				expectedButtonVariant: BUTTON_VARIANTS.OUTLINED,
+			},
+		],
+		[{ variant: ICON_BUTTON_VARIANTS.FILLED, expectedButtonVariant: BUTTON_VARIANTS.FILLED }],
+	])('maps variant to inner button variant', ({ variant, expectedButtonVariant }) => {
+		const component = createComponent({ variant });
 
 		const button = component.findComponent<typeof Button>('.ds-iconButton__button');
-		expect(button.props().type).toBe(expectedButtonType);
+		expect(button.props().variant).toBe(expectedButtonVariant);
 	});
 
-	it('marks the inner button as icon-only for the icon-only type', () => {
-		const component = createComponent({ type: ICON_BUTTON_TYPES.ICON_ONLY });
+	it('marks the inner button as icon-only for the icon-only variant', () => {
+		const component = createComponent({ variant: ICON_BUTTON_VARIANTS.ICON_ONLY });
 
 		const button = component.findComponent<typeof Button>('.ds-iconButton__button');
 		expect(button.classes()).toContain('-ds-iconOnly');
@@ -86,7 +96,7 @@ describe('IconButton', () => {
 		it('passes the magic color through to the inner button', () => {
 			const component = createComponent({
 				color: ICON_BUTTON_COLORS.MAGIC,
-				type: ICON_BUTTON_TYPES.OUTLINED,
+				variant: ICON_BUTTON_VARIANTS.OUTLINED,
 			});
 
 			const button = component.findComponent<typeof Button>('.ds-iconButton__button');

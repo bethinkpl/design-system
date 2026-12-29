@@ -19,7 +19,7 @@ import {
 	BUTTON_RADIUSES,
 	BUTTON_SIZES,
 	BUTTON_STATES,
-	BUTTON_TYPES,
+	BUTTON_VARIANTS,
 } from '../Buttons/Button';
 import { ICONS } from '../Icons/Icon';
 
@@ -192,7 +192,7 @@ describe('Callout', () => {
 			expect(button.text()).toBe('Confirm');
 			expect(button.props('iconLeft')).toStrictEqual(ICONS.FA_COMMENT_DOTS);
 			expect(button.props('color')).toBe(BUTTON_COLORS.PRIMARY);
-			expect(button.props('type')).toBe(BUTTON_TYPES.FILLED);
+			expect(button.props('variant')).toBe(BUTTON_VARIANTS.FILLED);
 			expect(button.props('size')).toBe(BUTTON_SIZES.SMALL);
 			expect(button.props('radius')).toBe(BUTTON_RADIUSES.ROUNDED);
 		});
@@ -204,7 +204,7 @@ describe('Callout', () => {
 
 				const button = wrapper.findComponent(DsButton);
 				expect(button.props('color')).toBe(BUTTON_COLORS.PRIMARY);
-				expect(button.props('type')).toBe(BUTTON_TYPES.FILLED);
+				expect(button.props('variant')).toBe(BUTTON_VARIANTS.FILLED);
 			},
 		);
 

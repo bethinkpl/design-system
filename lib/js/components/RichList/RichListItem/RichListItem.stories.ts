@@ -7,7 +7,7 @@ import {
 	RICH_LIST_ITEM_ELEVATION,
 	RICH_LIST_ITEM_SIZE,
 	RICH_LIST_ITEM_STATE,
-	RICH_LIST_ITEM_TYPE,
+	RICH_LIST_ITEM_VARIANTS,
 	RICH_LIST_ITEM_LAYOUT,
 } from './RichListItem.consts';
 import { ICON_COLORS, ICONS } from '../../Icons/Icon';
@@ -32,8 +32,8 @@ export default {
 
 const expandStory = (story: StoryFn<typeof RichListItem>, args = {}) => {
 	story.argTypes = {
-		type: {
-			options: Object.values(RICH_LIST_ITEM_TYPE),
+		variant: {
+			options: Object.values(RICH_LIST_ITEM_VARIANTS),
 			control: 'select',
 		},
 		size: {
@@ -93,7 +93,7 @@ const expandStory = (story: StoryFn<typeof RichListItem>, args = {}) => {
 
 	story.args = {
 		size: RICH_LIST_ITEM_SIZE.MEDIUM,
-		type: RICH_LIST_ITEM_TYPE.DEFAULT,
+		variant: RICH_LIST_ITEM_VARIANTS.DEFAULT,
 		layout: RICH_LIST_ITEM_LAYOUT.HORIZONTAL,
 		backgroundColor: RICH_LIST_ITEM_BACKGROUND_COLOR.NEUTRAL,
 		elevation: null,
@@ -154,7 +154,7 @@ const InteractiveStoryTemplate: StoryFn<typeof RichListItem> = (args) => {
 		template: `
 			<rich-list-item
 				:size="size"
-				:type="type"
+				:variant="variant"
 				:layout="layout"
 				:is-interactive="isInteractive"
 				:is-draggable="isDraggable"
@@ -214,7 +214,7 @@ const PlaceholderSlotsStoryTemplate: StoryFn<typeof RichListItem> = (args) => {
 		template: `
 			<rich-list-item
 				:size="size"
-				:type="type"
+				:variant="variant"
 				:layout="layout"
 				:is-interactive="isInteractive"
 				:is-draggable="isDraggable"
@@ -282,7 +282,7 @@ const WithMediaStoryTemplate: StoryFn<typeof RichListItem> = (args) => {
 		template: `
 			<rich-list-item
 				:size="size"
-				:type="type"
+				:variant="variant"
 				:layout="layout"
 				:is-interactive="isInteractive"
 				:is-draggable="isDraggable"

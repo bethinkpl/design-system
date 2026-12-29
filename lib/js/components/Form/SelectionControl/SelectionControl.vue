@@ -19,7 +19,7 @@
 			<span class="ds-selectionControl__label">{{ label }}</span>
 		</span>
 		<input
-			:type="type === SELECTION_CONTROL_TYPE.CHECKBOX ? 'checkbox' : 'radio'"
+			:type="controlType === SELECTION_CONTROL_TYPE.CHECKBOX ? 'checkbox' : 'radio'"
 			class="ds-selectionControl__checkbox"
 			:value="isSelected"
 			@change="onToggle"
@@ -280,11 +280,11 @@ export default defineComponent({
 				return Object.values(ICONS).includes(toRaw(icon));
 			},
 		},
-		type: {
+		controlType: {
 			type: String as PropType<SelectionControlType>,
 			required: true,
-			validator(type: SelectionControlType) {
-				return Object.values(SELECTION_CONTROL_TYPE).includes(type);
+			validator(controlType: SelectionControlType) {
+				return Object.values(SELECTION_CONTROL_TYPE).includes(controlType);
 			},
 		},
 	},

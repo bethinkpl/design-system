@@ -21,7 +21,7 @@
 						:color="buttonSecondaryColor"
 						:size="buttonSize"
 						:icon-right="footerSecondaryButtonIcon"
-						:type="BUTTON_TYPES.OUTLINED"
+						:variant="BUTTON_VARIANTS.OUTLINED"
 						:radius="BUTTON_RADIUSES.ROUNDED"
 						@click="$emit('secondary-button-click')"
 						>{{ footerSecondaryButtonText }}
@@ -163,7 +163,7 @@ import DsButton, {
 	BUTTON_COLORS,
 	BUTTON_RADIUSES,
 	BUTTON_SIZES,
-	BUTTON_TYPES,
+	BUTTON_VARIANTS,
 } from '../Buttons/Button';
 import DsCard from '../Cards/Card';
 import DsIconButton, { ICON_BUTTON_COLORS, ICON_BUTTON_SIZES } from '../Buttons/IconButton';

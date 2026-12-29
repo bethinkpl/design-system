@@ -9,7 +9,7 @@ import IconButton from '../../Buttons/IconButton/IconButton.vue';
 import {
 	ICON_BUTTON_COLORS,
 	ICON_BUTTON_SIZES,
-	ICON_BUTTON_TYPES,
+	ICON_BUTTON_VARIANTS,
 } from '../../Buttons/IconButton/IconButton.consts';
 import { BUTTON_RADIUSES } from '../../Buttons/Button/Button.consts';
 import { ICONS } from '../../Icons/Icon';
@@ -44,7 +44,7 @@ const FilledTemplate: StoryFn<typeof TopNav> = () => ({
 			ICONS,
 			ICON_BUTTON_COLORS,
 			ICON_BUTTON_SIZES,
-			ICON_BUTTON_TYPES,
+			ICON_BUTTON_VARIANTS,
 			BUTTON_RADIUSES,
 		};
 	},
@@ -54,7 +54,7 @@ const FilledTemplate: StoryFn<typeof TopNav> = () => ({
 				<icon-button
 					:icon="ICONS.FA_BARS"
 					:size="ICON_BUTTON_SIZES.MEDIUM"
-					:type="ICON_BUTTON_TYPES.ICON_ONLY"
+					:variant="ICON_BUTTON_VARIANTS.ICON_ONLY"
 					:color="ICON_BUTTON_COLORS.NEUTRAL"
 					:radius="BUTTON_RADIUSES.ROUNDED"
 				/>

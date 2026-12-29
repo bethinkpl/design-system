@@ -3,13 +3,13 @@
 		:is="as"
 		class="ds-button"
 		:class="{
-			'-ds-outlined': type === BUTTON_TYPES.OUTLINED,
-			'-ds-text': type === BUTTON_TYPES.TEXT,
+			'-ds-outlined': variant === BUTTON_VARIANTS.OUTLINED,
+			'-ds-text': variant === BUTTON_VARIANTS.TEXT,
 
 			'-ds-small': size === BUTTON_SIZES.SMALL,
 			'-ds-large': size === BUTTON_SIZES.LARGE,
 
-			'-ds-rounded': type !== BUTTON_TYPES.TEXT && radius === BUTTON_RADIUSES.ROUNDED,
+			'-ds-rounded': variant !== BUTTON_VARIANTS.TEXT && radius === BUTTON_RADIUSES.ROUNDED,
 
 			'-ds-hovered': state === BUTTON_STATES.HOVERED,
 			'-ds-focused': state === BUTTON_STATES.FOCUSED,
@@ -69,15 +69,16 @@ import {
 	BUTTON_RADIUSES,
 	BUTTON_SIZES,
 	BUTTON_STATES,
-	BUTTON_TYPES,
+	BUTTON_VARIANTS,
 	ButtonColor,
 	ButtonRadius,
 	ButtonSize,
 	ButtonState,
-	ButtonType,
+	ButtonVariant,
 	ButtonElevation,
 } from './Button.consts';
 import { computed } from 'vue';
+import { RemovedProp } from '../../../utils/type.utils';
 import {
 	GRADIENT_MAGIC_ICON_DISABLED_ID,
 	GRADIENT_MAGIC_ICON_ID,
@@ -86,7 +87,7 @@ import {
 
 const {
 	size = BUTTON_SIZES.MEDIUM,
-	type = BUTTON_TYPES.FILLED,
+	variant = BUTTON_VARIANTS.FILLED,
 	color = BUTTON_COLORS.PRIMARY,
 	radius = BUTTON_RADIUSES.CAPSULE,
 	state = BUTTON_STATES.DEFAULT,
@@ -97,7 +98,7 @@ const {
 } = defineProps<{
 	// Fixme - remove `string` from types - it is used only to avoid breaking changes for now
 	size?: ButtonSize | string;
-	type?: ButtonType | string;
+	variant?: ButtonVariant;
 	color?: ButtonColor | null | string;
 	radius?: ButtonRadius | string;
 	state?: ButtonState | string;
@@ -105,6 +106,9 @@ const {
 	iconRight?: IconItem | null;
 	elevation?: ButtonElevation | string;
 	as?: 'button' | 'a' | 'span' | 'router-link' | 'nuxt-link';
+	// Removed props kept as removal markers so existing usages fail type-checking.
+	/** @deprecated renamed to `variant` */
+	type?: RemovedProp<'renamed to variant'>;
 }>();
 
 const iconSize = computed((): IconSize => {

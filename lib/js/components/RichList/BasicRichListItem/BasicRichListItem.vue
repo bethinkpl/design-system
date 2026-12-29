@@ -1,7 +1,7 @@
 <template>
 	<rich-list-item
 		:size="size"
-		:type="type"
+		:variant="variant"
 		:layout="layout"
 		:is-interactive="isInteractive"
 		:is-draggable="isDraggable"
@@ -97,6 +97,7 @@
 
 <script lang="ts">
 import { defineComponent, PropType, toRaw } from 'vue';
+import { RemovedProp } from '../../../utils/type.utils';
 import { ICON_COLORS, IconColor, IconItem, ICONS } from '../../Icons/Icon';
 import {
 	TEXT_GROUP_MAIN_TEXT_COLORS,
@@ -114,14 +115,14 @@ import RichListItem, {
 	RICH_LIST_ITEM_LAYOUT,
 	RICH_LIST_ITEM_SIZE,
 	RICH_LIST_ITEM_STATE,
-	RICH_LIST_ITEM_TYPE,
+	RICH_LIST_ITEM_VARIANTS,
 	RichListItemBackgroundColor,
 	RichListItemBorderColor,
 	RichListItemElevation,
 	RichListItemLayout,
 	RichListItemSize,
 	RichListItemState,
-	RichListItemType,
+	RichListItemVariant,
 } from '../RichListItem';
 
 export default defineComponent({
@@ -131,11 +132,11 @@ export default defineComponent({
 		RichListItem,
 	},
 	props: {
-		type: {
-			type: String as PropType<RichListItemType>,
-			default: RICH_LIST_ITEM_TYPE.DEFAULT,
-			validator(type: RichListItemType) {
-				return Object.values(RICH_LIST_ITEM_TYPE).includes(type);
+		variant: {
+			type: String as PropType<RichListItemVariant>,
+			default: RICH_LIST_ITEM_VARIANTS.DEFAULT,
+			validator(variant: RichListItemVariant) {
+				return Object.values(RICH_LIST_ITEM_VARIANTS).includes(variant);
 			},
 		},
 		state: {
@@ -265,6 +266,12 @@ export default defineComponent({
 		isTextGroupSelected: {
 			type: Boolean,
 			default: false,
+		},
+		// Removed props kept as removal markers so existing usages fail type-checking.
+		/** @deprecated renamed to `variant` */
+		type: {
+			type: Object as PropType<RemovedProp<'renamed to variant'>>,
+			default: undefined,
 		},
 	},
 	emits: {

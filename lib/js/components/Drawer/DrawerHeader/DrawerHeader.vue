@@ -10,7 +10,7 @@
 				<ds-button
 					v-if="isSecondLevel"
 					:icon-left="ICONS.FA_CHEVRON_LEFT"
-					:type="BUTTON_TYPES.TEXT"
+					:variant="BUTTON_VARIANTS.TEXT"
 					class="ds-drawerHeader__secondLevel"
 					@click="$emit('backClicked')"
 				>
@@ -187,7 +187,7 @@ $minimal-drawer-header-height: 58px;
 </style>
 
 <script setup lang="ts">
-import DsButton, { BUTTON_TYPES } from '../../Buttons/Button';
+import DsButton, { BUTTON_VARIANTS } from '../../Buttons/Button';
 import Divider, { DIVIDER_PROMINENCES, DIVIDER_SIZES } from '../../Divider';
 import IconButton, { ICON_BUTTON_SIZES } from '../../Buttons/IconButton';
 import Chip from '../../Chip';

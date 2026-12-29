@@ -4,7 +4,7 @@
 			<ds-button
 				:icon-left="ICONS.FA_CHART_COLUMN"
 				:icon-right="isOpen ? ICONS.FA_ANGLE_UP : ICONS.FA_ANGLE_DOWN"
-				:type="BUTTON_TYPES.TEXT"
+				:variant="BUTTON_VARIANTS.TEXT"
 				>{{ t('ds.statsLayout.filtersDropdown.title') }}</ds-button
 			>
 		</template>
@@ -28,7 +28,7 @@ import { ICONS } from '../../Icons/Icon/Icon.consts';
 import DsDropdown, { DROPDOWN_ALIGNS } from '../../Dropdown';
 import DsSelectList from '../../SelectList/SelectList.vue';
 import DsSelectListItem from '../../SelectList/SelectListItem/SelectListItem.vue';
-import { BUTTON_TYPES } from '../../Buttons/Button/Button.consts';
+import { BUTTON_VARIANTS } from '../../Buttons/Button/Button.consts';
 import { useLegacyI18n } from '../../../composables/useLegacyI18n';
 
 interface FilterItem {

@@ -8,13 +8,13 @@ export const BUTTON_SIZES = {
 
 export type ButtonSize = Value<typeof BUTTON_SIZES>;
 
-export const BUTTON_TYPES = {
+export const BUTTON_VARIANTS = {
 	FILLED: 'filled',
 	OUTLINED: 'outlined',
 	TEXT: 'text',
 } as const;
 
-export type ButtonType = Value<typeof BUTTON_TYPES>;
+export type ButtonVariant = Value<typeof BUTTON_VARIANTS>;
 
 export const BUTTON_COLORS = {
 	PRIMARY: 'primary',

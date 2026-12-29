@@ -45,7 +45,7 @@
 				<ds-button
 					v-if="buttonText"
 					class="ds-popOverLegacy__button"
-					:type="BUTTON_TYPES.TEXT"
+					:variant="BUTTON_VARIANTS.TEXT"
 					:size="BUTTON_SIZES.LARGE"
 					@click="$emit('button-click')"
 				>
@@ -230,7 +230,7 @@ import {
 	POP_OVER_LEGACY_SIZES,
 	POP_OVER_LEGACY_TRIGGER_ACTIONS,
 } from './PopOverLegacy.consts';
-import DsButton, { BUTTON_SIZES, BUTTON_TYPES } from '../Buttons/Button';
+import DsButton, { BUTTON_SIZES, BUTTON_VARIANTS } from '../Buttons/Button';
 
 import { defineComponent } from 'vue';
 
@@ -322,7 +322,7 @@ export default defineComponent({
 			POP_OVER_LEGACY_COLORS: Object.freeze(POP_OVER_LEGACY_COLORS),
 			POP_OVER_LEGACY_SIZES: Object.freeze(POP_OVER_LEGACY_SIZES),
 			POP_OVER_LEGACY_TRIGGER_ACTIONS: Object.freeze(POP_OVER_LEGACY_TRIGGER_ACTIONS),
-			BUTTON_TYPES: Object.freeze(BUTTON_TYPES),
+			BUTTON_VARIANTS: Object.freeze(BUTTON_VARIANTS),
 			BUTTON_SIZES: Object.freeze(BUTTON_SIZES),
 			key: 1,
 		};

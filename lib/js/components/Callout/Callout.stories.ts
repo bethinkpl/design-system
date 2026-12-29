@@ -10,7 +10,7 @@ import {
 	CALLOUT_SIZES,
 } from './Callout.consts';
 import DsButton, { BUTTON_STATES } from '../Buttons/Button';
-import { BUTTON_COLORS, BUTTON_SIZES, BUTTON_TYPES } from '../Buttons/Button/Button.consts';
+import { BUTTON_COLORS, BUTTON_SIZES, BUTTON_VARIANTS } from '../Buttons/Button/Button.consts';
 import { ICONS } from '../Icons/Icon';
 
 type CalloutProps = ComponentProps<typeof Callout>;
@@ -119,7 +119,7 @@ export const WithActionsSlot: Story = {
 	render: (args: CalloutProps) => ({
 		components: { Callout, DsButton },
 		setup() {
-			return { args, ICONS, BUTTON_COLORS, BUTTON_SIZES, BUTTON_TYPES };
+			return { args, ICONS, BUTTON_COLORS, BUTTON_SIZES, BUTTON_VARIANTS };
 		},
 		computed: {
 			props() {
@@ -130,8 +130,8 @@ export const WithActionsSlot: Story = {
 			<div style="max-width: 500px;">
 				<Callout v-bind="props">
 					<template #actions>
-						<ds-button :color="BUTTON_COLORS.NEUTRAL" :type="BUTTON_TYPES.OUTLINED" :size="BUTTON_SIZES.SMALL">Cancel</ds-button>
-						<ds-button :color="BUTTON_COLORS.PRIMARY" :type="BUTTON_TYPES.FILLED" :size="BUTTON_SIZES.SMALL">Confirm</ds-button>
+						<ds-button :color="BUTTON_COLORS.NEUTRAL" :variant="BUTTON_VARIANTS.OUTLINED" :size="BUTTON_SIZES.SMALL">Cancel</ds-button>
+						<ds-button :color="BUTTON_COLORS.PRIMARY" :variant="BUTTON_VARIANTS.FILLED" :size="BUTTON_SIZES.SMALL">Confirm</ds-button>
 					</template>
 				</Callout>
 			</div>`,

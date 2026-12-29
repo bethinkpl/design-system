@@ -1,4 +1,4 @@
-import { BUTTON_TYPES } from '../Button/Button.consts';
+import { BUTTON_VARIANTS } from '../Button/Button.consts';
 import { Value } from '../../../utils/type.utils';
 
 export const ICON_BUTTON_SIZES = {
@@ -11,13 +11,13 @@ export const ICON_BUTTON_SIZES = {
 
 export type IconButtonSize = Value<typeof ICON_BUTTON_SIZES>;
 
-export const ICON_BUTTON_TYPES = {
+export const ICON_BUTTON_VARIANTS = {
 	ICON_ONLY: 'icon-only',
-	OUTLINED: BUTTON_TYPES.OUTLINED,
-	FILLED: BUTTON_TYPES.FILLED,
+	OUTLINED: BUTTON_VARIANTS.OUTLINED,
+	FILLED: BUTTON_VARIANTS.FILLED,
 } as const;
 
-export type IconButtonType = Value<typeof ICON_BUTTON_TYPES>;
+export type IconButtonVariant = Value<typeof ICON_BUTTON_VARIANTS>;
 
 export const ICON_BUTTON_COLOR_SCHEMES = {
 	ALL_IN_COLOR: 'all-in-color',

@@ -23,7 +23,7 @@
 		@touchend="touchEnd"
 	>
 		<div
-			v-if="$slots.default && type !== ICON_BUTTON_TYPES.ICON_ONLY"
+			v-if="$slots.default && variant !== ICON_BUTTON_VARIANTS.ICON_ONLY"
 			class="ds-iconButton__label"
 			:class="{
 				'-ds-neutral': colorScheme === ICON_BUTTON_COLOR_SCHEMES.NEUTRAL_LABEL,
@@ -35,10 +35,10 @@
 			ref="button"
 			class="ds-iconButton__button"
 			:class="{
-				'-ds-iconOnly': type === ICON_BUTTON_TYPES.ICON_ONLY,
+				'-ds-iconOnly': variant === ICON_BUTTON_VARIANTS.ICON_ONLY,
 			}"
 			:radius="radius"
-			:type="buttonType"
+			:variant="buttonVariant"
 			:state="ICON_BUTTON_STATE_MAP[state]"
 			:elevation="elevation"
 			:color="isButtonColor ? color : null"
@@ -299,25 +299,26 @@ import WnlButton, {
 	BUTTON_ELEVATIONS,
 	BUTTON_RADIUSES,
 	BUTTON_STATES,
-	BUTTON_TYPES,
+	BUTTON_VARIANTS,
 	ButtonElevation,
 	ButtonRadius,
 	ButtonState,
+	ButtonVariant,
 } from '../Button';
 import {
 	ICON_BUTTON_COLOR_SCHEMES,
 	ICON_BUTTON_COLORS,
 	ICON_BUTTON_SIZES,
 	ICON_BUTTON_STATES,
-	ICON_BUTTON_TYPES,
+	ICON_BUTTON_VARIANTS,
 	IconButtonColor,
 	IconButtonColorScheme,
 	IconButtonSize,
 	IconButtonState,
-	IconButtonType,
+	IconButtonVariant,
 } from './IconButton.consts';
-import { Value } from '../../../utils/type.utils';
-import { defineComponent, toRaw } from 'vue';
+import { RemovedProp, Value } from '../../../utils/type.utils';
+import { defineComponent, PropType, toRaw } from 'vue';
 import { useHoverState } from '../../../composables/hover-state';
 
 const ICON_ONLY_ICON_SIZES_MAP = {
@@ -357,11 +358,11 @@ export default defineComponent({
 				return Object.values(BUTTON_RADIUSES).includes(value);
 			},
 		},
-		type: {
-			type: String,
-			default: ICON_BUTTON_TYPES.ICON_ONLY,
-			validator(value: IconButtonType) {
-				return Object.values(ICON_BUTTON_TYPES).includes(value);
+		variant: {
+			type: String as PropType<IconButtonVariant>,
+			default: ICON_BUTTON_VARIANTS.ICON_ONLY,
+			validator(value: IconButtonVariant) {
+				return Object.values(ICON_BUTTON_VARIANTS).includes(value);
 			},
 		},
 		icon: {
@@ -409,6 +410,12 @@ export default defineComponent({
 				return Object.values(ICON_BUTTON_STATES).includes(value);
 			},
 		},
+		// Removed props kept as removal markers so existing usages fail type-checking.
+		/** @deprecated renamed to `variant` */
+		type: {
+			type: Object as PropType<RemovedProp<'renamed to variant'>>,
+			default: undefined,
+		},
 	},
 	setup() {
 		return {
@@ -422,7 +429,7 @@ export default defineComponent({
 			ICON_SIZES: Object.freeze(ICON_SIZES),
 			ICON_BUTTON_SIZES: Object.freeze(ICON_BUTTON_SIZES),
 			ICON_BUTTON_COLOR_SCHEMES: Object.freeze(ICON_BUTTON_COLOR_SCHEMES),
-			ICON_BUTTON_TYPES: Object.freeze(ICON_BUTTON_TYPES),
+			ICON_BUTTON_VARIANTS: Object.freeze(ICON_BUTTON_VARIANTS),
 			ICON_BUTTON_STATES: Object.freeze(ICON_BUTTON_STATES),
 			ICON_BUTTON_COLORS: Object.freeze(ICON_BUTTON_COLORS),
 			BUTTON_COLORS: Object.freeze(BUTTON_COLORS),
@@ -430,7 +437,7 @@ export default defineComponent({
 	},
 	computed: {
 		iconSize(): string {
-			if (this.type === ICON_BUTTON_TYPES.ICON_ONLY) {
+			if (this.variant === ICON_BUTTON_VARIANTS.ICON_ONLY) {
 				return ICON_ONLY_ICON_SIZES_MAP[this.size];
 			}
 
@@ -444,20 +451,20 @@ export default defineComponent({
 
 			return ICON_SIZES.X_SMALL;
 		},
-		buttonType(): string {
-			if (this.type === ICON_BUTTON_TYPES.ICON_ONLY) {
-				return BUTTON_TYPES.OUTLINED;
+		buttonVariant(): ButtonVariant {
+			if (this.variant === ICON_BUTTON_VARIANTS.ICON_ONLY) {
+				return BUTTON_VARIANTS.OUTLINED;
 			}
-			return this.type;
+			return this.variant;
 		},
 		computedColor(): string | undefined {
 			if (this.isButtonColor) {
 				return undefined;
 			}
-			if (this.type === ICON_BUTTON_TYPES.ICON_ONLY) {
+			if (this.variant === ICON_BUTTON_VARIANTS.ICON_ONLY) {
 				return this.color;
 			}
-			throw new Error(`Color: ${this.color} is supported only in type: "icon-only"`);
+			throw new Error(`Color: ${this.color} is supported only in variant: "icon-only"`);
 		},
 		isButtonColor(): boolean {
 			return Object.values(ICON_BUTTON_COLORS).includes(this.color);
